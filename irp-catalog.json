@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:30:12Z",
+ "generated_at": "2026-11-29T09:23:03Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -4164,14 +4164,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4037,
-       "elo": 1175,
+       "battles": 4043,
+       "elo": 1174,
        "modelId": "evergreen",
        "winRate": 48.5
       },
       "fullstack": {
-       "battles": 1607,
-       "elo": 1243,
+       "battles": 1613,
+       "elo": 1242,
        "modelId": "evergreen",
        "winRate": 44.5
       }
@@ -4244,16 +4244,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 2311,
-       "elo": 1192,
+       "battles": 2316,
+       "elo": 1191,
        "modelId": "muse-spark-1.2",
        "winRate": 49.8
       },
       "fullstack": {
-       "battles": 2057,
+       "battles": 2065,
        "elo": 1255,
        "modelId": "muse-spark-1.2",
-       "winRate": 47.1
+       "winRate": 47
       }
      },
      "display_name": "Muse Spark 1.2 (Xhigh)",
@@ -9160,20 +9160,20 @@
      "id": "qwen3.5-9b::reasoning",
      "offers": [
       {
-       "cache_read_per_1m": 0.067,
-       "context_length": 262144,
-       "input_per_1m": 0.075,
-       "output_per_1m": 0.11,
-       "platform": "OpenRouter",
-       "provider": "PrimeIntellect"
-      },
-      {
        "cache_read_per_1m": 0.04,
        "context_length": 262144,
        "input_per_1m": 0.08,
        "output_per_1m": 0.13,
        "platform": "OpenRouter",
        "provider": "Darkbloom"
+      },
+      {
+       "cache_read_per_1m": 0.0765,
+       "context_length": 262144,
+       "input_per_1m": 0.085,
+       "output_per_1m": 0.125,
+       "platform": "OpenRouter",
+       "provider": "PrimeIntellect"
       },
       {
        "context_length": 262144,
@@ -9204,8 +9204,8 @@
    "irp_aliases": [],
    "label": "Qwen3.5 9B",
    "prices": {
-    "input": 0.075,
-    "output": 0.11
+    "input": 0.08,
+    "output": 0.13
    }
   },
   {
@@ -9451,16 +9451,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 3199,
+       "battles": 3201,
        "elo": 1177,
        "modelId": "qwen3.7-max",
        "winRate": 48.2
       },
       "fullstack": {
-       "battles": 1540,
-       "elo": 1239,
+       "battles": 1543,
+       "elo": 1238,
        "modelId": "qwen3.7-max",
-       "winRate": 47.3
+       "winRate": 47.2
       }
      },
      "display_name": "Qwen3.7 Max",
