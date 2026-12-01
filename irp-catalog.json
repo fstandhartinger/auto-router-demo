@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:23:02Z",
+ "generated_at": "2026-12-01T18:29:12Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -343,7 +343,9 @@
     }
    },
    "id": "anthropic/claude-haiku-5.5",
-   "irp_aliases": [],
+   "irp_aliases": [
+    "claude-haiku-5-5-1m"
+   ],
    "label": "Claude Haiku 5.5",
    "prices": {
     "input": 0.1,
@@ -1014,6 +1016,64 @@
    }
   },
   {
+   "bench_id": "command-a::default",
+   "context_tokens": 256000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 256000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.527,
+      "aa_hle": 0.04,
+      "aa_intelligence_index": 3,
+      "aa_lcr": 0.213333333333333,
+      "aa_livecodebench": 0.287,
+      "aa_math_index": 13,
+      "aa_mmlu_pro": 0.712,
+      "aa_scicode": null,
+      "aa_tau2": 0.152046783625731,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": 0.00757575757575758,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "Command A",
+     "family_key": "command-a",
+     "id": "command-a::default",
+     "offers": [
+      {
+       "input_per_1m": 2.5,
+       "output_per_1m": 10,
+       "platform": "Azure AI Foundry",
+       "provider": "Azure AI Foundry"
+      },
+      {
+       "context_length": 256000,
+       "input_per_1m": 2.5,
+       "output_per_1m": 10,
+       "platform": "OpenRouter",
+       "provider": "Cohere"
+      }
+     ],
+     "open_weights": true,
+     "release_date": "2025-03-13",
+     "variant": "default"
+    }
+   },
+   "id": "cohere/command-a",
+   "irp_aliases": [
+    "command-a-03-2025"
+   ],
+   "label": "Command A",
+   "prices": {
+    "input": 2.5,
+    "output": 10
+   }
+  },
+  {
    "bench_id": "deepseek-r1-0528-qwen3-8b::default",
    "context_tokens": 32768,
    "core": false,
@@ -1050,6 +1110,48 @@
    "id": "deepseek-r1-0528-qwen3-8b",
    "irp_aliases": [],
    "label": "DeepSeek R1 0528 Qwen3 8B",
+   "prices": {
+    "input": 0.0,
+    "output": 0.0
+   }
+  },
+  {
+   "bench_id": "deepseek-r1-distill-llama-70b::default",
+   "context_tokens": 128000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 128000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.402,
+      "aa_hle": 0.051,
+      "aa_intelligence_index": 3.5,
+      "aa_lcr": 0.1,
+      "aa_livecodebench": 0.266,
+      "aa_math_index": 53.7,
+      "aa_mmlu_pro": 0.795,
+      "aa_scicode": null,
+      "aa_tau2": 0.219298245614035,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": 0.0151515151515152,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "DeepSeek R1 Distill Llama 70B",
+     "family_key": "deepseek-r1-distill-llama-70b",
+     "id": "deepseek-r1-distill-llama-70b::default",
+     "offers": [],
+     "open_weights": true,
+     "release_date": "2025-01-20",
+     "variant": "default"
+    }
+   },
+   "id": "deepseek-r1-distill-llama-70b",
+   "irp_aliases": [],
+   "label": "DeepSeek R1 Distill Llama 70B",
    "prices": {
     "input": 0.0,
     "output": 0.0
@@ -1501,58 +1603,52 @@
    }
   },
   {
-   "bench_id": "gemini-2.5-pro::default",
-   "context_tokens": 1000000,
+   "bench_id": "devstral-2-123b::default",
+   "context_tokens": 256000,
    "core": false,
    "document": {
     "model": {
      "aa_metadata": {
-      "context_window_tokens": 1000000
+      "context_window_tokens": 256000
      },
      "benchmarks": {
-      "aa_coding_index": 33.3,
-      "aa_gpqa": 0.844,
-      "aa_hle": 0.225,
-      "aa_intelligence_index": 6.2,
-      "aa_lcr": 0.69,
-      "aa_livecodebench": 0.801,
-      "aa_math_index": 87.7,
-      "aa_mmlu_pro": 0.862,
-      "aa_scicode": 0.463,
-      "aa_tau2": 0.54093567251462,
-      "aa_tau_banking": 0.0969072164948454,
-      "aa_terminalbench_hard": 0.265151515151515,
-      "aa_terminalbench_v2_1": 0.284644194756554
+      "aa_agentic_index": 4.9,
+      "aa_coding_index": 31.3,
+      "aa_gpqa": 0.594,
+      "aa_hle": 0.036,
+      "aa_intelligence_index": 3.8,
+      "aa_lcr": 0.323333333333333,
+      "aa_livecodebench": 0.448,
+      "aa_math_index": 36.7,
+      "aa_mmlu_pro": 0.762,
+      "aa_scicode": 0.328,
+      "aa_tau2": 0.248538011695906,
+      "aa_tau_banking": 0.105154639175258,
+      "aa_terminalbench_hard": 0.189393939393939,
+      "aa_terminalbench_v2_1": 0.303370786516854
      },
      "designarena": {},
-     "display_name": "Gemini 2.5 Pro",
-     "family_key": "gemini-2.5-pro",
-     "id": "gemini-2.5-pro::default",
+     "display_name": "Devstral 2",
+     "family_key": "devstral-2-123b",
+     "id": "devstral-2-123b::default",
      "offers": [
       {
-       "input_per_1m": 1.25,
-       "output_per_1m": 10,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "input_per_1m": 1.25,
-       "output_per_1m": 10,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.125,
-       "cache_write_per_1m": 0.375,
-       "context_length": 1048576,
-       "input_per_1m": 1.25,
-       "output_per_1m": 10,
+       "cache_read_per_1m": 0.04,
+       "context_length": 262144,
+       "input_per_1m": 0.4,
+       "output_per_1m": 2,
        "platform": "OpenRouter",
-       "provider": "Google AI Studio"
+       "provider": "Mistral"
+      },
+      {
+       "input_per_1m": 0.48,
+       "output_per_1m": 2.4,
+       "platform": "AWS Bedrock",
+       "provider": "AWS Bedrock"
       }
      ],
-     "open_weights": false,
-     "release_date": "2025-06-05",
+     "open_weights": true,
+     "release_date": "2025-12-09",
      "token_efficiency": {
       "aa": {
        "tokens_per_task": {
@@ -1560,7 +1656,7 @@
         "collected_at": "2026-10-27T05:29:24.667Z",
         "scope": "aa_intelligence_index_benchmark",
         "value": {
-         "output": 10549.36492895319
+         "output": 12544.288298302885
         }
        }
       }
@@ -1568,88 +1664,12 @@
      "variant": "default"
     }
    },
-   "id": "gemini-2.5-pro",
+   "id": "devstral-2-123b",
    "irp_aliases": [],
-   "label": "Gemini 2.5 Pro",
+   "label": "Devstral 2 123B",
    "prices": {
-    "input": 1.25,
-    "output": 10
-   }
-  },
-  {
-   "bench_id": "gemini-3.1-flash-lite::default",
-   "context_tokens": 1000000,
-   "core": false,
-   "document": {
-    "model": {
-     "aa_metadata": {
-      "context_window_tokens": 1000000
-     },
-     "benchmarks": {
-      "aa_coding_index": 34.7,
-      "aa_gpqa": 0.822,
-      "aa_hle": 0.172,
-      "aa_intelligence_index": 6.2,
-      "aa_lcr": 0.743333333333333,
-      "aa_livecodebench": null,
-      "aa_math_index": null,
-      "aa_mmlu_pro": null,
-      "aa_scicode": 0.434,
-      "aa_tau2": 0.312865497076023,
-      "aa_tau_banking": 0.0969072164948454,
-      "aa_terminalbench_hard": 0.242424242424242,
-      "aa_terminalbench_v2_1": 0.310861423220974
-     },
-     "designarena": {},
-     "display_name": "Gemini 3.1 Flash-Lite",
-     "family_key": "gemini-3.1-flash-lite",
-     "id": "gemini-3.1-flash-lite::default",
-     "offers": [
-      {
-       "input_per_1m": 0.25,
-       "output_per_1m": 1.5,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.025,
-       "cache_write_per_1m": 0.0833333333333333,
-       "context_length": 1048576,
-       "input_per_1m": 0.25,
-       "output_per_1m": 1.5,
-       "platform": "OpenRouter",
-       "provider": "Google AI Studio"
-      },
-      {
-       "input_per_1m": 0.275,
-       "output_per_1m": 1.65,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      }
-     ],
-     "open_weights": false,
-     "release_date": "2026-03-03",
-     "token_efficiency": {
-      "aa": {
-       "tokens_per_task": {
-        "basis": "measured",
-        "collected_at": "2026-11-04T08:51:51.964Z",
-        "scope": "aa_intelligence_index_benchmark",
-        "value": {
-         "output": 15910.706826771477
-        }
-       }
-      }
-     },
-     "variant": "default"
-    }
-   },
-   "id": "gemini-3.1-flash-lite",
-   "irp_aliases": [],
-   "label": "Gemini 3.1 Flash Lite",
-   "prices": {
-    "input": 0.25,
-    "output": 1.5
+    "input": 0.4,
+    "output": 2
    }
   },
   {
@@ -1769,67 +1789,52 @@
    }
   },
   {
-   "bench_id": "gemini-2.5-flash::non-reasoning",
-   "context_tokens": 1000000,
+   "bench_id": "gemma-4-e2b::reasoning",
+   "context_tokens": 128000,
    "core": false,
    "document": {
     "model": {
      "aa_metadata": {
-      "context_window_tokens": 1000000
+      "context_window_tokens": 128000
      },
      "benchmarks": {
-      "aa_coding_index": null,
-      "aa_gpqa": 0.683,
-      "aa_hle": 0.047,
-      "aa_intelligence_index": 4.5,
-      "aa_lcr": 0.499,
-      "aa_livecodebench": 0.495,
-      "aa_math_index": 60.3,
-      "aa_mmlu_pro": 0.809,
+      "aa_coding_index": 7.2,
+      "aa_gpqa": 0.433,
+      "aa_hle": 0.048,
+      "aa_intelligence_index": 3.4,
+      "aa_lcr": 0.163333333333333,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
       "aa_scicode": null,
-      "aa_tau2": 0.149122807017544,
+      "aa_tau2": 0.207602339181287,
       "aa_tau_banking": null,
-      "aa_terminalbench_hard": 0.121212121212121,
-      "aa_terminalbench_v2_1": null
+      "aa_terminalbench_hard": 0.0303030303030303,
+      "aa_terminalbench_v2_1": 0.00374531835205993
      },
      "designarena": {},
-     "display_name": "Gemini 2.5 Flash (Non-reasoning)",
-     "family_key": "gemini-2.5-flash",
-     "id": "gemini-2.5-flash::non-reasoning",
+     "display_name": "Gemma 4 E2B (Reasoning)",
+     "family_key": "gemma-4-e2b",
+     "id": "gemma-4-e2b::reasoning",
      "offers": [
       {
-       "input_per_1m": 0.3,
-       "output_per_1m": 2.5,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "input_per_1m": 0.3,
-       "output_per_1m": 2.5,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.03,
-       "cache_write_per_1m": 0.0833333333333333,
-       "context_length": 1048576,
-       "input_per_1m": 0.3,
-       "output_per_1m": 2.5,
-       "platform": "OpenRouter",
-       "provider": "Google AI Studio"
+       "input_per_1m": 0.048,
+       "output_per_1m": 0.096,
+       "platform": "AWS Bedrock",
+       "provider": "AWS Bedrock"
       }
      ],
-     "open_weights": false,
-     "release_date": "2025-05-20",
-     "variant": "non-reasoning"
+     "open_weights": true,
+     "release_date": "2026-04-02",
+     "variant": "reasoning"
     }
    },
-   "id": "google/gemini-2.5-flash",
+   "id": "gemma-4-e2b",
    "irp_aliases": [],
-   "label": "Gemini 2.5 Flash",
+   "label": "Gemma 4 E2b",
    "prices": {
-    "input": 0.3,
-    "output": 2.5
+    "input": 0.048,
+    "output": 0.096
    }
   },
   {
@@ -2665,7 +2670,9 @@
     }
    },
    "id": "google/gemma-4-26b-a4b-it",
-   "irp_aliases": [],
+   "irp_aliases": [
+    "gemma-4-26b-a4b"
+   ],
    "label": "Gemma 4 26B A4b It",
    "prices": {
     "input": 0,
@@ -2747,13 +2754,61 @@
    },
    "id": "google/gemma-4-31b-it",
    "irp_aliases": [
-    "gemma-4-31b",
-    "google-gemma-4-31b-instruct"
+    "gemma-4-31b"
    ],
    "label": "Gemma 4 31B It",
    "prices": {
     "input": 0,
     "output": 0.0
+   }
+  },
+  {
+   "bench_id": "gpt-5-codex::high",
+   "context_tokens": 400000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 400000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.837,
+      "aa_hle": 0.278,
+      "aa_intelligence_index": 12.5,
+      "aa_lcr": 0.716666666666667,
+      "aa_livecodebench": 0.84,
+      "aa_math_index": 98.7,
+      "aa_mmlu_pro": 0.865,
+      "aa_scicode": null,
+      "aa_tau2": 0.868421052631579,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": 0.378787878787879,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "GPT-5 Codex (High)",
+     "family_key": "gpt-5-codex",
+     "id": "gpt-5-codex::high",
+     "offers": [
+      {
+       "input_per_1m": 1.25,
+       "output_per_1m": 10,
+       "platform": "Azure AI Foundry",
+       "provider": "Azure AI Foundry"
+      }
+     ],
+     "open_weights": false,
+     "release_date": "2025-09-23",
+     "variant": "high"
+    }
+   },
+   "id": "gpt-5-codex",
+   "irp_aliases": [],
+   "label": "GPT 5 Codex",
+   "prices": {
+    "input": 1.25,
+    "output": 10
    }
   },
   {
@@ -2803,6 +2858,99 @@
    "prices": {
     "input": 1.75,
     "output": 14
+   }
+  },
+  {
+   "bench_id": "grok-4.20-0309::reasoning",
+   "context_tokens": 2000000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 2000000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.885,
+      "aa_hle": 0.324,
+      "aa_intelligence_index": 12.6,
+      "aa_lcr": 0.676666666666667,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
+      "aa_scicode": null,
+      "aa_tau2": 0.964912280701754,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": 0.409090909090909,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "Grok 4.20 0309 (Reasoning)",
+     "family_key": "grok-4.20-0309",
+     "id": "grok-4.20-0309::reasoning",
+     "offers": [],
+     "open_weights": false,
+     "release_date": "2026-03-10",
+     "variant": "reasoning"
+    }
+   },
+   "id": "grok-4.20-0309",
+   "irp_aliases": [
+    "grok-4.20-beta-0309-reasoning"
+   ],
+   "label": "Grok 4.20 0309",
+   "prices": {
+    "input": 0.0,
+    "output": 0.0
+   }
+  },
+  {
+   "bench_id": "grok-4.20-reasoning::default",
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "frontend": {
+       "battles": 3434,
+       "elo": 1111,
+       "modelId": "grok-4.20-0309-reasoning",
+       "winRate": 49.7
+      },
+      "fullstack": {
+       "battles": 2427,
+       "elo": 1101,
+       "modelId": "grok-4.20-0309-reasoning",
+       "winRate": 41.1
+      }
+     },
+     "display_name": "Grok 4.20 Reasoning",
+     "family_key": "grok-4.20-reasoning",
+     "id": "grok-4.20-reasoning::default",
+     "offers": [
+      {
+       "input_per_1m": 1.25,
+       "output_per_1m": 2.5,
+       "platform": "Azure AI Foundry",
+       "provider": "Azure AI Foundry"
+      },
+      {
+       "input_per_1m": 1.25,
+       "output_per_1m": 2.5,
+       "platform": "Google Vertex AI",
+       "provider": "Google Vertex AI"
+      }
+     ],
+     "open_weights": false,
+     "variant": "default"
+    }
+   },
+   "id": "grok-4.20-reasoning",
+   "irp_aliases": [],
+   "label": "Grok 4.20 Reasoning",
+   "prices": {
+    "input": 1.25,
+    "output": 2.5
    }
   },
   {
@@ -3117,36 +3265,37 @@
    }
   },
   {
-   "bench_id": "mercury-2.5::default",
-   "context_tokens": 260000,
+   "bench_id": "longcat-2.0::default",
+   "context_tokens": 1000000,
    "core": false,
    "document": {
     "model": {
      "aa_metadata": {
-      "context_window_tokens": 260000
+      "context_window_tokens": 1000000
      },
      "benchmarks": {
-      "aa_coding_index": null,
-      "aa_gpqa": null,
-      "aa_hle": 0.118,
-      "aa_intelligence_index": 5.3,
-      "aa_lcr": 0.716666666666667,
+      "aa_agentic_index": 15.9,
+      "aa_coding_index": 45.3,
+      "aa_gpqa": 0.78,
+      "aa_hle": 0.337,
+      "aa_intelligence_index": 9.5,
+      "aa_lcr": 0.65,
       "aa_livecodebench": null,
       "aa_math_index": null,
       "aa_mmlu_pro": null,
-      "aa_scicode": 0.385,
+      "aa_scicode": 0.363,
       "aa_tau2": null,
-      "aa_tau_banking": null,
+      "aa_tau_banking": 0.131958762886598,
       "aa_terminalbench_hard": null,
-      "aa_terminalbench_v2_1": null
+      "aa_terminalbench_v2_1": 0.50187265917603
      },
      "designarena": {},
-     "display_name": "Mercury 2.5",
-     "family_key": "mercury-2.5",
-     "id": "mercury-2.5::default",
+     "display_name": "LongCat 2.0",
+     "family_key": "longcat-2.0",
+     "id": "longcat-2.0::default",
      "offers": [],
-     "open_weights": false,
-     "release_date": "2026-09-08",
+     "open_weights": true,
+     "release_date": "2026-06-29",
      "token_efficiency": {
       "aa": {
        "tokens_per_task": {
@@ -3154,7 +3303,7 @@
         "collected_at": "2026-10-27T05:29:24.667Z",
         "scope": "aa_intelligence_index_benchmark",
         "value": {
-         "output": 9097.955024148974
+         "output": 24525.250228477853
         }
        }
       }
@@ -3162,16 +3311,16 @@
      "variant": "default"
     }
    },
-   "id": "mercury-2.5",
+   "id": "longcat-2.0",
    "irp_aliases": [],
-   "label": "Mercury 2.5",
+   "label": "Longcat 2.0",
    "prices": {
     "input": 0.0,
     "output": 0.0
    }
   },
   {
-   "bench_id": "llama-3.1-70b-instruct::default",
+   "bench_id": "magistral-small-1.2::default",
    "context_tokens": 128000,
    "core": false,
    "document": {
@@ -3180,109 +3329,45 @@
       "context_window_tokens": 128000
      },
      "benchmarks": {
-      "aa_coding_index": null,
-      "aa_gpqa": 0.409,
-      "aa_hle": 0.045,
-      "aa_intelligence_index": 2.8,
-      "aa_lcr": null,
-      "aa_livecodebench": 0.232,
-      "aa_math_index": 4,
-      "aa_mmlu_pro": 0.676,
+      "aa_coding_index": 14.7,
+      "aa_gpqa": 0.663,
+      "aa_hle": 0.064,
+      "aa_intelligence_index": 3.8,
+      "aa_lcr": 0.193333333333333,
+      "aa_livecodebench": 0.723,
+      "aa_math_index": 80.3,
+      "aa_mmlu_pro": 0.768,
       "aa_scicode": null,
-      "aa_tau2": 0.152046783625731,
-      "aa_tau_banking": null,
-      "aa_terminalbench_hard": 0.0303030303030303,
-      "aa_terminalbench_v2_1": null
+      "aa_tau2": 0.277777777777778,
+      "aa_tau_banking": 0.045360824742268,
+      "aa_terminalbench_hard": 0.0454545454545455,
+      "aa_terminalbench_v2_1": 0.0449438202247191
      },
      "designarena": {},
-     "display_name": "Llama 3.1 Instruct 70B",
-     "family_key": "llama-3.1-70b-instruct",
-     "id": "llama-3.1-70b-instruct::default",
+     "display_name": "Magistral Small 1.2",
+     "family_key": "magistral-small-1.2",
+     "id": "magistral-small-1.2::default",
      "offers": [
       {
-       "context_length": 131072,
-       "input_per_1m": 0.72,
-       "output_per_1m": 0.72,
-       "platform": "OpenRouter",
-       "provider": "Amazon Bedrock"
+       "input_per_1m": 0.6,
+       "output_per_1m": 1.8,
+       "platform": "AWS Bedrock",
+       "provider": "AWS Bedrock"
       }
      ],
      "open_weights": true,
-     "release_date": "2024-07-23",
+     "release_date": "2025-09-17",
      "variant": "default"
     }
    },
-   "id": "meta-llama/llama-3.1-70b-instruct",
-   "irp_aliases": [],
-   "label": "Llama 3.1 70B Instruct",
+   "id": "magistral-small-1.2",
+   "irp_aliases": [
+    "magistral-small-2509"
+   ],
+   "label": "Magistral Small 1.2",
    "prices": {
-    "input": 0.72,
-    "output": 0.72
-   }
-  },
-  {
-   "bench_id": "llama-3.1-8b-instruct::default",
-   "context_tokens": 128000,
-   "core": false,
-   "document": {
-    "model": {
-     "aa_metadata": {
-      "context_window_tokens": 128000
-     },
-     "benchmarks": {
-      "aa_coding_index": 5.4,
-      "aa_gpqa": 0.259,
-      "aa_hle": 0.053,
-      "aa_intelligence_index": 2.9,
-      "aa_lcr": 0.18,
-      "aa_livecodebench": 0.116,
-      "aa_math_index": 4.3,
-      "aa_mmlu_pro": 0.476,
-      "aa_scicode": null,
-      "aa_tau2": 0.16374269005848,
-      "aa_tau_banking": null,
-      "aa_terminalbench_hard": 0.00757575757575758,
-      "aa_terminalbench_v2_1": 0.0149812734082397
-     },
-     "designarena": {},
-     "display_name": "Llama 3.1 Instruct 8B",
-     "family_key": "llama-3.1-8b-instruct",
-     "id": "llama-3.1-8b-instruct::default",
-     "offers": [
-      {
-       "context_length": 131072,
-       "input_per_1m": 0.02,
-       "output_per_1m": 0.04,
-       "platform": "OpenRouter",
-       "provider": "DeepInfra"
-      },
-      {
-       "cache_read_per_1m": 0.025,
-       "context_length": 131072,
-       "input_per_1m": 0.05,
-       "output_per_1m": 0.08,
-       "platform": "OpenRouter",
-       "provider": "Groq"
-      },
-      {
-       "context_length": 131072,
-       "input_per_1m": 0.22,
-       "output_per_1m": 0.22,
-       "platform": "OpenRouter",
-       "provider": "Amazon Bedrock"
-      }
-     ],
-     "open_weights": true,
-     "release_date": "2024-07-23",
-     "variant": "default"
-    }
-   },
-   "id": "meta-llama/llama-3.1-8b-instruct",
-   "irp_aliases": [],
-   "label": "Llama 3.1 8B Instruct",
-   "prices": {
-    "input": 0.02,
-    "output": 0.04
+    "input": 0.6,
+    "output": 1.8
    }
   },
   {
@@ -3328,7 +3413,9 @@
     }
    },
    "id": "meta-llama/llama-3.2-3b-instruct",
-   "irp_aliases": [],
+   "irp_aliases": [
+    "llama-3.2-3b"
+   ],
    "label": "Llama 3.2 3B Instruct",
    "prices": {
     "input": 0.05,
@@ -3480,59 +3567,62 @@
    }
   },
   {
-   "bench_id": "llama-4-scout::default",
-   "context_tokens": 10000000,
+   "bench_id": "muse-spark-1.1::xhigh",
+   "context_tokens": 1048576,
    "core": false,
    "document": {
     "model": {
      "aa_metadata": {
-      "context_window_tokens": 10000000
+      "context_window_tokens": 1048576
      },
      "benchmarks": {
-      "aa_agentic_index": 0.5,
-      "aa_coding_index": 8.2,
-      "aa_gpqa": 0.587,
-      "aa_hle": 0.038,
-      "aa_intelligence_index": 2.7,
-      "aa_lcr": 0.277,
-      "aa_livecodebench": 0.299,
-      "aa_math_index": 14,
-      "aa_mmlu_pro": 0.752,
-      "aa_scicode": 0.213,
-      "aa_tau2": 0.154970760233918,
-      "aa_tau_banking": 0.0329896907216495,
-      "aa_terminalbench_hard": 0.0151515151515152,
-      "aa_terminalbench_v2_1": 0.0374531835205993,
-      "epoch_eci": 127.69,
+      "aa_agentic_index": 27.5,
+      "aa_coding_agent_index": 54.9,
+      "aa_coding_index": 71.3,
+      "aa_gpqa": 0.898,
+      "aa_hle": 0.462,
+      "aa_intelligence_index": 23.5,
+      "aa_lcr": 0.776666666666667,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
+      "aa_scicode": 0.588,
+      "aa_tau2": null,
+      "aa_tau_banking": 0.317525773195876,
+      "aa_terminalbench_hard": null,
+      "aa_terminalbench_v2_1": 0.779026217228464,
+      "epoch_eci": 154.86,
       "epoch_eci_software": null
      },
-     "designarena": {},
-     "display_name": "Llama 4 Scout",
-     "family_key": "llama-4-scout",
-     "id": "llama-4-scout::default",
+     "designarena": {
+      "frontend": {
+       "battles": 4049,
+       "elo": 1172,
+       "modelId": "evergreen",
+       "winRate": 48.4
+      },
+      "fullstack": {
+       "battles": 1615,
+       "elo": 1243,
+       "modelId": "evergreen",
+       "winRate": 44.5
+      }
+     },
+     "display_name": "Muse Spark 1.1 (Xhigh)",
+     "family_key": "muse-spark-1.1",
+     "id": "muse-spark-1.1::xhigh",
      "offers": [
       {
-       "context_length": 327680,
-       "input_per_1m": 0.1,
-       "output_per_1m": 0.3,
+       "cache_read_per_1m": 0.15,
+       "context_length": 1048576,
+       "input_per_1m": 1.25,
+       "output_per_1m": 4.25,
        "platform": "OpenRouter",
-       "provider": "DeepInfra"
-      },
-      {
-       "input_per_1m": 0.17,
-       "output_per_1m": 0.66,
-       "platform": "AWS Bedrock",
-       "provider": "AWS Bedrock"
-      },
-      {
-       "input_per_1m": 0.25,
-       "output_per_1m": 0.7,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
+       "provider": "Meta"
       }
      ],
-     "open_weights": true,
-     "release_date": "2025-04-05",
+     "open_weights": false,
+     "release_date": "2026-07-09",
      "token_efficiency": {
       "aa": {
        "tokens_per_task": {
@@ -3540,20 +3630,174 @@
         "collected_at": "2026-10-27T05:29:24.667Z",
         "scope": "aa_intelligence_index_benchmark",
         "value": {
-         "output": 1918.1080615755395
+         "output": 55582.279333785715
         }
        }
       }
      },
-     "variant": "default"
+     "variant": "xhigh"
     }
    },
-   "id": "meta-llama/llama-4-scout",
+   "id": "meta/muse-spark-1.1",
    "irp_aliases": [],
-   "label": "Llama 4 Scout",
+   "label": "Muse Spark 1.1",
    "prices": {
-    "input": 0.1,
-    "output": 0.3
+    "input": 1.25,
+    "output": 4.25
+   }
+  },
+  {
+   "bench_id": "muse-spark-1.2::xhigh",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 1048576
+     },
+     "benchmarks": {
+      "aa_agentic_index": 44,
+      "aa_coding_agent_index": 60.3,
+      "aa_coding_index": 72.2,
+      "aa_gpqa": 0.904,
+      "aa_hle": 0.455,
+      "aa_intelligence_index": 29.9,
+      "aa_lcr": 0.79,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
+      "aa_scicode": 0.574,
+      "aa_tau2": null,
+      "aa_tau_banking": 0.348453608247423,
+      "aa_terminalbench_hard": null,
+      "aa_terminalbench_v2_1": 0.801498127340824,
+      "epoch_eci": 154.97,
+      "epoch_eci_software": 151.23659748954967
+     },
+     "designarena": {
+      "frontend": {
+       "battles": 2323,
+       "elo": 1189,
+       "modelId": "muse-spark-1.2",
+       "winRate": 49.7
+      },
+      "fullstack": {
+       "battles": 2071,
+       "elo": 1255,
+       "modelId": "muse-spark-1.2",
+       "winRate": 47
+      }
+     },
+     "display_name": "Muse Spark 1.2 (Xhigh)",
+     "family_key": "muse-spark-1.2",
+     "id": "muse-spark-1.2::xhigh",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.15,
+       "context_length": 1048576,
+       "input_per_1m": 1.25,
+       "output_per_1m": 4.25,
+       "platform": "OpenRouter",
+       "provider": "Meta"
+      }
+     ],
+     "open_weights": false,
+     "release_date": "2026-08-05",
+     "token_efficiency": {
+      "aa": {
+       "tokens_per_task": {
+        "basis": "measured",
+        "collected_at": "2026-10-27T05:29:24.667Z",
+        "scope": "aa_intelligence_index_benchmark",
+        "value": {
+         "output": 47874.47420818148
+        }
+       }
+      }
+     },
+     "variant": "xhigh"
+    }
+   },
+   "id": "meta/muse-spark-1.2",
+   "irp_aliases": [],
+   "label": "Muse Spark 1.2",
+   "prices": {
+    "input": 1.25,
+    "output": 4.25
+   }
+  },
+  {
+   "bench_id": "muse-spark-1.3::max",
+   "context_tokens": 1000000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 1000000
+     },
+     "benchmarks": {
+      "aa_coding_agent_index": 68,
+      "aa_coding_index": 75.8,
+      "aa_gpqa": 0.935,
+      "aa_hle": 0.487,
+      "aa_intelligence_index": 36.6,
+      "aa_lcr": 0.83,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
+      "aa_scicode": 0.588,
+      "aa_tau2": null,
+      "aa_tau_banking": 0.505154639175258,
+      "aa_terminalbench_hard": null,
+      "aa_terminalbench_v2_1": 0.842696629213483,
+      "epoch_eci": 158.2,
+      "epoch_eci_software": 159.34853178743123
+     },
+     "designarena": {},
+     "display_name": "Muse Spark 1.3 (Max)",
+     "family_key": "muse-spark-1.3",
+     "id": "muse-spark-1.3::max",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.15,
+       "context_length": 1048576,
+       "input_per_1m": 1.25,
+       "output_per_1m": 4.25,
+       "platform": "OpenRouter",
+       "provider": "Google"
+      },
+      {
+       "cache_read_per_1m": 0.15,
+       "context_length": 1048576,
+       "input_per_1m": 1.25,
+       "output_per_1m": 4.25,
+       "platform": "OpenRouter",
+       "provider": "Meta"
+      }
+     ],
+     "open_weights": false,
+     "release_date": "2026-09-02",
+     "token_efficiency": {
+      "aa": {
+       "tokens_per_task": {
+        "basis": "measured",
+        "collected_at": "2026-11-04T08:51:51.964Z",
+        "scope": "aa_intelligence_index_benchmark",
+        "value": {
+         "output": 91113.83312355439
+        }
+       }
+      }
+     },
+     "variant": "max"
+    }
+   },
+   "id": "meta/muse-spark-1.3",
+   "irp_aliases": [],
+   "label": "Muse Spark 1.3",
+   "prices": {
+    "input": 1.25,
+    "output": 4.25
    }
   },
   {
@@ -3767,60 +4011,6 @@
    }
   },
   {
-   "bench_id": "mimo-v2.5-pro::reasoning",
-   "context_tokens": 1000000,
-   "core": false,
-   "document": {
-    "model": {
-     "aa_metadata": {
-      "context_window_tokens": 1000000
-     },
-     "benchmarks": {
-      "aa_coding_index": 60.2,
-      "aa_gpqa": 0.866,
-      "aa_hle": 0.357,
-      "aa_intelligence_index": 13.7,
-      "aa_lcr": 0.796666666666667,
-      "aa_livecodebench": null,
-      "aa_math_index": null,
-      "aa_mmlu_pro": null,
-      "aa_scicode": 0.506,
-      "aa_tau2": 0.941520467836257,
-      "aa_tau_banking": 0.0989690721649484,
-      "aa_terminalbench_hard": 0.431818181818182,
-      "aa_terminalbench_v2_1": 0.651685393258427
-     },
-     "designarena": {},
-     "display_name": "MiMo-V2.5-Pro (Reasoning)",
-     "family_key": "mimo-v2.5-pro",
-     "id": "mimo-v2.5-pro::reasoning",
-     "offers": [],
-     "open_weights": true,
-     "release_date": "2026-04-22",
-     "token_efficiency": {
-      "aa": {
-       "tokens_per_task": {
-        "basis": "measured",
-        "collected_at": "2026-10-27T05:29:24.667Z",
-        "scope": "aa_intelligence_index_benchmark",
-        "value": {
-         "output": 29884.92268012666
-        }
-       }
-      }
-     },
-     "variant": "reasoning"
-    }
-   },
-   "id": "mimo-v2.5-pro",
-   "irp_aliases": [],
-   "label": "MiMo V2.5 Pro",
-   "prices": {
-    "input": 0.0,
-    "output": 0.0
-   }
-  },
-  {
    "bench_id": "minimax-m2::default",
    "context_tokens": 204800,
    "core": false,
@@ -3925,7 +4115,9 @@
     }
    },
    "id": "minimax/minimax-m2.5",
-   "irp_aliases": [],
+   "irp_aliases": [
+    "minimax-m2.5-highspeed"
+   ],
    "label": "MiniMax M2.5",
    "prices": {
     "input": 0.3,
@@ -3988,9 +4180,7 @@
     }
    },
    "id": "minimax/minimax-m2.7",
-   "irp_aliases": [
-    "minimax-m2.7-highspeed"
-   ],
+   "irp_aliases": [],
    "label": "MiniMax M2.7",
    "prices": {
     "input": 0.6,
@@ -4177,6 +4367,162 @@
    }
   },
   {
+   "bench_id": "ministral-3-14b::default",
+   "context_tokens": 256000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 256000
+     },
+     "benchmarks": {
+      "aa_agentic_index": 1.1,
+      "aa_coding_index": 14.4,
+      "aa_gpqa": 0.572,
+      "aa_hle": 0.046,
+      "aa_intelligence_index": 2.4,
+      "aa_lcr": 0.263333333333333,
+      "aa_livecodebench": 0.351,
+      "aa_math_index": 30,
+      "aa_mmlu_pro": 0.693,
+      "aa_scicode": 0.238,
+      "aa_tau2": 0.271929824561404,
+      "aa_tau_banking": 0.065979381443299,
+      "aa_terminalbench_hard": 0.0454545454545455,
+      "aa_terminalbench_v2_1": 0.0973782771535581
+     },
+     "designarena": {},
+     "display_name": "Ministral 3 14B",
+     "family_key": "ministral-3-14b",
+     "id": "ministral-3-14b::default",
+     "offers": [
+      {
+       "input_per_1m": 0.2,
+       "output_per_1m": 0.2,
+       "platform": "Mistral",
+       "provider": "Mistral"
+      },
+      {
+       "cache_read_per_1m": 0.02,
+       "context_length": 262144,
+       "input_per_1m": 0.2,
+       "output_per_1m": 0.2,
+       "platform": "OpenRouter",
+       "provider": "Mistral"
+      },
+      {
+       "cache_read_per_1m": 0.022,
+       "context_length": 262144,
+       "input_per_1m": 0.22,
+       "output_per_1m": 0.22,
+       "platform": "OpenRouter",
+       "provider": "Mistral"
+      }
+     ],
+     "open_weights": true,
+     "release_date": "2025-12-02",
+     "token_efficiency": {
+      "aa": {
+       "tokens_per_task": {
+        "basis": "measured",
+        "collected_at": "2026-10-27T05:29:24.667Z",
+        "scope": "aa_intelligence_index_benchmark",
+        "value": {
+         "output": 6016.936604270011
+        }
+       }
+      }
+     },
+     "variant": "default"
+    }
+   },
+   "id": "ministral-3-14b",
+   "irp_aliases": [],
+   "label": "Ministral 3 14B",
+   "prices": {
+    "input": 0.2,
+    "output": 0.2
+   }
+  },
+  {
+   "bench_id": "ministral-3-3b::default",
+   "context_tokens": 256000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 256000
+     },
+     "benchmarks": {
+      "aa_agentic_index": 0.8,
+      "aa_coding_index": 4.8,
+      "aa_gpqa": 0.358,
+      "aa_hle": 0.054,
+      "aa_intelligence_index": 1.8,
+      "aa_lcr": 0.17,
+      "aa_livecodebench": 0.247,
+      "aa_math_index": 22,
+      "aa_mmlu_pro": 0.524,
+      "aa_scicode": 0.153,
+      "aa_tau2": 0.248538011695906,
+      "aa_tau_banking": 0.0474226804123711,
+      "aa_terminalbench_hard": 0,
+      "aa_terminalbench_v2_1": 0
+     },
+     "designarena": {},
+     "display_name": "Ministral 3 3B",
+     "family_key": "ministral-3-3b",
+     "id": "ministral-3-3b::default",
+     "offers": [
+      {
+       "input_per_1m": 0.1,
+       "output_per_1m": 0.1,
+       "platform": "Mistral",
+       "provider": "Mistral"
+      },
+      {
+       "cache_read_per_1m": 0.01,
+       "context_length": 131072,
+       "input_per_1m": 0.1,
+       "output_per_1m": 0.1,
+       "platform": "OpenRouter",
+       "provider": "Mistral"
+      },
+      {
+       "cache_read_per_1m": 0.011,
+       "context_length": 131072,
+       "input_per_1m": 0.11,
+       "output_per_1m": 0.11,
+       "platform": "OpenRouter",
+       "provider": "Mistral"
+      }
+     ],
+     "open_weights": true,
+     "release_date": "2025-12-02",
+     "token_efficiency": {
+      "aa": {
+       "tokens_per_task": {
+        "basis": "measured",
+        "collected_at": "2026-10-27T05:29:24.667Z",
+        "scope": "aa_intelligence_index_benchmark",
+        "value": {
+         "output": 13088.251664646437
+        }
+       }
+      }
+     },
+     "variant": "default"
+    }
+   },
+   "id": "ministral-3-3b",
+   "irp_aliases": [],
+   "label": "Ministral 3 3B",
+   "prices": {
+    "input": 0.1,
+    "output": 0.1
+   }
+  },
+  {
    "bench_id": "ministral-3-8b::default",
    "context_tokens": 256000,
    "core": false,
@@ -4255,69 +4601,7 @@
    }
   },
   {
-   "bench_id": "mistral-large-4::medium",
-   "context_tokens": 1000000,
-   "core": false,
-   "document": {
-    "model": {
-     "aa_metadata": {
-      "context_window_tokens": 1000000
-     },
-     "benchmarks": {
-      "aa_coding_index": null,
-      "aa_gpqa": null,
-      "aa_hle": null,
-      "aa_intelligence_index": 23.1,
-      "aa_lcr": null,
-      "aa_livecodebench": null,
-      "aa_math_index": null,
-      "aa_mmlu_pro": null,
-      "aa_scicode": null,
-      "aa_tau2": null,
-      "aa_tau_banking": null,
-      "aa_terminalbench_hard": null,
-      "aa_terminalbench_v2_1": null
-     },
-     "designarena": {},
-     "display_name": "Mistral Large 4 (Medium)",
-     "family_key": "mistral-large-4",
-     "id": "mistral-large-4::medium",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.07,
-       "input_per_1m": 0.7,
-       "output_per_1m": 2.1,
-       "platform": "Mistral",
-       "provider": "Mistral"
-      }
-     ],
-     "open_weights": true,
-     "release_date": "2026-10-29",
-     "token_efficiency": {
-      "aa": {
-       "tokens_per_task": {
-        "basis": "measured",
-        "collected_at": "2026-11-04T08:51:51.964Z",
-        "scope": "aa_intelligence_index_benchmark",
-        "value": {
-         "output": 56324.47155445095
-        }
-       }
-      }
-     },
-     "variant": "medium"
-    }
-   },
-   "id": "mistral-large-4",
-   "irp_aliases": [],
-   "label": "Mistral Large 4",
-   "prices": {
-    "input": 0.7,
-    "output": 2.1
-   }
-  },
-  {
-   "bench_id": "mistral-small-4::reasoning",
+   "bench_id": "mistral-large-3::default",
    "context_tokens": 256000,
    "core": false,
    "document": {
@@ -4326,72 +4610,70 @@
       "context_window_tokens": 256000
      },
      "benchmarks": {
-      "aa_agentic_index": 1.4,
-      "aa_coding_index": 26.6,
-      "aa_gpqa": 0.769,
-      "aa_hle": 0.099,
-      "aa_intelligence_index": 4.3,
-      "aa_lcr": 0.496666666666667,
-      "aa_livecodebench": null,
-      "aa_math_index": null,
-      "aa_mmlu_pro": null,
-      "aa_scicode": 0.388,
-      "aa_tau2": 0.412280701754386,
-      "aa_tau_banking": 0.0494845360824742,
-      "aa_terminalbench_hard": 0.174242424242424,
-      "aa_terminalbench_v2_1": 0.209737827715356
+      "aa_agentic_index": 2.4,
+      "aa_coding_index": 20.1,
+      "aa_gpqa": 0.68,
+      "aa_hle": 0.042,
+      "aa_intelligence_index": 4.2,
+      "aa_lcr": 0.36,
+      "aa_livecodebench": 0.465,
+      "aa_math_index": 38,
+      "aa_mmlu_pro": 0.807,
+      "aa_scicode": 0.366,
+      "aa_tau2": 0.245614035087719,
+      "aa_tau_banking": 0.0577319587628866,
+      "aa_terminalbench_hard": 0.159090909090909,
+      "aa_terminalbench_v2_1": 0.119850187265918
      },
      "designarena": {},
-     "display_name": "Mistral Small 4 (Reasoning)",
-     "family_key": "mistral-small-4",
-     "id": "mistral-small-4::reasoning",
+     "display_name": "Mistral Large 3",
+     "family_key": "mistral-large-3",
+     "id": "mistral-large-3::default",
      "offers": [
       {
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.6,
-       "platform": "Mistral",
-       "provider": "Mistral"
+       "input_per_1m": 0.5,
+       "output_per_1m": 1.5,
+       "platform": "Azure AI Foundry",
+       "provider": "Azure AI Foundry"
       },
       {
-       "cache_read_per_1m": 0.015,
+       "cache_read_per_1m": 0.05,
        "context_length": 262144,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.6,
+       "input_per_1m": 0.5,
+       "output_per_1m": 1.5,
        "platform": "OpenRouter",
        "provider": "Mistral"
       },
       {
-       "cache_read_per_1m": 0.0165,
-       "context_length": 262144,
-       "input_per_1m": 0.165,
-       "output_per_1m": 0.66,
-       "platform": "OpenRouter",
-       "provider": "Mistral"
+       "input_per_1m": 0.55,
+       "output_per_1m": 1.65,
+       "platform": "Azure AI Foundry",
+       "provider": "Azure AI Foundry"
       }
      ],
      "open_weights": true,
-     "release_date": "2026-03-16",
+     "release_date": "2025-12-02",
      "token_efficiency": {
       "aa": {
        "tokens_per_task": {
         "basis": "measured",
-        "collected_at": "2026-11-04T08:51:51.964Z",
+        "collected_at": "2026-10-27T05:29:24.667Z",
         "scope": "aa_intelligence_index_benchmark",
         "value": {
-         "output": 14400.390823904254
+         "output": 5566.44243010125
         }
        }
       }
      },
-     "variant": "reasoning"
+     "variant": "default"
     }
    },
-   "id": "mistral-small-4",
+   "id": "mistral-large-3",
    "irp_aliases": [],
-   "label": "Mistral Small 4",
+   "label": "Mistral Large 3",
    "prices": {
-    "input": 0.15,
-    "output": 0.6
+    "input": 0.5,
+    "output": 1.5
    }
   },
   {
@@ -4984,6 +5266,48 @@
    }
   },
   {
+   "bench_id": "nemotron-nano-9b-v2::reasoning",
+   "context_tokens": 131072,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 131072
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.57,
+      "aa_hle": 0.049,
+      "aa_intelligence_index": 3.2,
+      "aa_lcr": 0.226666666666667,
+      "aa_livecodebench": 0.724,
+      "aa_math_index": 69.7,
+      "aa_mmlu_pro": 0.742,
+      "aa_scicode": null,
+      "aa_tau2": 0.219298245614035,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": 0.0151515151515152,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "NVIDIA Nemotron Nano 9B V2 (Reasoning)",
+     "family_key": "nemotron-nano-9b-v2",
+     "id": "nemotron-nano-9b-v2::reasoning",
+     "offers": [],
+     "open_weights": true,
+     "release_date": "2025-08-18",
+     "variant": "reasoning"
+    }
+   },
+   "id": "nemotron-nano-9b-v2",
+   "irp_aliases": [],
+   "label": "Nemotron Nano 9B V2",
+   "prices": {
+    "input": 0.0,
+    "output": 0.0
+   }
+  },
+  {
    "bench_id": "nemotron-3-nano-30b-a3b::reasoning",
    "context_tokens": 1000000,
    "core": false,
@@ -5131,9 +5455,7 @@
     }
    },
    "id": "nvidia/nemotron-3-super-120b-a12b",
-   "irp_aliases": [
-    "nemotron-3-super"
-   ],
+   "irp_aliases": [],
    "label": "Nemotron 3 Super 120B A12b",
    "prices": {
     "input": 0.075,
@@ -5224,85 +5546,6 @@
    }
   },
   {
-   "bench_id": "nemotron-3.5-lightning::default",
-   "context_tokens": 1000000,
-   "core": false,
-   "document": {
-    "model": {
-     "aa_metadata": {
-      "context_window_tokens": 1000000
-     },
-     "benchmarks": {
-      "aa_agentic_index": 6.1,
-      "aa_coding_index": 26.8,
-      "aa_gpqa": 0.743,
-      "aa_hle": 0.106,
-      "aa_intelligence_index": 5.5,
-      "aa_lcr": 0.603333333333333,
-      "aa_livecodebench": null,
-      "aa_math_index": null,
-      "aa_mmlu_pro": null,
-      "aa_scicode": 0.321,
-      "aa_tau2": null,
-      "aa_tau_banking": 0.088659793814433,
-      "aa_terminalbench_hard": null,
-      "aa_terminalbench_v2_1": 0.243445692883895
-     },
-     "designarena": {},
-     "display_name": "Nemotron 3.5 Lightning",
-     "family_key": "nemotron-3.5-lightning",
-     "id": "nemotron-3.5-lightning::default",
-     "offers": [
-      {
-       "context_length": 1000000,
-       "input_per_1m": 0,
-       "output_per_1m": 0,
-       "platform": "OpenRouter",
-       "provider": "Nvidia"
-      },
-      {
-       "cache_read_per_1m": 0.01,
-       "context_length": 262144,
-       "input_per_1m": 0.02,
-       "output_per_1m": 0.096,
-       "platform": "OpenRouter",
-       "provider": "Darkbloom"
-      },
-      {
-       "cache_read_per_1m": 0.01,
-       "context_length": 1048576,
-       "input_per_1m": 0.05,
-       "output_per_1m": 0.16,
-       "platform": "OpenRouter",
-       "provider": "ModelRun"
-      }
-     ],
-     "open_weights": true,
-     "release_date": "2026-08-11",
-     "token_efficiency": {
-      "aa": {
-       "tokens_per_task": {
-        "basis": "measured",
-        "collected_at": "2026-11-04T08:51:51.964Z",
-        "scope": "aa_intelligence_index_benchmark",
-        "value": {
-         "output": 65026.1687297589
-        }
-       }
-      }
-     },
-     "variant": "default"
-    }
-   },
-   "id": "nvidia/nemotron-3.5-lightning",
-   "irp_aliases": [],
-   "label": "Nemotron 3.5 Lightning",
-   "prices": {
-    "input": 0,
-    "output": 0.0
-   }
-  },
-  {
    "bench_id": "nemotron-3.5-super-vl::default",
    "context_tokens": 1000000,
    "core": false,
@@ -5380,6 +5623,73 @@
    "prices": {
     "input": 0,
     "output": 0.0
+   }
+  },
+  {
+   "bench_id": "gpt-4.1::default",
+   "context_tokens": 1000000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 1000000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.666,
+      "aa_hle": 0.042,
+      "aa_intelligence_index": 5.4,
+      "aa_lcr": 0.683333333333333,
+      "aa_livecodebench": 0.457,
+      "aa_math_index": 34.7,
+      "aa_mmlu_pro": 0.806,
+      "aa_scicode": null,
+      "aa_tau2": 0.470760233918129,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": 0.136363636363636,
+      "aa_terminalbench_v2_1": null,
+      "epoch_eci": 136.08,
+      "epoch_eci_software": 138.95812256348677
+     },
+     "designarena": {},
+     "display_name": "GPT-4.1",
+     "family_key": "gpt-4.1",
+     "id": "gpt-4.1::default",
+     "offers": [
+      {
+       "input_per_1m": 2,
+       "output_per_1m": 8,
+       "platform": "Azure AI Foundry",
+       "provider": "Azure AI Foundry"
+      },
+      {
+       "cache_read_per_1m": 0.5,
+       "context_length": 1047576,
+       "input_per_1m": 2,
+       "output_per_1m": 8,
+       "platform": "OpenRouter",
+       "provider": "Azure"
+      },
+      {
+       "cache_read_per_1m": 0.5,
+       "context_length": 1047576,
+       "input_per_1m": 2,
+       "output_per_1m": 8,
+       "platform": "OpenRouter",
+       "provider": "OpenAI"
+      }
+     ],
+     "open_weights": false,
+     "release_date": "2025-04-14",
+     "variant": "default"
+    }
+   },
+   "id": "openai/gpt-4.1",
+   "irp_aliases": [],
+   "label": "GPT 4.1",
+   "prices": {
+    "input": 2,
+    "output": 8
    }
   },
   {
@@ -6802,7 +7112,157 @@
    }
   },
   {
-   "bench_id": "qwen3-14b::reasoning",
+   "bench_id": "sonar::default",
+   "context_tokens": 127000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 127000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.471,
+      "aa_hle": 0.049,
+      "aa_intelligence_index": 3.4,
+      "aa_lcr": null,
+      "aa_livecodebench": 0.295,
+      "aa_math_index": null,
+      "aa_mmlu_pro": 0.689,
+      "aa_scicode": null,
+      "aa_tau2": null,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": null,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "Sonar",
+     "family_key": "sonar",
+     "id": "sonar::default",
+     "offers": [
+      {
+       "context_length": 127072,
+       "input_per_1m": 1,
+       "output_per_1m": 1,
+       "platform": "OpenRouter",
+       "provider": "Perplexity"
+      }
+     ],
+     "open_weights": false,
+     "release_date": "2025-01-21",
+     "variant": "default"
+    }
+   },
+   "id": "perplexity/sonar",
+   "irp_aliases": [],
+   "label": "Sonar",
+   "prices": {
+    "input": 1,
+    "output": 1
+   }
+  },
+  {
+   "bench_id": "sonar-pro::default",
+   "context_tokens": 200000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 200000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.578,
+      "aa_hle": 0.066,
+      "aa_intelligence_index": 3.3,
+      "aa_lcr": null,
+      "aa_livecodebench": 0.275,
+      "aa_math_index": null,
+      "aa_mmlu_pro": 0.755,
+      "aa_scicode": null,
+      "aa_tau2": null,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": null,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "Sonar Pro",
+     "family_key": "sonar-pro",
+     "id": "sonar-pro::default",
+     "offers": [
+      {
+       "context_length": 200000,
+       "input_per_1m": 3,
+       "output_per_1m": 15,
+       "platform": "OpenRouter",
+       "provider": "Perplexity"
+      }
+     ],
+     "open_weights": false,
+     "release_date": "2025-01-21",
+     "variant": "default"
+    }
+   },
+   "id": "perplexity/sonar-pro",
+   "irp_aliases": [],
+   "label": "Sonar Pro",
+   "prices": {
+    "input": 3,
+    "output": 15
+   }
+  },
+  {
+   "bench_id": "sonar-reasoning-pro::default",
+   "context_tokens": 127000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 127000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": null,
+      "aa_hle": null,
+      "aa_intelligence_index": 5.2,
+      "aa_lcr": null,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
+      "aa_scicode": null,
+      "aa_tau2": null,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": null,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "Sonar Reasoning Pro",
+     "family_key": "sonar-reasoning-pro",
+     "id": "sonar-reasoning-pro::default",
+     "offers": [
+      {
+       "context_length": 128000,
+       "input_per_1m": 2,
+       "output_per_1m": 8,
+       "platform": "OpenRouter",
+       "provider": "Perplexity"
+      }
+     ],
+     "open_weights": false,
+     "release_date": "2025-01-28",
+     "variant": "default"
+    }
+   },
+   "id": "perplexity/sonar-reasoning-pro",
+   "irp_aliases": [],
+   "label": "Sonar Reasoning Pro",
+   "prices": {
+    "input": 2,
+    "output": 8
+   }
+  },
+  {
+   "bench_id": "qwen3-32b::reasoning",
    "context_tokens": 32768,
    "core": false,
    "document": {
@@ -6812,92 +7272,48 @@
      },
      "benchmarks": {
       "aa_agentic_index": 0.9,
-      "aa_coding_index": 13.8,
-      "aa_gpqa": 0.604,
-      "aa_hle": 0.045,
-      "aa_intelligence_index": 2.7,
+      "aa_coding_index": 15.3,
+      "aa_gpqa": 0.668,
+      "aa_hle": 0.074,
+      "aa_intelligence_index": 3.1,
       "aa_lcr": 0,
-      "aa_livecodebench": 0.523,
-      "aa_math_index": 55.7,
-      "aa_mmlu_pro": 0.774,
-      "aa_scicode": 0.307,
-      "aa_tau2": 0.345029239766082,
-      "aa_tau_banking": 0.0556701030927835,
-      "aa_terminalbench_hard": 0.0378787878787879,
-      "aa_terminalbench_v2_1": 0.048689138576779,
-      "epoch_eci": 136.09,
+      "aa_livecodebench": 0.546,
+      "aa_math_index": 73,
+      "aa_mmlu_pro": 0.798,
+      "aa_scicode": 0.36,
+      "aa_tau2": 0.298245614035088,
+      "aa_tau_banking": 0.0536082474226804,
+      "aa_terminalbench_hard": 0.0303030303030303,
+      "aa_terminalbench_v2_1": 0.052434456928839,
+      "epoch_eci": 136.87,
       "epoch_eci_software": null
      },
      "designarena": {},
-     "display_name": "Qwen3 14B (Reasoning)",
-     "family_key": "qwen3-14b",
-     "id": "qwen3-14b::reasoning",
+     "display_name": "Qwen3 32B (Reasoning)",
+     "family_key": "qwen3-32b",
+     "id": "qwen3-32b::reasoning",
      "offers": [
       {
        "context_length": 40960,
-       "input_per_1m": 0.12,
-       "output_per_1m": 0.24,
+       "input_per_1m": 0.08,
+       "output_per_1m": 0.28,
        "platform": "OpenRouter",
        "provider": "DeepInfra"
       },
       {
-       "context_length": 40960,
-       "input_per_1m": 0.17,
-       "output_per_1m": 0.34,
+       "cache_read_per_1m": 0.09,
+       "context_length": 20000,
+       "input_per_1m": 0.14,
+       "output_per_1m": 0.4,
        "platform": "OpenRouter",
-       "provider": "NextBit"
-      }
-     ],
-     "open_weights": true,
-     "release_date": "2025-04-28",
-     "variant": "reasoning"
-    }
-   },
-   "id": "qwen/qwen3-14b",
-   "irp_aliases": [],
-   "label": "Qwen3 14B",
-   "prices": {
-    "input": 0.12,
-    "output": 0.24
-   }
-  },
-  {
-   "bench_id": "qwen3-30b-a3b::reasoning",
-   "context_tokens": 32768,
-   "core": false,
-   "document": {
-    "model": {
-     "aa_metadata": {
-      "context_window_tokens": 32768
-     },
-     "benchmarks": {
-      "aa_coding_index": null,
-      "aa_gpqa": 0.616,
-      "aa_hle": 0.062,
-      "aa_intelligence_index": 3.3,
-      "aa_lcr": 0,
-      "aa_livecodebench": 0.506,
-      "aa_math_index": 72.3,
-      "aa_mmlu_pro": 0.777,
-      "aa_scicode": null,
-      "aa_tau2": 0.260233918128655,
-      "aa_tau_banking": null,
-      "aa_terminalbench_hard": 0.0227272727272727,
-      "aa_terminalbench_v2_1": null,
-      "epoch_eci": 134.18,
-      "epoch_eci_software": null
-     },
-     "designarena": {},
-     "display_name": "Qwen3 30B A3B (Reasoning)",
-     "family_key": "qwen3-30b-a3b",
-     "id": "qwen3-30b-a3b::reasoning",
-     "offers": [
+       "provider": "Tenstorrent"
+      },
       {
-       "context_length": 40960,
-       "input_per_1m": 0.12,
-       "output_per_1m": 0.5,
+       "context_length": 131072,
+       "input_per_1m": 0.14,
+       "output_per_1m": 0.57,
        "platform": "OpenRouter",
-       "provider": "DeepInfra"
+       "provider": "SiliconFlow"
       }
      ],
      "open_weights": true,
@@ -6905,12 +7321,12 @@
      "variant": "reasoning"
     }
    },
-   "id": "qwen/qwen3-30b-a3b",
+   "id": "qwen/qwen3-32b",
    "irp_aliases": [],
-   "label": "Qwen3 30B A3b",
+   "label": "Qwen3 32B",
    "prices": {
-    "input": 0.12,
-    "output": 0.5
+    "input": 0.08,
+    "output": 0.28
    }
   },
   {
@@ -7039,9 +7455,7 @@
     }
    },
    "id": "qwen/qwen3-coder-next",
-   "irp_aliases": [
-    "qwen3-coder-next-80b"
-   ],
+   "irp_aliases": [],
    "label": "Qwen3 Coder Next",
    "prices": {
     "input": 0.12,
@@ -7234,6 +7648,69 @@
    "prices": {
     "input": 0.15,
     "output": 0.6
+   }
+  },
+  {
+   "bench_id": "qwen3.5-122b-a10b::reasoning",
+   "context_tokens": 262144,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 262144
+     },
+     "benchmarks": {
+      "aa_agentic_index": 9.6,
+      "aa_coding_index": 45.7,
+      "aa_gpqa": 0.857,
+      "aa_hle": 0.252,
+      "aa_intelligence_index": 6.2,
+      "aa_lcr": 0.763333333333333,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
+      "aa_scicode": 0.397,
+      "aa_tau2": 0.935672514619883,
+      "aa_tau_banking": 0.152577319587629,
+      "aa_terminalbench_hard": 0.310606060606061,
+      "aa_terminalbench_v2_1": 0.47565543071161
+     },
+     "designarena": {},
+     "display_name": "Qwen3.5 122B A10B (Reasoning)",
+     "family_key": "qwen3.5-122b-a10b",
+     "id": "qwen3.5-122b-a10b::reasoning",
+     "offers": [
+      {
+       "context_length": 262144,
+       "input_per_1m": 0.26,
+       "output_per_1m": 2.08,
+       "platform": "OpenRouter",
+       "provider": "Alibaba"
+      }
+     ],
+     "open_weights": true,
+     "release_date": "2026-02-24",
+     "token_efficiency": {
+      "aa": {
+       "tokens_per_task": {
+        "basis": "measured",
+        "collected_at": "2026-10-27T05:29:24.667Z",
+        "scope": "aa_intelligence_index_benchmark",
+        "value": {
+         "output": 17114.45983788592
+        }
+       }
+      }
+     },
+     "variant": "reasoning"
+    }
+   },
+   "id": "qwen/qwen3.5-122b-a10b",
+   "irp_aliases": [],
+   "label": "Qwen3.5 122B A10b",
+   "prices": {
+    "input": 0.26,
+    "output": 2.08
    }
   },
   {
@@ -7985,6 +8462,81 @@
    }
   },
   {
+   "bench_id": "qwen3.8-max-0902::default",
+   "context_tokens": 983616,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 983616
+     },
+     "benchmarks": {
+      "aa_agentic_index": 56.1,
+      "aa_coding_index": 76.2,
+      "aa_gpqa": 0.928,
+      "aa_hle": 0.431,
+      "aa_intelligence_index": 33.7,
+      "aa_lcr": 0.803333333333333,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
+      "aa_scicode": 0.521,
+      "aa_tau2": null,
+      "aa_tau_banking": 0.478350515463918,
+      "aa_terminalbench_hard": null,
+      "aa_terminalbench_v2_1": 0.887640449438202,
+      "epoch_eci": 155.95,
+      "epoch_eci_software": 157.9666556258682
+     },
+     "designarena": {},
+     "display_name": "Qwen3.8 Max (0902)",
+     "family_key": "qwen3.8-max-0902",
+     "id": "qwen3.8-max-0902::default",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.25,
+       "context_length": 1000000,
+       "input_per_1m": 2,
+       "output_per_1m": 6,
+       "platform": "OpenRouter",
+       "provider": "Alibaba"
+      },
+      {
+       "cache_read_per_1m": 0.25,
+       "cache_write_per_1m": 2.5,
+       "context_length": 1000000,
+       "input_per_1m": 2,
+       "output_per_1m": 6,
+       "platform": "OpenRouter",
+       "provider": "Alibaba"
+      }
+     ],
+     "open_weights": false,
+     "release_date": "2026-09-02",
+     "token_efficiency": {
+      "aa": {
+       "tokens_per_task": {
+        "basis": "measured",
+        "collected_at": "2026-11-04T08:51:51.964Z",
+        "scope": "aa_intelligence_index_benchmark",
+        "value": {
+         "output": 170793.96151414607
+        }
+       }
+      }
+     },
+     "variant": "default"
+    }
+   },
+   "id": "qwen/qwen3.8-max-0902",
+   "irp_aliases": [],
+   "label": "Qwen3.8 Max 0902",
+   "prices": {
+    "input": 2,
+    "output": 6
+   }
+  },
+  {
    "bench_id": "qwen3-235b-a22b-2507-instruct::default",
    "context_tokens": 256000,
    "core": false,
@@ -8278,86 +8830,6 @@
    }
   },
   {
-   "bench_id": "qwen3.8-flash-next::default",
-   "context_tokens": 256000,
-   "core": false,
-   "document": {
-    "model": {
-     "aa_metadata": {
-      "context_window_tokens": 256000
-     },
-     "benchmarks": {
-      "aa_coding_index": 73.1,
-      "aa_gpqa": 0.923,
-      "aa_hle": 0.38,
-      "aa_intelligence_index": 30.1,
-      "aa_lcr": 0.796666666666667,
-      "aa_livecodebench": null,
-      "aa_math_index": null,
-      "aa_mmlu_pro": null,
-      "aa_scicode": 0.506,
-      "aa_tau2": null,
-      "aa_tau_banking": 0.45360824742268,
-      "aa_terminalbench_hard": null,
-      "aa_terminalbench_v2_1": 0.861423220973783
-     },
-     "designarena": {},
-     "display_name": "Qwen3.8-Flash-Next",
-     "family_key": "qwen3.8-flash-next",
-     "id": "qwen3.8-flash-next::default",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.016,
-       "context_length": 1000000,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.47,
-       "platform": "OpenRouter",
-       "provider": "Alibaba"
-      },
-      {
-       "cache_read_per_1m": 0.016,
-       "cache_write_per_1m": 0.2,
-       "context_length": 1000000,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.47,
-       "platform": "OpenRouter",
-       "provider": "Alibaba"
-      },
-      {
-       "cache_read_per_1m": 0.03,
-       "context_length": 262144,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.5,
-       "platform": "OpenRouter",
-       "provider": "Featherless"
-      }
-     ],
-     "open_weights": true,
-     "release_date": "2026-08-26",
-     "token_efficiency": {
-      "aa": {
-       "tokens_per_task": {
-        "basis": "measured",
-        "collected_at": "2026-10-27T05:29:24.667Z",
-        "scope": "aa_intelligence_index_benchmark",
-        "value": {
-         "output": 107884.70441134622
-        }
-       }
-      }
-     },
-     "variant": "default"
-    }
-   },
-   "id": "qwen3.8-flash-next",
-   "irp_aliases": [],
-   "label": "Qwen3.8 Flash Next",
-   "prices": {
-    "input": 0.15,
-    "output": 0.47
-   }
-  },
-  {
    "bench_id": "qwen3.8-max::default",
    "context_tokens": 1000000,
    "core": false,
@@ -8423,6 +8895,48 @@
    "id": "qwen3.8-max",
    "irp_aliases": [],
    "label": "Qwen3.8 Max",
+   "prices": {
+    "input": 0.0,
+    "output": 0.0
+   }
+  },
+  {
+   "bench_id": "step-3.5-flash::default",
+   "context_tokens": 256000,
+   "core": false,
+   "document": {
+    "model": {
+     "aa_metadata": {
+      "context_window_tokens": 256000
+     },
+     "benchmarks": {
+      "aa_coding_index": null,
+      "aa_gpqa": 0.831,
+      "aa_hle": 0.211,
+      "aa_intelligence_index": 6.3,
+      "aa_lcr": 0.5,
+      "aa_livecodebench": null,
+      "aa_math_index": null,
+      "aa_mmlu_pro": null,
+      "aa_scicode": null,
+      "aa_tau2": 0.944444444444444,
+      "aa_tau_banking": null,
+      "aa_terminalbench_hard": 0.272727272727273,
+      "aa_terminalbench_v2_1": null
+     },
+     "designarena": {},
+     "display_name": "Step 3.5 Flash",
+     "family_key": "step-3.5-flash",
+     "id": "step-3.5-flash::default",
+     "offers": [],
+     "open_weights": true,
+     "release_date": "2026-02-02",
+     "variant": "default"
+    }
+   },
+   "id": "step-3.5-flash",
+   "irp_aliases": [],
+   "label": "Step 3.5 Flash",
    "prices": {
     "input": 0.0,
     "output": 0.0
