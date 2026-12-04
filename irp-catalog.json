@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:29:13Z",
+ "generated_at": "2026-12-04T09:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -2908,7 +2908,7 @@
      "designarena": {
       "frontend": {
        "battles": 3434,
-       "elo": 1109,
+       "elo": 1107,
        "modelId": "grok-4.20-0309-reasoning",
        "winRate": 49.7
       },
@@ -3158,10 +3158,10 @@
      "id": "ling-3.1-flash::default",
      "offers": [
       {
-       "cache_read_per_1m": 0.015,
+       "cache_read_per_1m": 0.06,
        "context_length": 1048576,
-       "input_per_1m": 0.075,
-       "output_per_1m": 0.225,
+       "input_per_1m": 0.3,
+       "output_per_1m": 0.9,
        "platform": "OpenRouter",
        "provider": "Ant Digital"
       }
@@ -3187,8 +3187,8 @@
    "irp_aliases": [],
    "label": "Ling 3.1 Flash",
    "prices": {
-    "input": 0.075,
-    "output": 0.225
+    "input": 0.3,
+    "output": 0.9
    }
   },
   {
@@ -3622,8 +3622,8 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4063,
-       "elo": 1171,
+       "battles": 4064,
+       "elo": 1168,
        "modelId": "evergreen",
        "winRate": 48.4
       },
@@ -3702,10 +3702,10 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 2334,
-       "elo": 1186,
+       "battles": 2340,
+       "elo": 1184,
        "modelId": "muse-spark-1.2",
-       "winRate": 49.5
+       "winRate": 49.4
       },
       "fullstack": {
        "battles": 2092,
@@ -8995,7 +8995,7 @@
      "designarena": {
       "frontend": {
        "battles": 2838,
-       "elo": 1279,
+       "elo": 1277,
        "modelId": "california",
        "winRate": 55.4
       }
