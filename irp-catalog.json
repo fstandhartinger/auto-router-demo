@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:23:03Z",
+ "generated_at": "2026-12-04T15:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -2649,12 +2649,12 @@
        "provider": "Darkbloom"
       },
       {
-       "cache_read_per_1m": 0.03588,
-       "context_length": 262142,
-       "input_per_1m": 0.06164,
-       "output_per_1m": 0.2668,
+       "cache_read_per_1m": 0.025,
+       "context_length": 262144,
+       "input_per_1m": 0.051,
+       "output_per_1m": 0.183,
        "platform": "OpenRouter",
-       "provider": "Io Net"
+       "provider": "PrimeIntellect"
       }
      ],
      "open_weights": true,
@@ -5027,7 +5027,7 @@
      "designarena": {
       "fullstack": {
        "battles": 5985,
-       "elo": 1202,
+       "elo": 1201,
        "modelId": "kimi-k2.6",
        "winRate": 49.4
       }
@@ -5053,12 +5053,12 @@
        "provider": "CoreWeave"
       },
       {
-       "cache_read_per_1m": 0.35,
+       "cache_read_per_1m": 0.16,
        "context_length": 262144,
-       "input_per_1m": 0.7,
-       "output_per_1m": 3.5,
+       "input_per_1m": 0.6825,
+       "output_per_1m": 3.6,
        "platform": "OpenRouter",
-       "provider": "Crusoe"
+       "provider": "Inceptron"
       }
      ],
      "open_weights": true,
@@ -5250,13 +5250,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1268,
-       "elo": 1290,
+       "battles": 1270,
+       "elo": 1288,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 60.1
+       "winRate": 60
       },
       "fullstack": {
-       "battles": 633,
+       "battles": 634,
        "elo": 1391,
        "modelId": "kimi-k3.1-pro",
        "winRate": 61.5
@@ -5644,11 +5644,11 @@
       },
       {
        "cache_read_per_1m": 0.01,
-       "context_length": 1048576,
+       "context_length": 262144,
        "input_per_1m": 0.05,
-       "output_per_1m": 0.16,
+       "output_per_1m": 0.2,
        "platform": "OpenRouter",
-       "provider": "ModelRun"
+       "provider": "Fireworks"
       }
      ],
      "open_weights": true,
@@ -6206,7 +6206,7 @@
      "designarena": {
       "frontend": {
        "battles": 3320,
-       "elo": 1023,
+       "elo": 1021,
        "modelId": "gpt-5.4",
        "winRate": 40.3
       },
@@ -6891,16 +6891,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 647,
-       "elo": 1341,
+       "battles": 651,
+       "elo": 1335,
        "modelId": "gpt-6.2-astra-max",
-       "winRate": 68.6
+       "winRate": 68.2
       },
       "fullstack": {
-       "battles": 404,
-       "elo": 1432,
+       "battles": 405,
+       "elo": 1433,
        "modelId": "gpt-6.2-astra-max",
-       "winRate": 68.3
+       "winRate": 68.4
       }
      },
      "display_name": "GPT 6.2 Astra",
@@ -8733,13 +8733,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1912,
-       "elo": 1267,
+       "battles": 1913,
+       "elo": 1265,
        "modelId": "qwen3.8-max",
        "winRate": 59.8
       },
       "fullstack": {
-       "battles": 1347,
+       "battles": 1348,
        "elo": 1350,
        "modelId": "qwen3.8-max",
        "winRate": 61.8
@@ -9199,8 +9199,8 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6091,
-       "elo": 1182,
+       "battles": 6092,
+       "elo": 1180,
        "modelId": "yoda",
        "winRate": 52.9
       },
@@ -9362,10 +9362,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 303,
+       "battles": 304,
        "elo": 1326,
        "modelId": "grok-4.7",
-       "winRate": 50.5
+       "winRate": 50.7
       }
      },
      "display_name": "Grok 4.7 (High)",
