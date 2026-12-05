@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:30:14Z",
+ "generated_at": "2026-12-05T12:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1690,7 +1690,7 @@
       },
       "fullstack": {
        "battles": 1788,
-       "elo": 1160,
+       "elo": 1159,
        "modelId": "kimi-k2.5",
        "winRate": 54.4
       }
@@ -2628,16 +2628,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 3223,
+       "battles": 3231,
        "elo": 1171,
        "modelId": "qwen3.7-max",
-       "winRate": 48.1
+       "winRate": 48
       },
       "fullstack": {
-       "battles": 1561,
+       "battles": 1568,
        "elo": 1239,
        "modelId": "qwen3.7-max",
-       "winRate": 47
+       "winRate": 47.1
       }
      },
      "display_name": "Qwen3.7 Max",
