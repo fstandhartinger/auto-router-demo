@@ -14,11 +14,13 @@ RUN apt-get update \
 
 WORKDIR /srv
 
+COPY app/retired_aa.py /tmp/retired_aa.py
 RUN git clone --filter=blob:none --no-checkout "$ROUTER_REPO" /tmp/router \
  && git -C /tmp/router checkout --quiet "$ROUTER_REF" \
  && cp -r /tmp/router/auto_router /srv/auto_router \
+ && python /tmp/retired_aa.py /srv/auto_router/data/bench-snapshot.json \
  && echo "$ROUTER_REF" > /srv/ROUTER_REF \
- && rm -rf /tmp/router
+ && rm -rf /tmp/router /tmp/retired_aa.py
 
 COPY requirements.txt /srv/requirements.txt
 RUN pip install --no-cache-dir -r /srv/requirements.txt
