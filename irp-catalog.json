@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:28:26Z",
+ "generated_at": "2026-12-06T09:23:04Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -547,25 +547,9 @@
    "document": {
     "model": {
      "benchmarks": {
-      "aa_agentic_index": 33.1,
-      "aa_coding_agent_index": 38.6,
-      "epoch_eci": 152.74,
-      "epoch_eci_software": 151.3158683067312
+      "aa_coding_agent_index": 38.6
      },
-     "designarena": {
-      "frontend": {
-       "battles": 2825,
-       "elo": 1153,
-       "modelId": "claude-sonnet-4-6",
-       "winRate": 56.9
-      },
-      "fullstack": {
-       "battles": 2030,
-       "elo": 1259,
-       "modelId": "claude-sonnet-4-6",
-       "winRate": 64.3
-      }
-     },
+     "designarena": {},
      "display_name": "Sonnet 4.6 (medium)",
      "family_key": "claude-sonnet-4.6",
      "id": "claude-sonnet-4.6::medium",
@@ -743,9 +727,7 @@
    "document": {
     "model": {
      "benchmarks": {
-      "aa_coding_agent_index": 32.8,
-      "epoch_eci": 150.15,
-      "epoch_eci_software": 147.03681594973332
+      "aa_coding_agent_index": 32.8
      },
      "designarena": {},
      "display_name": "DeepSeek V4 Pro 0424 (High)",
@@ -1091,6 +1073,7 @@
    "document": {
     "model": {
      "benchmarks": {
+      "aa_coding_agent_index_v2_1": 45.5,
       "epoch_eci": 166.28,
       "epoch_eci_software": 165.37678456087468
      },
@@ -1155,6 +1138,7 @@
    "document": {
     "model": {
      "benchmarks": {
+      "aa_coding_agent_index_v2_1": 55.5,
       "epoch_eci": 168.89,
       "epoch_eci_software": 168.4745415891346
      },
@@ -1415,6 +1399,7 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index": 68,
+      "aa_coding_agent_index_v2_1": 36.8,
       "epoch_eci": 158.05,
       "epoch_eci_software": 159.32041682632055
      },
@@ -1637,18 +1622,9 @@
    "document": {
     "model": {
      "benchmarks": {
-      "aa_coding_agent_index": 33.9,
-      "epoch_eci": 151.72,
-      "epoch_eci_software": 149.8309661651644
+      "aa_coding_agent_index": 33.9
      },
-     "designarena": {
-      "fullstack": {
-       "battles": 5986,
-       "elo": 1201,
-       "modelId": "kimi-k2.6",
-       "winRate": 49.4
-      }
-     },
+     "designarena": {},
      "display_name": "Kimi K2.6",
      "family_key": "kimi-k2.6",
      "id": "kimi-k2.6::default",
@@ -1761,25 +1737,9 @@
    "document": {
     "model": {
      "benchmarks": {
-      "aa_agentic_index": 50.6,
-      "aa_coding_agent_index": 62.6,
-      "epoch_eci": 158.37,
-      "epoch_eci_software": 160.56700493639116
+      "aa_coding_agent_index": 62.6
      },
-     "designarena": {
-      "frontend": {
-       "battles": 2456,
-       "elo": 1261,
-       "modelId": "kimi-k3",
-       "winRate": 57.9
-      },
-      "fullstack": {
-       "battles": 1490,
-       "elo": 1359,
-       "modelId": "kimi-k3",
-       "winRate": 60.9
-      }
-     },
+     "designarena": {},
      "display_name": "Kimi K3",
      "family_key": "kimi-k3",
      "id": "kimi-k3::default",
@@ -1830,6 +1790,7 @@
    "document": {
     "model": {
      "benchmarks": {
+      "aa_coding_agent_index_v2_1": 48.6,
       "epoch_eci": 160.92,
       "epoch_eci_software": 158.76313718515928
      },
@@ -2077,25 +2038,9 @@
    "document": {
     "model": {
      "benchmarks": {
-      "aa_agentic_index": 37.3,
-      "aa_coding_agent_index": 51.2,
-      "epoch_eci": 160.05,
-      "epoch_eci_software": 158.95310194106122
+      "aa_coding_agent_index": 51.2
      },
-     "designarena": {
-      "frontend": {
-       "battles": 5344,
-       "elo": 1080,
-       "modelId": "gpt-5.5",
-       "winRate": 42.6
-      },
-      "fullstack": {
-       "battles": 3537,
-       "elo": 1135,
-       "modelId": "gpt-5.5",
-       "winRate": 43.1
-      }
-     },
+     "designarena": {},
      "display_name": "GPT-5.5 (Medium)",
      "family_key": "gpt-5.5",
      "id": "gpt-5.5::medium",
@@ -2518,10 +2463,7 @@
    "document": {
     "model": {
      "benchmarks": {
-      "aa_agentic_index": 19.7,
-      "aa_coding_agent_index": 38.1,
-      "epoch_eci": 147.9,
-      "epoch_eci_software": null
+      "aa_coding_agent_index": 38.1
      },
      "designarena": {},
      "display_name": "Qwen3.7 Plus (thinking)",
@@ -2566,6 +2508,7 @@
      "benchmarks": {
       "aa_agentic_index": 49.9,
       "aa_coding_agent_index": 61.3,
+      "aa_coding_agent_index_v2_1": 32.7,
       "epoch_eci": 157.45,
       "epoch_eci_software": 158.46858666429097
      },
