@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:23:01Z",
+ "generated_at": "2026-12-06T00:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -2070,7 +2070,7 @@
       },
       "fullstack": {
        "battles": 2166,
-       "elo": 1089,
+       "elo": 1088,
        "modelId": "gpt-5.2",
        "winRate": 44.2
       }
@@ -3343,22 +3343,30 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 7375,
-       "elo": 1139,
+       "battles": 7379,
+       "elo": 1140,
        "modelId": "glm-5.1",
        "winRate": 50.4
       },
       "fullstack": {
-       "battles": 3965,
+       "battles": 3967,
        "elo": 1213,
        "modelId": "glm-5.1",
-       "winRate": 52.9
+       "winRate": 52.8
       }
      },
      "display_name": "GLM-5.1 (Reasoning)",
      "family_key": "glm-5.1",
      "id": "glm-5.1::reasoning",
      "offers": [
+      {
+       "cache_read_per_1m": 0.16692,
+       "context_length": 202752,
+       "input_per_1m": 0.8988,
+       "output_per_1m": 2.8248,
+       "platform": "OpenRouter",
+       "provider": "Baidu"
+      },
       {
        "cache_read_per_1m": 0.1794,
        "context_length": 200000,
@@ -3374,14 +3382,6 @@
        "output_per_1m": 3.74,
        "platform": "OpenRouter",
        "provider": "SiliconFlow"
-      },
-      {
-       "cache_read_per_1m": 0.247,
-       "context_length": 202745,
-       "input_per_1m": 1.33,
-       "output_per_1m": 4.18,
-       "platform": "OpenRouter",
-       "provider": "Alibaba"
       }
      ],
      "variant": "reasoning"
@@ -3391,8 +3391,8 @@
    "irp_aliases": [],
    "label": "GLM 5.1",
    "prices": {
-    "input": 0.966,
-    "output": 3.036
+    "input": 0.8988,
+    "output": 2.8248
    }
   },
   {
@@ -3405,13 +3405,13 @@
      "designarena": {
       "frontend": {
        "battles": 5385,
-       "elo": 1087,
+       "elo": 1088,
        "modelId": "glm-5v-turbo",
        "winRate": 44.7
       },
       "fullstack": {
        "battles": 3948,
-       "elo": 1196,
+       "elo": 1195,
        "modelId": "glm-5v-turbo",
        "winRate": 52.1
       }
