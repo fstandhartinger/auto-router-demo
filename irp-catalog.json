@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:29:12Z",
+ "generated_at": "2026-12-07T00:23:03Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -133,16 +133,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 557,
+       "battles": 561,
        "elo": 1331,
        "modelId": "claude-fable-5-2",
        "winRate": 64.5
       },
       "fullstack": {
-       "battles": 445,
-       "elo": 1471,
+       "battles": 454,
+       "elo": 1472,
        "modelId": "claude-fable-5-2",
-       "winRate": 72.6
+       "winRate": 72.5
       }
      },
      "display_name": "Claude Fable 5.2 (High, Default Fallback)",
@@ -200,13 +200,13 @@
      "designarena": {
       "frontend": {
        "battles": 2698,
-       "elo": 1122,
+       "elo": 1121,
        "modelId": "claude-opus-4-5-20251101",
        "winRate": 55.1
       },
       "fullstack": {
        "battles": 1397,
-       "elo": 1202,
+       "elo": 1203,
        "modelId": "claude-opus-4-5-20251101",
        "winRate": 60.1
       }
@@ -262,13 +262,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4429,
-       "elo": 1168,
+       "battles": 4433,
+       "elo": 1166,
        "modelId": "claude-opus-4-6",
        "winRate": 55.2
       },
       "fullstack": {
-       "battles": 2679,
+       "battles": 2684,
        "elo": 1265,
        "modelId": "claude-opus-4-6",
        "winRate": 58.6
@@ -424,16 +424,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1022,
+       "battles": 1024,
        "elo": 1304,
        "modelId": "claude-opus-5-5",
-       "winRate": 62.2
+       "winRate": 62.3
       },
       "fullstack": {
-       "battles": 564,
-       "elo": 1443,
+       "battles": 574,
+       "elo": 1445,
        "modelId": "claude-opus-5-5",
-       "winRate": 68.4
+       "winRate": 68.5
       }
      },
      "display_name": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -492,13 +492,13 @@
      "designarena": {
       "frontend": {
        "battles": 1503,
-       "elo": 1022,
+       "elo": 1021,
        "modelId": "claude-sonnet-4-5-20250929",
        "winRate": 43.2
       },
       "fullstack": {
        "battles": 629,
-       "elo": 1096,
+       "elo": 1097,
        "modelId": "claude-sonnet-4-5-20250929",
        "winRate": 43.7
       }
@@ -602,13 +602,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 5495,
-       "elo": 1205,
+       "battles": 5501,
+       "elo": 1204,
        "modelId": "claude-sonnet-5",
        "winRate": 51.6
       },
       "fullstack": {
-       "battles": 4130,
+       "battles": 4137,
        "elo": 1295,
        "modelId": "claude-sonnet-5",
        "winRate": 53
@@ -666,16 +666,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1090,
-       "elo": 1290,
+       "battles": 1098,
+       "elo": 1289,
        "modelId": "claude-sonnet-5-5",
        "winRate": 59.5
       },
       "fullstack": {
-       "battles": 385,
-       "elo": 1422,
+       "battles": 396,
+       "elo": 1427,
        "modelId": "claude-sonnet-5-5",
-       "winRate": 63.1
+       "winRate": 63.6
       }
      },
      "display_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
@@ -735,18 +735,18 @@
      "id": "deepseek-v4-pro::high",
      "offers": [
       {
-       "cache_read_per_1m": 0.02744,
+       "cache_read_per_1m": 0.02072,
        "context_length": 1048576,
-       "input_per_1m": 0.33124,
-       "output_per_1m": 0.66248,
+       "input_per_1m": 0.25012,
+       "output_per_1m": 0.50024,
        "platform": "OpenRouter",
        "provider": "Baidu"
       },
       {
-       "cache_read_per_1m": 0.24,
+       "cache_read_per_1m": 0.2,
        "context_length": 1048576,
-       "input_per_1m": 0.33138,
-       "output_per_1m": 1.5286,
+       "input_per_1m": 0.89,
+       "output_per_1m": 1.5069,
        "platform": "OpenRouter",
        "provider": "Relace"
       },
@@ -766,8 +766,8 @@
    "irp_aliases": [],
    "label": "DeepSeek V4 Pro",
    "prices": {
-    "input": 0.33124,
-    "output": 0.66248
+    "input": 0.25012,
+    "output": 0.50024
    }
   },
   {
@@ -803,12 +803,12 @@
        "provider": "Baidu"
       },
       {
-       "cache_read_per_1m": 0.022,
-       "context_length": 1048576,
-       "input_per_1m": 0.66,
-       "output_per_1m": 1.98,
+       "cache_read_per_1m": 0.05808,
+       "context_length": 1000000,
+       "input_per_1m": 0.5808,
+       "output_per_1m": 1.7424,
        "platform": "OpenRouter",
-       "provider": "DeepSeek"
+       "provider": "Alibaba"
       }
      ],
      "variant": "max"
@@ -888,14 +888,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6853,
-       "elo": 1088,
+       "battles": 6855,
+       "elo": 1087,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 43.9
       },
       "fullstack": {
-       "battles": 4965,
-       "elo": 1114,
+       "battles": 4967,
+       "elo": 1115,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 40.3
       }
@@ -1013,14 +1013,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 3354,
-       "elo": 1161,
+       "battles": 3361,
+       "elo": 1160,
        "modelId": "gemini-3.6-flash",
        "winRate": 44.8
       },
       "fullstack": {
-       "battles": 3243,
-       "elo": 1224,
+       "battles": 3249,
+       "elo": 1225,
        "modelId": "gemini-3.6-flash",
        "winRate": 43.3
       }
@@ -1145,14 +1145,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1951,
-       "elo": 1203,
+       "battles": 1962,
+       "elo": 1202,
        "modelId": "gemini-3.8-flash",
        "winRate": 45.9
       },
       "fullstack": {
-       "battles": 1299,
-       "elo": 1283,
+       "battles": 1306,
+       "elo": 1284,
        "modelId": "gemini-3.8-flash",
        "winRate": 47.1
       }
@@ -1210,16 +1210,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 734,
-       "elo": 1273,
+       "battles": 743,
+       "elo": 1274,
        "modelId": "gemini-4-argon",
-       "winRate": 48.6
+       "winRate": 48.9
       },
       "fullstack": {
-       "battles": 302,
-       "elo": 1324,
+       "battles": 308,
+       "elo": 1320,
        "modelId": "gemini-4-argon",
-       "winRate": 51.7
+       "winRate": 51.6
       }
      },
      "display_name": "Gemini 4 Argon (High)",
@@ -1275,10 +1275,10 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 506,
-       "elo": 1299,
+       "battles": 515,
+       "elo": 1301,
        "modelId": "gemini-4-carbon",
-       "winRate": 60.7
+       "winRate": 61
       }
      },
      "display_name": "Gemini 4 Carbon (High)",
@@ -1328,16 +1328,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1095,
+       "battles": 1100,
        "elo": 1294,
        "modelId": "gemini-4-neon",
-       "winRate": 62.1
+       "winRate": 62.3
       },
       "fullstack": {
-       "battles": 537,
+       "battles": 543,
        "elo": 1387,
        "modelId": "gemini-4-neon",
-       "winRate": 62.2
+       "winRate": 62.3
       }
      },
      "display_name": "Gemini 4 Neon (Xhigh)",
@@ -1383,13 +1383,13 @@
      "designarena": {
       "frontend": {
        "battles": 3434,
-       "elo": 1107,
+       "elo": 1106,
        "modelId": "grok-4.20-0309-reasoning",
        "winRate": 49.7
       },
       "fullstack": {
        "battles": 2427,
-       "elo": 1100,
+       "elo": 1101,
        "modelId": "grok-4.20-0309-reasoning",
        "winRate": 41.1
       }
@@ -1437,13 +1437,13 @@
      "designarena": {
       "frontend": {
        "battles": 4067,
-       "elo": 1169,
+       "elo": 1167,
        "modelId": "evergreen",
        "winRate": 48.4
       },
       "fullstack": {
-       "battles": 1634,
-       "elo": 1243,
+       "battles": 1635,
+       "elo": 1244,
        "modelId": "evergreen",
        "winRate": 44.6
       }
@@ -1487,13 +1487,13 @@
      "designarena": {
       "frontend": {
        "battles": 2344,
-       "elo": 1184,
+       "elo": 1183,
        "modelId": "muse-spark-1.2",
        "winRate": 49.4
       },
       "fullstack": {
        "battles": 2098,
-       "elo": 1253,
+       "elo": 1254,
        "modelId": "muse-spark-1.2",
        "winRate": 46.8
       }
@@ -1580,13 +1580,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4238,
-       "elo": 1176,
+       "battles": 4247,
+       "elo": 1174,
        "modelId": "minimax-m3",
        "winRate": 47.9
       },
       "fullstack": {
-       "battles": 3951,
+       "battles": 3954,
        "elo": 1248,
        "modelId": "minimax-m3",
        "winRate": 47.3
@@ -1640,16 +1640,24 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 578,
-       "elo": 1220,
+       "battles": 581,
+       "elo": 1219,
        "modelId": "snowhare",
-       "winRate": 46.9
+       "winRate": 47
       }
      },
      "display_name": "MiniMax-M3.1-Flash",
      "family_key": "minimax-m3.1-flash",
      "id": "minimax-m3.1-flash::default",
      "offers": [
+      {
+       "cache_read_per_1m": 0.0075,
+       "context_length": 1048576,
+       "input_per_1m": 0.075,
+       "output_per_1m": 0.3,
+       "platform": "OpenRouter",
+       "provider": "Minimax"
+      },
       {
        "cache_read_per_1m": 0.0135,
        "context_length": 1048576,
@@ -1664,14 +1672,6 @@
        "output_per_1m": 0.6,
        "platform": "Nebius",
        "provider": "Nebius"
-      },
-      {
-       "cache_read_per_1m": 0.015,
-       "context_length": 1048576,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.6,
-       "platform": "OpenRouter",
-       "provider": "Fireworks"
       }
      ],
      "variant": "default"
@@ -1681,8 +1681,8 @@
    "irp_aliases": [],
    "label": "MiniMax M3.1 Flash",
    "prices": {
-    "input": 0.135,
-    "output": 0.54
+    "input": 0.075,
+    "output": 0.3
    }
   },
   {
@@ -1927,16 +1927,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1275,
-       "elo": 1287,
+       "battles": 1281,
+       "elo": 1286,
        "modelId": "kimi-k3.1-pro",
        "winRate": 59.8
       },
       "fullstack": {
-       "battles": 645,
-       "elo": 1391,
+       "battles": 654,
+       "elo": 1390,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 61.7
+       "winRate": 61.3
       }
      },
      "display_name": "Kimi K3.1 Pro",
@@ -1955,7 +1955,7 @@
        "cache_read_per_1m": 0.18,
        "context_length": 1048576,
        "input_per_1m": 0.253,
-       "output_per_1m": 8.8,
+       "output_per_1m": 8.1,
        "platform": "OpenRouter",
        "provider": "Wafer"
       },
@@ -2113,13 +2113,13 @@
      "designarena": {
       "frontend": {
        "battles": 3320,
-       "elo": 1022,
+       "elo": 1020,
        "modelId": "gpt-5.4",
        "winRate": 40.3
       },
       "fullstack": {
        "battles": 2152,
-       "elo": 1063,
+       "elo": 1064,
        "modelId": "gpt-5.4",
        "winRate": 40.9
       }
@@ -2273,13 +2273,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1018,
-       "elo": 1132,
+       "battles": 1021,
+       "elo": 1131,
        "modelId": "gpt-6-luna",
-       "winRate": 38.5
+       "winRate": 38.6
       },
       "fullstack": {
-       "battles": 1247,
+       "battles": 1250,
        "elo": 1211,
        "modelId": "gpt-6-luna",
        "winRate": 40
@@ -2340,16 +2340,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1245,
-       "elo": 1194,
+       "battles": 1251,
+       "elo": 1193,
        "modelId": "gpt-6-sol",
-       "winRate": 46.8
+       "winRate": 46.7
       },
       "fullstack": {
-       "battles": 1356,
-       "elo": 1278,
+       "battles": 1365,
+       "elo": 1280,
        "modelId": "gpt-6-sol",
-       "winRate": 50.2
+       "winRate": 50.4
       }
      },
      "display_name": "GPT-6 Sol (High)",
@@ -2408,16 +2408,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1045,
-       "elo": 1264,
+       "battles": 1050,
+       "elo": 1262,
        "modelId": "gpt-6.1-sol",
-       "winRate": 56.2
+       "winRate": 56
       },
       "fullstack": {
-       "battles": 361,
-       "elo": 1306,
+       "battles": 364,
+       "elo": 1307,
        "modelId": "gpt-6.1-sol",
-       "winRate": 47.9
+       "winRate": 48.1
       }
      },
      "display_name": "GPT-6.1 Sol (Max)",
@@ -2476,10 +2476,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 344,
+       "battles": 352,
        "elo": 1255,
        "modelId": "gpt-6.1-terra",
-       "winRate": 41.3
+       "winRate": 41.5
       }
      },
      "display_name": "GPT-6.1 Terra (Max)",
@@ -2538,10 +2538,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 316,
-       "elo": 1357,
+       "battles": 324,
+       "elo": 1359,
        "modelId": "gpt-6.2-astra",
-       "winRate": 59.5
+       "winRate": 59.6
       }
      },
      "display_name": "GPT-6.2 Astra (High)",
@@ -2695,14 +2695,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1919,
-       "elo": 1265,
+       "battles": 1922,
+       "elo": 1263,
        "modelId": "qwen3.8-max",
-       "winRate": 59.7
+       "winRate": 59.6
       },
       "fullstack": {
        "battles": 1349,
-       "elo": 1350,
+       "elo": 1351,
        "modelId": "qwen3.8-max",
        "winRate": 61.8
       }
@@ -2844,13 +2844,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6666,
-       "elo": 1088,
+       "battles": 6672,
+       "elo": 1086,
        "modelId": "grok-4.3",
        "winRate": 42.3
       },
       "fullstack": {
-       "battles": 3546,
+       "battles": 3550,
        "elo": 1054,
        "modelId": "grok-4.3",
        "winRate": 27.9
@@ -2905,16 +2905,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6094,
-       "elo": 1180,
+       "battles": 6095,
+       "elo": 1179,
        "modelId": "yoda",
        "winRate": 52.8
       },
       "fullstack": {
-       "battles": 2942,
+       "battles": 2949,
        "elo": 1294,
        "modelId": "yoda",
-       "winRate": 59.7
+       "winRate": 59.6
       }
      },
      "display_name": "Grok 4.5 (High)",
@@ -2962,13 +2962,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6344,
-       "elo": 1213,
+       "battles": 6347,
+       "elo": 1212,
        "modelId": "grogu",
        "winRate": 55.1
       },
       "fullstack": {
-       "battles": 4812,
+       "battles": 4814,
        "elo": 1310,
        "modelId": "grogu",
        "winRate": 54.8
@@ -3025,10 +3025,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 314,
-       "elo": 1321,
+       "battles": 321,
+       "elo": 1326,
        "modelId": "grok-4.7",
-       "winRate": 50
+       "winRate": 50.5
       }
      },
      "display_name": "Grok 4.7 (Xhigh)",
@@ -3136,10 +3136,10 @@
      "benchmarks": {},
      "designarena": {
       "fullstack": {
-       "battles": 1885,
-       "elo": 1075,
+       "battles": 1886,
+       "elo": 1076,
        "modelId": "glm-4.6",
-       "winRate": 42.3
+       "winRate": 42.4
       }
      },
      "display_name": "GLM-4.6 (Reasoning)",
@@ -3195,7 +3195,7 @@
      "designarena": {
       "fullstack": {
        "battles": 1639,
-       "elo": 1095,
+       "elo": 1096,
        "modelId": "glm-4.7",
        "winRate": 45.1
       }
