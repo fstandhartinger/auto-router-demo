@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:23:03Z",
+ "generated_at": "2026-12-07T06:29:14Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -823,6 +823,39 @@
    }
   },
   {
+   "bench_id": "gemini-3.1-pro::high",
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "aa_coding_agent_index": 32.9,
+      "epoch_eci": 156.11,
+      "epoch_eci_software": 153.9417471859367
+     },
+     "designarena": {},
+     "display_name": "Gemini 3.1 Pro (high)",
+     "family_key": "gemini-3.1-pro",
+     "id": "gemini-3.1-pro::high",
+     "offers": [
+      {
+       "input_per_1m": 2,
+       "output_per_1m": 12,
+       "platform": "Google Vertex AI",
+       "provider": "Google Vertex AI"
+      }
+     ],
+     "variant": "high"
+    }
+   },
+   "id": "gemini-3.1-pro",
+   "irp_aliases": [],
+   "label": "Gemini 3.1 Pro",
+   "prices": {
+    "input": 2,
+    "output": 12
+   }
+  },
+  {
    "bench_id": "gemini-3-flash-preview::reasoning",
    "context_tokens": 1048576,
    "core": false,
@@ -832,13 +865,13 @@
      "designarena": {
       "frontend": {
        "battles": 3979,
-       "elo": 1073,
+       "elo": 1072,
        "modelId": "gemini-3-flash-preview",
        "winRate": 48.5
       },
       "fullstack": {
        "battles": 2360,
-       "elo": 1109,
+       "elo": 1110,
        "modelId": "gemini-3-flash-preview",
        "winRate": 47.4
       }
@@ -947,14 +980,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 5961,
-       "elo": 1164,
+       "battles": 5964,
+       "elo": 1162,
        "modelId": "gemini-3.5-flash",
        "winRate": 51.5
       },
       "fullstack": {
-       "battles": 4184,
-       "elo": 1243,
+       "battles": 4191,
+       "elo": 1245,
        "modelId": "gemini-3.5-flash",
        "winRate": 55.7
       }
@@ -1079,16 +1112,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1600,
+       "battles": 1608,
        "elo": 1191,
        "modelId": "gemini-3.7-flash",
        "winRate": 47.3
       },
       "fullstack": {
-       "battles": 836,
-       "elo": 1253,
+       "battles": 842,
+       "elo": 1252,
        "modelId": "gemini-3.7-flash",
-       "winRate": 43.3
+       "winRate": 43.1
       }
      },
      "display_name": "Gemini 3.7 Flash (High)",
@@ -1698,13 +1731,13 @@
      "designarena": {
       "frontend": {
        "battles": 3437,
-       "elo": 1098,
+       "elo": 1097,
        "modelId": "kimi-k2.5",
        "winRate": 51.6
       },
       "fullstack": {
        "battles": 1788,
-       "elo": 1159,
+       "elo": 1160,
        "modelId": "kimi-k2.5",
        "winRate": 54.4
       }
@@ -1809,14 +1842,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4375,
-       "elo": 1139,
+       "battles": 4376,
+       "elo": 1138,
        "modelId": "kimi-k2.7-code",
-       "winRate": 46.8
+       "winRate": 46.9
       },
       "fullstack": {
        "battles": 2794,
-       "elo": 1222,
+       "elo": 1223,
        "modelId": "kimi-k2.7-code",
        "winRate": 50.9
       }
@@ -1992,13 +2025,13 @@
      "designarena": {
       "frontend": {
        "battles": 3571,
-       "elo": 1048,
+       "elo": 1047,
        "modelId": "gpt-5.2",
        "winRate": 45.5
       },
       "fullstack": {
        "battles": 2166,
-       "elo": 1088,
+       "elo": 1089,
        "modelId": "gpt-5.2",
        "winRate": 44.2
       }
@@ -2051,13 +2084,13 @@
      "designarena": {
       "frontend": {
        "battles": 2246,
-       "elo": 995,
+       "elo": 994,
        "modelId": "gpt-5.3-codex",
        "winRate": 36.9
       },
       "fullstack": {
        "battles": 1111,
-       "elo": 1029,
+       "elo": 1030,
        "modelId": "gpt-5.3-codex",
        "winRate": 36.5
       }
@@ -2600,14 +2633,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 3231,
-       "elo": 1171,
+       "battles": 3236,
+       "elo": 1170,
        "modelId": "qwen3.7-max",
        "winRate": 48
       },
       "fullstack": {
-       "battles": 1568,
-       "elo": 1239,
+       "battles": 1579,
+       "elo": 1241,
        "modelId": "qwen3.7-max",
        "winRate": 47.1
       }
@@ -2720,118 +2753,6 @@
    "prices": {
     "input": 0.0,
     "output": 0.0
-   }
-  },
-  {
-   "bench_id": "inkling::xhigh",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 24.3,
-      "epoch_eci": 148.35,
-      "epoch_eci_software": 137.57017013104286
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 1207,
-       "elo": 1159,
-       "modelId": "inkling",
-       "winRate": 48.6
-      }
-     },
-     "display_name": "Inkling (Xhigh)",
-     "family_key": "inkling",
-     "id": "inkling::xhigh",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.17,
-       "context_length": 524288,
-       "input_per_1m": 1,
-       "output_per_1m": 4.05,
-       "platform": "OpenRouter",
-       "provider": "Together"
-      },
-      {
-       "input_per_1m": 1.1,
-       "output_per_1m": 4.46,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "cache_read_per_1m": 0.27,
-       "context_length": 1048576,
-       "input_per_1m": 1.2,
-       "output_per_1m": 5,
-       "platform": "OpenRouter",
-       "provider": "Modal"
-      }
-     ],
-     "variant": "xhigh"
-    }
-   },
-   "id": "thinkingmachines/inkling",
-   "irp_aliases": [],
-   "label": "Inkling",
-   "prices": {
-    "input": 1,
-    "output": 4.05
-   }
-  },
-  {
-   "bench_id": "inkling-2-small::default",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {},
-     "designarena": {
-      "frontend": {
-       "battles": 2838,
-       "elo": 1277,
-       "modelId": "california",
-       "winRate": 55.4
-      }
-     },
-     "display_name": "Inkling 2 Small",
-     "family_key": "inkling-2-small",
-     "id": "inkling-2-small::default",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.03,
-       "context_length": 1048576,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.5,
-       "platform": "OpenRouter",
-       "provider": "PrimeIntellect"
-      },
-      {
-       "cache_read_per_1m": 0.03,
-       "context_length": 1048576,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.5,
-       "platform": "OpenRouter",
-       "provider": "Cloudflare"
-      },
-      {
-       "cache_read_per_1m": 0.0285,
-       "context_length": 1048576,
-       "input_per_1m": 0.285,
-       "output_per_1m": 0.95,
-       "platform": "OpenRouter",
-       "provider": "DeepInfra"
-      }
-     ],
-     "variant": "default"
-    }
-   },
-   "id": "thinkingmachines/inkling-2-small",
-   "irp_aliases": [],
-   "label": "Inkling 2 Small",
-   "prices": {
-    "input": 0.15,
-    "output": 0.5
    }
   },
   {
@@ -3082,7 +3003,7 @@
      "designarena": {
       "frontend": {
        "battles": 3262,
-       "elo": 1255,
+       "elo": 1254,
        "modelId": "hampshire",
        "winRate": 58.2
       }
@@ -3310,14 +3231,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 7379,
-       "elo": 1140,
+       "battles": 7380,
+       "elo": 1138,
        "modelId": "glm-5.1",
        "winRate": 50.4
       },
       "fullstack": {
-       "battles": 3967,
-       "elo": 1213,
+       "battles": 3970,
+       "elo": 1214,
        "modelId": "glm-5.1",
        "winRate": 52.8
       }
@@ -3371,14 +3292,14 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 5385,
-       "elo": 1088,
+       "battles": 5386,
+       "elo": 1086,
        "modelId": "glm-5v-turbo",
        "winRate": 44.7
       },
       "fullstack": {
        "battles": 3948,
-       "elo": 1195,
+       "elo": 1196,
        "modelId": "glm-5v-turbo",
        "winRate": 52.1
       }
