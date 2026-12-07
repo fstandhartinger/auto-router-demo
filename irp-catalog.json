@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:23:04Z",
+ "generated_at": "2026-12-07T15:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1613,13 +1613,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4247,
-       "elo": 1174,
+       "battles": 4249,
+       "elo": 1175,
        "modelId": "minimax-m3",
        "winRate": 47.9
       },
       "fullstack": {
-       "battles": 3954,
+       "battles": 3956,
        "elo": 1248,
        "modelId": "minimax-m3",
        "winRate": 47.3
@@ -1673,24 +1673,16 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 581,
-       "elo": 1219,
+       "battles": 582,
+       "elo": 1220,
        "modelId": "snowhare",
-       "winRate": 47
+       "winRate": 47.1
       }
      },
      "display_name": "MiniMax-M3.1-Flash",
      "family_key": "minimax-m3.1-flash",
      "id": "minimax-m3.1-flash::default",
      "offers": [
-      {
-       "cache_read_per_1m": 0.0075,
-       "context_length": 1048576,
-       "input_per_1m": 0.075,
-       "output_per_1m": 0.3,
-       "platform": "OpenRouter",
-       "provider": "Minimax"
-      },
       {
        "cache_read_per_1m": 0.0135,
        "context_length": 1048576,
@@ -1705,6 +1697,14 @@
        "output_per_1m": 0.6,
        "platform": "Nebius",
        "provider": "Nebius"
+      },
+      {
+       "cache_read_per_1m": 0.015,
+       "context_length": 1048576,
+       "input_per_1m": 0.15,
+       "output_per_1m": 0.6,
+       "platform": "OpenRouter",
+       "provider": "Fireworks"
       }
      ],
      "variant": "default"
@@ -1714,8 +1714,8 @@
    "irp_aliases": [],
    "label": "MiniMax M3.1 Flash",
    "prices": {
-    "input": 0.075,
-    "output": 0.3
+    "input": 0.135,
+    "output": 0.54
    }
   },
   {
