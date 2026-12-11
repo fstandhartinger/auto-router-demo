@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:28:12Z",
+ "generated_at": "2026-12-11T12:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -131,16 +131,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 580,
-       "elo": 1327,
+       "battles": 584,
+       "elo": 1326,
        "modelId": "claude-fable-5-2",
-       "winRate": 64.1
+       "winRate": 64.2
       },
       "fullstack": {
-       "battles": 461,
-       "elo": 1469,
+       "battles": 464,
+       "elo": 1468,
        "modelId": "claude-fable-5-2",
-       "winRate": 72.2
+       "winRate": 72
       }
      },
      "display_name": "Claude Fable 5.2 (High, Default Fallback)",
