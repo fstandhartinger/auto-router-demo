@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:30:14Z",
+ "generated_at": "2026-12-12T12:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -488,8 +488,8 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 17.5,
-      "epoch_eci": 147.53,
-      "epoch_eci_software": 148.1692249331938
+      "epoch_eci": 147.52,
+      "epoch_eci_software": 148.17354143536457
      },
      "designarena": {
       "frontend": {
@@ -1734,10 +1734,10 @@
      "id": "minimax-m3.1-flash::default",
      "offers": [
       {
-       "cache_read_per_1m": 0.01,
+       "cache_read_per_1m": 0.04,
        "context_length": 1048576,
-       "input_per_1m": 0.1,
-       "output_per_1m": 0.4,
+       "input_per_1m": 0.05,
+       "output_per_1m": 0.12,
        "platform": "OpenRouter",
        "provider": "Doubleword"
       },
@@ -1765,8 +1765,8 @@
    "irp_aliases": [],
    "label": "MiniMax M3.1 Flash",
    "prices": {
-    "input": 0.1,
-    "output": 0.4
+    "input": 0.05,
+    "output": 0.12
    }
   },
   {
@@ -1778,7 +1778,7 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 521,
+       "battles": 523,
        "elo": 1299,
        "modelId": "arbela",
        "winRate": 63.1
@@ -1815,8 +1815,8 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 148.77,
-      "epoch_eci_software": 146.82099784181892
+      "epoch_eci": 148.79,
+      "epoch_eci_software": 146.8230935134245
      },
      "designarena": {
       "frontend": {
@@ -1827,7 +1827,7 @@
       },
       "fullstack": {
        "battles": 1788,
-       "elo": 1159,
+       "elo": 1160,
        "modelId": "kimi-k2.5",
        "winRate": 54.4
       }
