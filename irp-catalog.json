@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:23:02Z",
+ "generated_at": "2026-12-12T15:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -128,8 +128,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 58.2,
-      "epoch_eci": 172.87,
-      "epoch_eci_software": 172.45511523573765
+      "epoch_eci": 172.35,
+      "epoch_eci_software": 172.64749236243503
      },
      "designarena": {
       "frontend": {
@@ -139,10 +139,10 @@
        "winRate": 64.2
       },
       "fullstack": {
-       "battles": 464,
-       "elo": 1468,
+       "battles": 470,
+       "elo": 1470,
        "modelId": "claude-fable-5-2",
-       "winRate": 72
+       "winRate": 72.1
       }
      },
      "display_name": "Claude Fable 5.2 (High, Default Fallback)",
