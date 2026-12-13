@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:30:12Z",
+ "generated_at": "2026-12-13T12:23:04Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1472,7 +1472,7 @@
       },
       "fullstack": {
        "battles": 2427,
-       "elo": 1101,
+       "elo": 1100,
        "modelId": "grok-4.20-0309-reasoning",
        "winRate": 41.1
       }
@@ -1519,14 +1519,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4112,
+       "battles": 4113,
        "elo": 1166,
        "modelId": "evergreen",
        "winRate": 48.3
       },
       "fullstack": {
-       "battles": 1645,
-       "elo": 1244,
+       "battles": 1652,
+       "elo": 1243,
        "modelId": "evergreen",
        "winRate": 44.6
       }
@@ -1569,16 +1569,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 2363,
+       "battles": 2364,
        "elo": 1182,
        "modelId": "muse-spark-1.2",
-       "winRate": 49.3
+       "winRate": 49.4
       },
       "fullstack": {
-       "battles": 2110,
+       "battles": 2114,
        "elo": 1252,
        "modelId": "muse-spark-1.2",
-       "winRate": 46.6
+       "winRate": 46.5
       }
      },
      "display_name": "Muse Spark 1.2 (Xhigh)",
@@ -2050,16 +2050,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1297,
+       "battles": 1298,
        "elo": 1284,
        "modelId": "kimi-k3.1-pro",
        "winRate": 59.7
       },
       "fullstack": {
-       "battles": 673,
-       "elo": 1389,
+       "battles": 678,
+       "elo": 1386,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 61.4
+       "winRate": 61.2
       }
      },
      "display_name": "Kimi K3.1 Pro",
@@ -2121,7 +2121,7 @@
       },
       "fullstack": {
        "battles": 2166,
-       "elo": 1089,
+       "elo": 1088,
        "modelId": "gpt-5.2",
        "winRate": 44.2
       }
@@ -2180,7 +2180,7 @@
       },
       "fullstack": {
        "battles": 1111,
-       "elo": 1030,
+       "elo": 1029,
        "modelId": "gpt-5.3-codex",
        "winRate": 36.5
       }
@@ -2242,7 +2242,7 @@
       },
       "fullstack": {
        "battles": 2152,
-       "elo": 1064,
+       "elo": 1063,
        "modelId": "gpt-5.4",
        "winRate": 40.9
       }
@@ -2402,7 +2402,7 @@
        "winRate": 38.5
       },
       "fullstack": {
-       "battles": 1281,
+       "battles": 1284,
        "elo": 1210,
        "modelId": "gpt-6-luna",
        "winRate": 39.8
@@ -2463,16 +2463,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1274,
-       "elo": 1193,
+       "battles": 1275,
+       "elo": 1192,
        "modelId": "gpt-6-sol",
-       "winRate": 46.9
+       "winRate": 46.8
       },
       "fullstack": {
-       "battles": 1392,
-       "elo": 1281,
+       "battles": 1395,
+       "elo": 1280,
        "modelId": "gpt-6-sol",
-       "winRate": 50.5
+       "winRate": 50.4
       }
      },
      "display_name": "GPT-6 Sol (High)",
@@ -2531,16 +2531,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1081,
-       "elo": 1258,
+       "battles": 1083,
+       "elo": 1257,
        "modelId": "gpt-6.1-sol",
-       "winRate": 55.7
+       "winRate": 55.6
       },
       "fullstack": {
-       "battles": 387,
-       "elo": 1304,
+       "battles": 395,
+       "elo": 1298,
        "modelId": "gpt-6.1-sol",
-       "winRate": 47.8
+       "winRate": 47.1
       }
      },
      "display_name": "GPT-6.1 Sol (Max)",
@@ -2599,10 +2599,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 382,
-       "elo": 1244,
+       "battles": 395,
+       "elo": 1241,
        "modelId": "gpt-6.1-terra",
-       "winRate": 40.3
+       "winRate": 40
       }
      },
      "display_name": "GPT-6.1 Terra (Max)",
@@ -2661,16 +2661,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 513,
-       "elo": 1330,
+       "battles": 515,
+       "elo": 1332,
        "modelId": "gpt-6.2-astra",
-       "winRate": 66.7
+       "winRate": 66.8
       },
       "fullstack": {
-       "battles": 355,
+       "battles": 359,
        "elo": 1369,
        "modelId": "gpt-6.2-astra",
-       "winRate": 60.3
+       "winRate": 60.5
       }
      },
      "display_name": "GPT-6.2 Astra (High)",
@@ -2730,15 +2730,15 @@
      "designarena": {
       "frontend": {
        "battles": 3290,
-       "elo": 1170,
+       "elo": 1169,
        "modelId": "qwen3.7-max",
        "winRate": 48.2
       },
       "fullstack": {
-       "battles": 1598,
+       "battles": 1602,
        "elo": 1239,
        "modelId": "qwen3.7-max",
-       "winRate": 46.9
+       "winRate": 47
       }
      },
      "display_name": "Qwen3.7 Max",
@@ -2872,16 +2872,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1935,
+       "battles": 1936,
        "elo": 1262,
        "modelId": "qwen3.8-max",
-       "winRate": 59.5
+       "winRate": 59.6
       },
       "fullstack": {
-       "battles": 1358,
-       "elo": 1351,
+       "battles": 1367,
+       "elo": 1350,
        "modelId": "qwen3.8-max",
-       "winRate": 61.8
+       "winRate": 61.7
       }
      },
      "display_name": "Qwen3.8 Max",
@@ -3024,13 +3024,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6771,
+       "battles": 6772,
        "elo": 1085,
        "modelId": "grok-4.3",
        "winRate": 42.2
       },
       "fullstack": {
-       "battles": 3563,
+       "battles": 3565,
        "elo": 1054,
        "modelId": "grok-4.3",
        "winRate": 27.9
@@ -3091,8 +3091,8 @@
        "winRate": 52.8
       },
       "fullstack": {
-       "battles": 2971,
-       "elo": 1294,
+       "battles": 2973,
+       "elo": 1293,
        "modelId": "yoda",
        "winRate": 59.5
       }
@@ -3148,8 +3148,8 @@
        "winRate": 55.1
       },
       "fullstack": {
-       "battles": 4829,
-       "elo": 1310,
+       "battles": 4831,
+       "elo": 1309,
        "modelId": "grogu",
        "winRate": 54.8
       }
@@ -3205,10 +3205,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 352,
-       "elo": 1325,
+       "battles": 358,
+       "elo": 1326,
        "modelId": "grok-4.7",
-       "winRate": 50.6
+       "winRate": 50.8
       }
      },
      "display_name": "Grok 4.7 (Xhigh)",
@@ -3545,13 +3545,13 @@
      "designarena": {
       "frontend": {
        "battles": 5501,
-       "elo": 1089,
+       "elo": 1088,
        "modelId": "glm-5v-turbo",
        "winRate": 45.1
       },
       "fullstack": {
        "battles": 3948,
-       "elo": 1196,
+       "elo": 1195,
        "modelId": "glm-5v-turbo",
        "winRate": 52.1
       }
