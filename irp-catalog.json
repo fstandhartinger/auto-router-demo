@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:29:13Z",
+ "generated_at": "2026-12-14T12:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -200,7 +200,7 @@
      "designarena": {
       "frontend": {
        "battles": 2710,
-       "elo": 1120,
+       "elo": 1119,
        "modelId": "claude-opus-4-5-20251101",
        "winRate": 55.1
       },
@@ -268,10 +268,10 @@
        "winRate": 55.1
       },
       "fullstack": {
-       "battles": 2692,
+       "battles": 2695,
        "elo": 1264,
        "modelId": "claude-opus-4-6",
-       "winRate": 58.5
+       "winRate": 58.4
       }
      },
      "display_name": "Claude Opus 4.6 (Max)",
@@ -424,16 +424,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1041,
-       "elo": 1304,
+       "battles": 1043,
+       "elo": 1305,
        "modelId": "claude-opus-5-5",
-       "winRate": 62.6
+       "winRate": 62.7
       },
       "fullstack": {
-       "battles": 600,
-       "elo": 1445,
+       "battles": 611,
+       "elo": 1444,
        "modelId": "claude-opus-5-5",
-       "winRate": 68.7
+       "winRate": 68.3
       }
      },
      "display_name": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -610,8 +610,8 @@
        "winRate": 51.4
       },
       "fullstack": {
-       "battles": 4146,
-       "elo": 1294,
+       "battles": 4147,
+       "elo": 1295,
        "modelId": "claude-sonnet-5",
        "winRate": 53
       }
@@ -668,14 +668,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1122,
-       "elo": 1287,
+       "battles": 1125,
+       "elo": 1286,
        "modelId": "claude-sonnet-5-5",
-       "winRate": 59.5
+       "winRate": 59.4
       },
       "fullstack": {
-       "battles": 429,
-       "elo": 1417,
+       "battles": 437,
+       "elo": 1416,
        "modelId": "claude-sonnet-5-5",
        "winRate": 62.5
       }
@@ -789,14 +789,6 @@
      "id": "deepseek-v4-pro-0813::max",
      "offers": [
       {
-       "cache_read_per_1m": 0.017472,
-       "context_length": 1048576,
-       "input_per_1m": 0.54912,
-       "output_per_1m": 1.64736,
-       "platform": "OpenRouter",
-       "provider": "Baidu"
-      },
-      {
        "cache_read_per_1m": 0.3,
        "context_length": 1048576,
        "input_per_1m": 0.55,
@@ -811,6 +803,14 @@
        "output_per_1m": 1.98,
        "platform": "OpenRouter",
        "provider": "DeepSeek"
+      },
+      {
+       "cache_read_per_1m": 0.274,
+       "context_length": 1048576,
+       "input_per_1m": 0.77,
+       "output_per_1m": 4.3,
+       "platform": "OpenRouter",
+       "provider": "Wafer"
       }
      ],
      "variant": "max"
@@ -820,8 +820,8 @@
    "irp_aliases": [],
    "label": "DeepSeek V4 Pro 0813",
    "prices": {
-    "input": 0.54912,
-    "output": 1.64736
+    "input": 0.55,
+    "output": 2
    }
   },
   {
@@ -867,13 +867,13 @@
      "designarena": {
       "frontend": {
        "battles": 4016,
-       "elo": 1072,
+       "elo": 1071,
        "modelId": "gemini-3-flash-preview",
        "winRate": 48.6
       },
       "fullstack": {
        "battles": 2360,
-       "elo": 1109,
+       "elo": 1110,
        "modelId": "gemini-3-flash-preview",
        "winRate": 47.4
       }
@@ -983,7 +983,7 @@
      "designarena": {
       "frontend": {
        "battles": 6029,
-       "elo": 1162,
+       "elo": 1161,
        "modelId": "gemini-3.5-flash",
        "winRate": 51.5
       },
@@ -1121,7 +1121,7 @@
       },
       "fullstack": {
        "battles": 851,
-       "elo": 1250,
+       "elo": 1251,
        "modelId": "gemini-3.7-flash",
        "winRate": 43
       }
@@ -1180,13 +1180,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1988,
+       "battles": 1989,
        "elo": 1199,
        "modelId": "gemini-3.8-flash",
        "winRate": 45.8
       },
       "fullstack": {
-       "battles": 1328,
+       "battles": 1331,
        "elo": 1283,
        "modelId": "gemini-3.8-flash",
        "winRate": 47.1
@@ -1245,14 +1245,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 770,
+       "battles": 771,
        "elo": 1270,
        "modelId": "gemini-4-argon",
-       "winRate": 49
+       "winRate": 48.9
       },
       "fullstack": {
-       "battles": 335,
-       "elo": 1321,
+       "battles": 339,
+       "elo": 1320,
        "modelId": "gemini-4-argon",
        "winRate": 52.2
       }
@@ -1310,16 +1310,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 534,
-       "elo": 1305,
+       "battles": 539,
+       "elo": 1304,
        "modelId": "gemini-4-carbon",
-       "winRate": 61.6
+       "winRate": 61.4
       },
       "fullstack": {
-       "battles": 310,
-       "elo": 1351,
+       "battles": 314,
+       "elo": 1354,
        "modelId": "gemini-4-carbon",
-       "winRate": 56.5
+       "winRate": 57
       }
      },
      "display_name": "Gemini 4 Carbon (High)",
@@ -1369,16 +1369,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1132,
-       "elo": 1296,
+       "battles": 1133,
+       "elo": 1295,
        "modelId": "gemini-4-neon",
-       "winRate": 62.5
+       "winRate": 62.4
       },
       "fullstack": {
-       "battles": 573,
-       "elo": 1384,
+       "battles": 578,
+       "elo": 1385,
        "modelId": "gemini-4-neon",
-       "winRate": 62
+       "winRate": 61.9
       }
      },
      "display_name": "Gemini 4 Neon (Xhigh)",
@@ -1663,13 +1663,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4359,
+       "battles": 4361,
        "elo": 1175,
        "modelId": "minimax-m3",
        "winRate": 48
       },
       "fullstack": {
-       "battles": 4005,
+       "battles": 4012,
        "elo": 1249,
        "modelId": "minimax-m3",
        "winRate": 47.4
@@ -3431,14 +3431,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 7499,
-       "elo": 1138,
+       "battles": 7500,
+       "elo": 1137,
        "modelId": "glm-5.1",
        "winRate": 50.4
       },
       "fullstack": {
-       "battles": 3979,
-       "elo": 1213,
+       "battles": 3981,
+       "elo": 1214,
        "modelId": "glm-5.1",
        "winRate": 52.9
       }
@@ -3447,14 +3447,6 @@
      "family_key": "glm-5.1",
      "id": "glm-5.1::reasoning",
      "offers": [
-      {
-       "cache_read_per_1m": 0.17446,
-       "context_length": 202752,
-       "input_per_1m": 0.9394,
-       "output_per_1m": 2.9524,
-       "platform": "OpenRouter",
-       "provider": "Baidu"
-      },
       {
        "cache_read_per_1m": 0.1794,
        "context_length": 200000,
@@ -3470,6 +3462,14 @@
        "output_per_1m": 3.74,
        "platform": "OpenRouter",
        "provider": "SiliconFlow"
+      },
+      {
+       "cache_read_per_1m": 0.247,
+       "context_length": 202745,
+       "input_per_1m": 1.33,
+       "output_per_1m": 4.18,
+       "platform": "OpenRouter",
+       "provider": "Alibaba"
       }
      ],
      "variant": "reasoning"
@@ -3479,8 +3479,8 @@
    "irp_aliases": [],
    "label": "GLM 5.1",
    "prices": {
-    "input": 0.9394,
-    "output": 2.9524
+    "input": 0.966,
+    "output": 3.036
    }
   },
   {
