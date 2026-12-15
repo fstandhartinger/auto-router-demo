@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T00:56:05Z",
+ "generated_at": "2026-12-15T09:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1546,7 +1546,7 @@
      "designarena": {
       "frontend": {
        "battles": 4435,
-       "elo": 1137,
+       "elo": 1134,
        "modelId": "kimi-k2.7-code",
        "winRate": 46.9
       },
@@ -1662,16 +1662,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1300,
-       "elo": 1284,
+       "battles": 1305,
+       "elo": 1281,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 59.7
+       "winRate": 59.6
       },
       "fullstack": {
-       "battles": 685,
-       "elo": 1390,
+       "battles": 694,
+       "elo": 1391,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 61.6
+       "winRate": 61.8
       }
      },
      "display_name": "Kimi K3.1 Pro",
@@ -1681,26 +1681,26 @@
       {
        "cache_read_per_1m": 0.18,
        "context_length": 770000,
-       "input_per_1m": 0.23,
+       "input_per_1m": 0.21,
        "output_per_1m": 8.1,
        "platform": "OpenRouter",
        "provider": "Wafer"
       },
       {
-       "cache_read_per_1m": 0.239,
+       "cache_read_per_1m": 0.2,
        "context_length": 1048576,
-       "input_per_1m": 0.24,
-       "output_per_1m": 12,
+       "input_per_1m": 0.285,
+       "output_per_1m": 8,
        "platform": "OpenRouter",
        "provider": "Relace"
       },
       {
-       "cache_read_per_1m": 0.1,
+       "cache_read_per_1m": 0.15,
        "context_length": 1048576,
-       "input_per_1m": 1,
-       "output_per_1m": 5,
+       "input_per_1m": 0.3,
+       "output_per_1m": 8,
        "platform": "OpenRouter",
-       "provider": "Fireworks"
+       "provider": "KT"
       }
      ],
      "variant": "default"
@@ -1710,7 +1710,7 @@
    "irp_aliases": [],
    "label": "Kimi K3.1 Pro",
    "prices": {
-    "input": 0.23,
+    "input": 0.21,
     "output": 8.1
    }
   },
@@ -1727,7 +1727,7 @@
      "designarena": {
       "frontend": {
        "battles": 3352,
-       "elo": 1019,
+       "elo": 1016,
        "modelId": "gpt-5.4",
        "winRate": 40.2
       },
@@ -1887,16 +1887,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1053,
-       "elo": 1127,
+       "battles": 1054,
+       "elo": 1125,
        "modelId": "gpt-6-luna",
        "winRate": 38.5
       },
       "fullstack": {
-       "battles": 1289,
-       "elo": 1210,
+       "battles": 1292,
+       "elo": 1209,
        "modelId": "gpt-6-luna",
-       "winRate": 39.8
+       "winRate": 39.7
       }
      },
      "display_name": "GPT-6 Luna (Max)",
@@ -1954,14 +1954,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1278,
-       "elo": 1192,
+       "battles": 1281,
+       "elo": 1190,
        "modelId": "gpt-6-sol",
        "winRate": 46.9
       },
       "fullstack": {
-       "battles": 1398,
-       "elo": 1281,
+       "battles": 1404,
+       "elo": 1280,
        "modelId": "gpt-6-sol",
        "winRate": 50.4
       }
@@ -2022,16 +2022,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1084,
-       "elo": 1256,
+       "battles": 1088,
+       "elo": 1252,
        "modelId": "gpt-6.1-sol",
-       "winRate": 55.5
+       "winRate": 55.3
       },
       "fullstack": {
-       "battles": 401,
-       "elo": 1297,
+       "battles": 410,
+       "elo": 1296,
        "modelId": "gpt-6.1-sol",
-       "winRate": 46.9
+       "winRate": 46.6
       }
      },
      "display_name": "GPT-6.1 Sol (Max)",
@@ -2152,16 +2152,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 517,
-       "elo": 1332,
+       "battles": 518,
+       "elo": 1329,
        "modelId": "gpt-6.2-astra",
-       "winRate": 66.7
+       "winRate": 66.8
       },
       "fullstack": {
-       "battles": 363,
-       "elo": 1369,
+       "battles": 370,
+       "elo": 1373,
        "modelId": "gpt-6.2-astra",
-       "winRate": 60.3
+       "winRate": 60.8
       }
      },
      "display_name": "GPT-6.2 Astra (High)",
@@ -2457,13 +2457,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6776,
-       "elo": 1085,
+       "battles": 6779,
+       "elo": 1082,
        "modelId": "grok-4.3",
-       "winRate": 42.2
+       "winRate": 42.1
       },
       "fullstack": {
-       "battles": 3567,
+       "battles": 3577,
        "elo": 1055,
        "modelId": "grok-4.3",
        "winRate": 27.9
@@ -2638,8 +2638,8 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 362,
-       "elo": 1324,
+       "battles": 372,
+       "elo": 1323,
        "modelId": "grok-4.7",
        "winRate": 50.5
       }
