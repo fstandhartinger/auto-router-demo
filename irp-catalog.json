@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:23:02Z",
+ "generated_at": "2026-12-15T12:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -134,15 +134,15 @@
      "designarena": {
       "frontend": {
        "battles": 587,
-       "elo": 1327,
+       "elo": 1323,
        "modelId": "claude-fable-5-2",
        "winRate": 64.2
       },
       "fullstack": {
-       "battles": 483,
+       "battles": 492,
        "elo": 1464,
        "modelId": "claude-fable-5-2",
-       "winRate": 71.4
+       "winRate": 71.5
       }
      },
      "display_name": "Claude Fable 5.2 (High, Default Fallback)",
@@ -200,7 +200,7 @@
      "designarena": {
       "frontend": {
        "battles": 2710,
-       "elo": 1119,
+       "elo": 1117,
        "modelId": "claude-opus-4-5-20251101",
        "winRate": 55.1
       },
@@ -262,13 +262,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4471,
-       "elo": 1165,
+       "battles": 4473,
+       "elo": 1162,
        "modelId": "claude-opus-4-6",
        "winRate": 55.1
       },
       "fullstack": {
-       "battles": 2695,
+       "battles": 2702,
        "elo": 1264,
        "modelId": "claude-opus-4-6",
        "winRate": 58.4
@@ -673,28 +673,28 @@
      "id": "deepseek-v4-pro::high",
      "offers": [
       {
-       "cache_read_per_1m": 0.2,
+       "cache_read_per_1m": 0.22,
        "context_length": 1048576,
-       "input_per_1m": 0.888188,
-       "output_per_1m": 1.5069,
+       "input_per_1m": 0.625448,
+       "output_per_1m": 1.591,
        "platform": "OpenRouter",
        "provider": "Relace"
       },
       {
-       "cache_read_per_1m": 0.074849,
+       "cache_read_per_1m": 0.052954,
        "context_length": 1024000,
-       "input_per_1m": 0.898188,
-       "output_per_1m": 1.796376,
+       "input_per_1m": 0.635448,
+       "output_per_1m": 1.270896,
        "platform": "OpenRouter",
        "provider": "StreamLake"
       },
       {
-       "cache_read_per_1m": 0.08,
+       "cache_read_per_1m": 0.05278,
        "context_length": 1048576,
-       "input_per_1m": 0.9,
-       "output_per_1m": 1.7,
+       "input_per_1m": 0.63713,
+       "output_per_1m": 1.27426,
        "platform": "OpenRouter",
-       "provider": "SiliconFlow"
+       "provider": "Baidu"
       }
      ],
      "variant": "high"
@@ -704,8 +704,8 @@
    "irp_aliases": [],
    "label": "DeepSeek V4 Pro",
    "prices": {
-    "input": 0.888188,
-    "output": 1.5069
+    "input": 0.625448,
+    "output": 1.591
    }
   },
   {
@@ -826,13 +826,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6976,
-       "elo": 1087,
+       "battles": 6980,
+       "elo": 1084,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 44
       },
       "fullstack": {
-       "battles": 4998,
+       "battles": 5004,
        "elo": 1115,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 40.2
@@ -1331,14 +1331,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4361,
-       "elo": 1175,
+       "battles": 4368,
+       "elo": 1172,
        "modelId": "minimax-m3",
        "winRate": 48
       },
       "fullstack": {
-       "battles": 4012,
-       "elo": 1249,
+       "battles": 4026,
+       "elo": 1248,
        "modelId": "minimax-m3",
        "winRate": 47.4
       }
@@ -1391,10 +1391,16 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 618,
-       "elo": 1221,
+       "battles": 619,
+       "elo": 1219,
        "modelId": "snowhare",
-       "winRate": 47.9
+       "winRate": 48
+      },
+      "fullstack": {
+       "battles": 308,
+       "elo": 1344,
+       "modelId": "snowhare",
+       "winRate": 54.2
       }
      },
      "display_name": "MiniMax-M3.1-Flash",
@@ -2090,10 +2096,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 401,
-       "elo": 1238,
+       "battles": 410,
+       "elo": 1237,
        "modelId": "gpt-6.1-terra",
-       "winRate": 39.6
+       "winRate": 39.5
       }
      },
      "display_name": "GPT-6.1 Terra (Max)",
@@ -2304,10 +2310,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 314,
-       "elo": 1311,
+       "battles": 327,
+       "elo": 1305,
        "modelId": "qwen4-35b-a3b",
-       "winRate": 52.2
+       "winRate": 51.4
       }
      },
      "display_name": "Qwen4 35B A3b",
@@ -2330,12 +2336,12 @@
        "provider": "Venice"
       },
       {
-       "cache_read_per_1m": 0.003,
-       "context_length": 1048576,
-       "input_per_1m": 0.06,
-       "output_per_1m": 0.35,
+       "cache_read_per_1m": 0.0024,
+       "context_length": 262144,
+       "input_per_1m": 0.048,
+       "output_per_1m": 0.288,
        "platform": "OpenRouter",
-       "provider": "Makora"
+       "provider": "Io Net"
       }
      ],
      "variant": "default"
