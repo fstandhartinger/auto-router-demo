@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:30:14Z",
+ "generated_at": "2026-12-16T09:23:01Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -2725,6 +2725,66 @@
    "id": "openai/gpt-6.2-astra",
    "irp_aliases": [],
    "label": "GPT 6.2 Astra",
+   "prices": {
+    "input": 8,
+    "output": 40
+   }
+  },
+  {
+   "bench_id": "gpt-6.3-astra::max",
+   "context_tokens": 1050000,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "aa_coding_agent_index_v2_1": 55.3
+     },
+     "designarena": {
+      "frontend": {
+       "battles": 753,
+       "elo": 1361,
+       "modelId": "gpt-6.3-astra-max",
+       "winRate": 62.4
+      }
+     },
+     "display_name": "GPT-6.3 Astra (Max)",
+     "family_key": "gpt-6.3-astra",
+     "id": "gpt-6.3-astra::max",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.4,
+       "cache_write_per_1m": 10,
+       "context_length": 1050000,
+       "input_per_1m": 8,
+       "output_per_1m": 40,
+       "platform": "OpenRouter",
+       "provider": "Amazon Bedrock"
+      },
+      {
+       "cache_read_per_1m": 0.4,
+       "cache_write_per_1m": 10,
+       "context_length": 1050000,
+       "input_per_1m": 8,
+       "output_per_1m": 40,
+       "platform": "OpenRouter",
+       "provider": "OpenAI"
+      },
+      {
+       "cache_read_per_1m": 0.8,
+       "cache_write_per_1m": 20,
+       "context_length": 1050000,
+       "input_per_1m": 16,
+       "output_per_1m": 80,
+       "platform": "OpenRouter",
+       "provider": "OpenAI"
+      }
+     ],
+     "variant": "max"
+    }
+   },
+   "id": "openai/gpt-6.3-astra",
+   "irp_aliases": [],
+   "label": "GPT 6.3 Astra",
    "prices": {
     "input": 8,
     "output": 40
