@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:23:01Z",
+ "generated_at": "2026-12-16T03:30:14Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -69,7 +69,9 @@
    "bench_id": "glm-5.3-flash::default",
    "core": true,
    "id": "z-ai/glm-5.3-flash",
-   "irp_aliases": []
+   "irp_aliases": [
+    "e2ee-glm-5-3-flash"
+   ]
   },
   {
    "bench_id": "claude-fable-5::medium",
