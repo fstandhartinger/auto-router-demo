@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:23:02Z",
+ "generated_at": "2026-12-18T03:28:13Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -11,9 +11,7 @@
    "bench_id": "claude-opus-5::medium",
    "core": true,
    "id": "anthropic/claude-opus-5",
-   "irp_aliases": [
-    "claude-opus-5-fast"
-   ]
+   "irp_aliases": []
   },
   {
    "bench_id": "deepseek-v4-flash-0731::max",
@@ -69,9 +67,7 @@
    "bench_id": "glm-5.3-flash::default",
    "core": true,
    "id": "z-ai/glm-5.3-flash",
-   "irp_aliases": [
-    "e2ee-glm-5-3-flash"
-   ]
+   "irp_aliases": []
   },
   {
    "bench_id": "claude-fable-5::medium",
@@ -473,75 +469,11 @@
     }
    },
    "id": "anthropic/claude-opus-5.5",
-   "irp_aliases": [
-    "claude-opus-5-5-fast"
-   ],
+   "irp_aliases": [],
    "label": "Claude Opus 5.5",
    "prices": {
     "input": 4,
     "output": 20
-   }
-  },
-  {
-   "bench_id": "claude-sonnet-4.5::reasoning",
-   "context_tokens": 1000000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 17.5,
-      "epoch_eci": 147.53,
-      "epoch_eci_software": 148.18764321680462
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 1515,
-       "elo": 1021,
-       "modelId": "claude-sonnet-4-5-20250929",
-       "winRate": 43.4
-      },
-      "fullstack": {
-       "battles": 629,
-       "elo": 1099,
-       "modelId": "claude-sonnet-4-5-20250929",
-       "winRate": 43.7
-      }
-     },
-     "display_name": "Claude 4.5 Sonnet (Reasoning)",
-     "family_key": "claude-sonnet-4.5",
-     "id": "claude-sonnet-4.5::reasoning",
-     "offers": [
-      {
-       "input_per_1m": 3,
-       "output_per_1m": 15,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.3,
-       "cache_write_per_1m": 3.75,
-       "context_length": 1000000,
-       "input_per_1m": 3,
-       "output_per_1m": 15,
-       "platform": "OpenRouter",
-       "provider": "Amazon Bedrock"
-      },
-      {
-       "input_per_1m": 3.3,
-       "output_per_1m": 16.5,
-       "platform": "AWS Bedrock",
-       "provider": "AWS Bedrock"
-      }
-     ],
-     "variant": "reasoning"
-    }
-   },
-   "id": "anthropic/claude-sonnet-4.5",
-   "irp_aliases": [],
-   "label": "Claude Sonnet 4.5",
-   "prices": {
-    "input": 3,
-    "output": 15
    }
   },
   {
@@ -860,61 +792,6 @@
    }
   },
   {
-   "bench_id": "gemini-3-flash-preview::reasoning",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {},
-     "designarena": {
-      "frontend": {
-       "battles": 4015,
-       "elo": 1070,
-       "modelId": "gemini-3-flash-preview",
-       "winRate": 48.6
-      },
-      "fullstack": {
-       "battles": 2360,
-       "elo": 1111,
-       "modelId": "gemini-3-flash-preview",
-       "winRate": 47.4
-      }
-     },
-     "display_name": "Gemini 3 Flash Preview (Reasoning)",
-     "family_key": "gemini-3-flash-preview",
-     "id": "gemini-3-flash-preview::reasoning",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.05,
-       "cache_write_per_1m": 0.0833333333333333,
-       "context_length": 1048576,
-       "input_per_1m": 0.5,
-       "output_per_1m": 3,
-       "platform": "OpenRouter",
-       "provider": "Google AI Studio"
-      },
-      {
-       "cache_read_per_1m": 0.05,
-       "cache_write_per_1m": 0.0833333333333333,
-       "context_length": 1048576,
-       "input_per_1m": 0.5,
-       "output_per_1m": 3,
-       "platform": "OpenRouter",
-       "provider": "Google"
-      }
-     ],
-     "variant": "reasoning"
-    }
-   },
-   "id": "google/gemini-3-flash-preview",
-   "irp_aliases": [],
-   "label": "Gemini 3 Flash Preview",
-   "prices": {
-    "input": 0.5,
-    "output": 3
-   }
-  },
-  {
    "bench_id": "gemini-3.1-pro-preview::default",
    "context_tokens": 1048576,
    "core": false,
@@ -1034,138 +911,6 @@
    "prices": {
     "input": 1.5,
     "output": 9
-   }
-  },
-  {
-   "bench_id": "gemini-3.6-flash::high",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 30.2,
-      "aa_coding_agent_index": 47.2,
-      "epoch_eci": 155.09,
-      "epoch_eci_software": 152.51998051978057
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 3473,
-       "elo": 1156,
-       "modelId": "gemini-3.6-flash",
-       "winRate": 44.6
-      },
-      "fullstack": {
-       "battles": 3361,
-       "elo": 1224,
-       "modelId": "gemini-3.6-flash",
-       "winRate": 42.8
-      }
-     },
-     "display_name": "Gemini 3.6 Flash (High)",
-     "family_key": "gemini-3.6-flash",
-     "id": "gemini-3.6-flash::high",
-     "offers": [
-      {
-       "input_per_1m": 0.75,
-       "output_per_1m": 3.75,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.075,
-       "cache_write_per_1m": 0.0416666666666667,
-       "context_length": 1048576,
-       "input_per_1m": 0.75,
-       "output_per_1m": 3.75,
-       "platform": "OpenRouter",
-       "provider": "Google AI Studio"
-      },
-      {
-       "cache_read_per_1m": 0.075,
-       "cache_write_per_1m": 0.0416666666666667,
-       "context_length": 1048576,
-       "input_per_1m": 0.75,
-       "output_per_1m": 3.75,
-       "platform": "OpenRouter",
-       "provider": "Google"
-      }
-     ],
-     "variant": "high"
-    }
-   },
-   "id": "google/gemini-3.6-flash",
-   "irp_aliases": [],
-   "label": "Gemini 3.6 Flash",
-   "prices": {
-    "input": 0.75,
-    "output": 3.75
-   }
-  },
-  {
-   "bench_id": "gemini-3.7-flash::high",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 36.4,
-      "aa_coding_agent_index": 58.1,
-      "epoch_eci": 158.11,
-      "epoch_eci_software": 157.675706304602
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 1630,
-       "elo": 1189,
-       "modelId": "gemini-3.7-flash",
-       "winRate": 47.4
-      },
-      "fullstack": {
-       "battles": 851,
-       "elo": 1252,
-       "modelId": "gemini-3.7-flash",
-       "winRate": 43
-      }
-     },
-     "display_name": "Gemini 3.7 Flash (High)",
-     "family_key": "gemini-3.7-flash",
-     "id": "gemini-3.7-flash::high",
-     "offers": [
-      {
-       "input_per_1m": 0.75,
-       "output_per_1m": 3.75,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.075,
-       "cache_write_per_1m": 0.0416666666666667,
-       "context_length": 1048576,
-       "input_per_1m": 0.75,
-       "output_per_1m": 3.75,
-       "platform": "OpenRouter",
-       "provider": "Google AI Studio"
-      },
-      {
-       "cache_read_per_1m": 0.075,
-       "cache_write_per_1m": 0.0416666666666667,
-       "context_length": 1048576,
-       "input_per_1m": 0.75,
-       "output_per_1m": 3.75,
-       "platform": "OpenRouter",
-       "provider": "Google"
-      }
-     ],
-     "variant": "high"
-    }
-   },
-   "id": "google/gemini-3.7-flash",
-   "irp_aliases": [],
-   "label": "Gemini 3.7 Flash",
-   "prices": {
-    "input": 0.75,
-    "output": 3.75
    }
   },
   {
@@ -1409,241 +1154,6 @@
    }
   },
   {
-   "bench_id": "gpt-5.2-codex::xhigh",
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {},
-     "designarena": {
-      "frontend": {
-       "battles": 3460,
-       "elo": 1009,
-       "modelId": "gpt-5.2-codex",
-       "winRate": 39.5
-      },
-      "fullstack": {
-       "battles": 2159,
-       "elo": 1041,
-       "modelId": "gpt-5.2-codex",
-       "winRate": 37.2
-      }
-     },
-     "display_name": "GPT-5.2 Codex (Xhigh)",
-     "family_key": "gpt-5.2-codex",
-     "id": "gpt-5.2-codex::xhigh",
-     "offers": [
-      {
-       "input_per_1m": 1.75,
-       "output_per_1m": 14,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      }
-     ],
-     "variant": "xhigh"
-    }
-   },
-   "id": "gpt-5.2-codex",
-   "irp_aliases": [],
-   "label": "GPT 5.2 Codex",
-   "prices": {
-    "input": 1.75,
-    "output": 14
-   }
-  },
-  {
-   "bench_id": "grok-4.20-reasoning::default",
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {},
-     "designarena": {
-      "frontend": {
-       "battles": 3473,
-       "elo": 1102,
-       "modelId": "grok-4.20-0309-reasoning",
-       "winRate": 49.4
-      },
-      "fullstack": {
-       "battles": 2427,
-       "elo": 1103,
-       "modelId": "grok-4.20-0309-reasoning",
-       "winRate": 41.1
-      }
-     },
-     "display_name": "Grok 4.20 Reasoning",
-     "family_key": "grok-4.20-reasoning",
-     "id": "grok-4.20-reasoning::default",
-     "offers": [
-      {
-       "input_per_1m": 1.25,
-       "output_per_1m": 2.5,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "input_per_1m": 1.25,
-       "output_per_1m": 2.5,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      }
-     ],
-     "variant": "default"
-    }
-   },
-   "id": "grok-4.20-reasoning",
-   "irp_aliases": [],
-   "label": "Grok 4.20 Reasoning",
-   "prices": {
-    "input": 1.25,
-    "output": 2.5
-   }
-  },
-  {
-   "bench_id": "muse-spark-1.1::xhigh",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 27.5,
-      "aa_coding_agent_index": 54.9,
-      "epoch_eci": 154.75,
-      "epoch_eci_software": null
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 4118,
-       "elo": 1165,
-       "modelId": "evergreen",
-       "winRate": 48.3
-      },
-      "fullstack": {
-       "battles": 1666,
-       "elo": 1246,
-       "modelId": "evergreen",
-       "winRate": 44.7
-      }
-     },
-     "display_name": "Muse Spark 1.1 (Xhigh)",
-     "family_key": "muse-spark-1.1",
-     "id": "muse-spark-1.1::xhigh",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.15,
-       "context_length": 1048576,
-       "input_per_1m": 1.25,
-       "output_per_1m": 4.25,
-       "platform": "OpenRouter",
-       "provider": "Meta"
-      }
-     ],
-     "variant": "xhigh"
-    }
-   },
-   "id": "meta/muse-spark-1.1",
-   "irp_aliases": [],
-   "label": "Muse Spark 1.1",
-   "prices": {
-    "input": 1.25,
-    "output": 4.25
-   }
-  },
-  {
-   "bench_id": "muse-spark-1.2::xhigh",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 44,
-      "aa_coding_agent_index": 60.3,
-      "epoch_eci": 154.94,
-      "epoch_eci_software": 151.31519947317025
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 2371,
-       "elo": 1180,
-       "modelId": "muse-spark-1.2",
-       "winRate": 49.3
-      },
-      "fullstack": {
-       "battles": 2127,
-       "elo": 1253,
-       "modelId": "muse-spark-1.2",
-       "winRate": 46.4
-      }
-     },
-     "display_name": "Muse Spark 1.2 (Xhigh)",
-     "family_key": "muse-spark-1.2",
-     "id": "muse-spark-1.2::xhigh",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.15,
-       "context_length": 1048576,
-       "input_per_1m": 1.25,
-       "output_per_1m": 4.25,
-       "platform": "OpenRouter",
-       "provider": "Meta"
-      }
-     ],
-     "variant": "xhigh"
-    }
-   },
-   "id": "meta/muse-spark-1.2",
-   "irp_aliases": [],
-   "label": "Muse Spark 1.2",
-   "prices": {
-    "input": 1.25,
-    "output": 4.25
-   }
-  },
-  {
-   "bench_id": "muse-spark-1.3::max",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_coding_agent_index": 68,
-      "aa_coding_agent_index_v2_1": 36.8,
-      "epoch_eci": 158.2,
-      "epoch_eci_software": 159.18880598461652
-     },
-     "designarena": {},
-     "display_name": "Muse Spark 1.3 (Max)",
-     "family_key": "muse-spark-1.3",
-     "id": "muse-spark-1.3::max",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.15,
-       "context_length": 1048576,
-       "input_per_1m": 1.25,
-       "output_per_1m": 4.25,
-       "platform": "OpenRouter",
-       "provider": "Google"
-      },
-      {
-       "cache_read_per_1m": 0.15,
-       "context_length": 1048576,
-       "input_per_1m": 1.25,
-       "output_per_1m": 4.25,
-       "platform": "OpenRouter",
-       "provider": "Meta"
-      }
-     ],
-     "variant": "max"
-    }
-   },
-   "id": "meta/muse-spark-1.3",
-   "irp_aliases": [],
-   "label": "Muse Spark 1.3",
-   "prices": {
-    "input": 1.25,
-    "output": 4.25
-   }
-  },
-  {
    "bench_id": "minimax-m3::default",
    "context_tokens": 1048576,
    "core": false,
@@ -1814,68 +1324,6 @@
    }
   },
   {
-   "bench_id": "kimi-k2.5::reasoning",
-   "context_tokens": 262144,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "epoch_eci": 148.8,
-      "epoch_eci_software": 146.83626334299967
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 3462,
-       "elo": 1095,
-       "modelId": "kimi-k2.5",
-       "winRate": 51.6
-      },
-      "fullstack": {
-       "battles": 1788,
-       "elo": 1162,
-       "modelId": "kimi-k2.5",
-       "winRate": 54.4
-      }
-     },
-     "display_name": "Kimi K2.5 (Reasoning)",
-     "family_key": "kimi-k2.5",
-     "id": "kimi-k2.5::reasoning",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.15,
-       "context_length": 262144,
-       "input_per_1m": 0.5,
-       "output_per_1m": 2.5,
-       "platform": "OpenRouter",
-       "provider": "SiliconFlow"
-      },
-      {
-       "input_per_1m": 0.6,
-       "output_per_1m": 3,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "cache_read_per_1m": 0.1,
-       "context_length": 262144,
-       "input_per_1m": 0.6,
-       "output_per_1m": 3,
-       "platform": "OpenRouter",
-       "provider": "Azure"
-      }
-     ],
-     "variant": "reasoning"
-    }
-   },
-   "id": "moonshotai/kimi-k2.5",
-   "irp_aliases": [],
-   "label": "Kimi K2.5",
-   "prices": {
-    "input": 0.5,
-    "output": 2.5
-   }
-  },
-  {
    "bench_id": "kimi-k2.6::default",
    "context_tokens": 262144,
    "core": false,
@@ -2033,10 +1481,7 @@
     }
    },
    "id": "moonshotai/kimi-k3",
-   "irp_aliases": [
-    "kimi-k3-fast",
-    "kimi-k3-fast-api"
-   ],
+   "irp_aliases": [],
    "label": "Kimi K3",
    "prices": {
     "input": 0.153,
@@ -2106,127 +1551,6 @@
    "prices": {
     "input": 0.19,
     "output": 8
-   }
-  },
-  {
-   "bench_id": "gpt-5.2::medium",
-   "context_tokens": 400000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "epoch_eci": 154.48,
-      "epoch_eci_software": 154.60748364551378
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 3582,
-       "elo": 1045,
-       "modelId": "gpt-5.2",
-       "winRate": 45.6
-      },
-      "fullstack": {
-       "battles": 2166,
-       "elo": 1091,
-       "modelId": "gpt-5.2",
-       "winRate": 44.2
-      }
-     },
-     "display_name": "GPT-5.2 (Medium)",
-     "family_key": "gpt-5.2",
-     "id": "gpt-5.2::medium",
-     "offers": [
-      {
-       "input_per_1m": 1.75,
-       "output_per_1m": 14,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "cache_read_per_1m": 0.175,
-       "context_length": 400000,
-       "input_per_1m": 1.75,
-       "output_per_1m": 14,
-       "platform": "OpenRouter",
-       "provider": "Azure"
-      },
-      {
-       "cache_read_per_1m": 0.175,
-       "context_length": 400000,
-       "input_per_1m": 1.75,
-       "output_per_1m": 14,
-       "platform": "OpenRouter",
-       "provider": "OpenAI"
-      }
-     ],
-     "variant": "medium"
-    }
-   },
-   "id": "openai/gpt-5.2",
-   "irp_aliases": [],
-   "label": "GPT 5.2",
-   "prices": {
-    "input": 1.75,
-    "output": 14
-   }
-  },
-  {
-   "bench_id": "gpt-5.3-codex::xhigh",
-   "context_tokens": 400000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {},
-     "designarena": {
-      "frontend": {
-       "battles": 2263,
-       "elo": 991,
-       "modelId": "gpt-5.3-codex",
-       "winRate": 36.9
-      },
-      "fullstack": {
-       "battles": 1111,
-       "elo": 1032,
-       "modelId": "gpt-5.3-codex",
-       "winRate": 36.5
-      }
-     },
-     "display_name": "GPT-5.3 Codex (Xhigh)",
-     "family_key": "gpt-5.3-codex",
-     "id": "gpt-5.3-codex::xhigh",
-     "offers": [
-      {
-       "input_per_1m": 1.75,
-       "output_per_1m": 14,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "cache_read_per_1m": 0.175,
-       "context_length": 400000,
-       "input_per_1m": 1.75,
-       "output_per_1m": 14,
-       "platform": "OpenRouter",
-       "provider": "Azure"
-      },
-      {
-       "cache_read_per_1m": 0.175,
-       "context_length": 400000,
-       "input_per_1m": 1.75,
-       "output_per_1m": 14,
-       "platform": "OpenRouter",
-       "provider": "OpenAI"
-      }
-     ],
-     "variant": "xhigh"
-    }
-   },
-   "id": "openai/gpt-5.3-codex",
-   "irp_aliases": [],
-   "label": "GPT 5.3 Codex",
-   "prices": {
-    "input": 1.75,
-    "output": 14
    }
   },
   {
@@ -2783,56 +2107,6 @@
    }
   },
   {
-   "bench_id": "qwen3.7-max::default",
-   "context_tokens": 1000000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 23.9,
-      "epoch_eci": 154.39,
-      "epoch_eci_software": null
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 3291,
-       "elo": 1168,
-       "modelId": "qwen3.7-max",
-       "winRate": 48.2
-      },
-      "fullstack": {
-       "battles": 1605,
-       "elo": 1241,
-       "modelId": "qwen3.7-max",
-       "winRate": 46.9
-      }
-     },
-     "display_name": "Qwen3.7 Max",
-     "family_key": "qwen3.7-max",
-     "id": "qwen3.7-max::default",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.295,
-       "cache_write_per_1m": 1.84375,
-       "context_length": 1000000,
-       "input_per_1m": 1.475,
-       "output_per_1m": 4.425,
-       "platform": "OpenRouter",
-       "provider": "Alibaba"
-      }
-     ],
-     "variant": "default"
-    }
-   },
-   "id": "qwen/qwen3.7-max",
-   "irp_aliases": [],
-   "label": "Qwen3.7 Max",
-   "prices": {
-    "input": 1.475,
-    "output": 4.425
-   }
-  },
-  {
    "bench_id": "qwen3.7-plus::thinking",
    "context_tokens": 1000000,
    "core": false,
@@ -2978,55 +2252,6 @@
    "prices": {
     "input": 0.0,
     "output": 0.0
-   }
-  },
-  {
-   "bench_id": "inkling::xhigh",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 24.3,
-      "epoch_eci": 148.46,
-      "epoch_eci_software": 137.6852034001838
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 1207,
-       "elo": 1155,
-       "modelId": "inkling",
-       "winRate": 48.6
-      }
-     },
-     "display_name": "Inkling (Xhigh)",
-     "family_key": "inkling",
-     "id": "inkling::xhigh",
-     "offers": [
-      {
-       "input_per_1m": 1.1,
-       "output_per_1m": 4.46,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "cache_read_per_1m": 0.27,
-       "context_length": 1048576,
-       "input_per_1m": 1.2,
-       "output_per_1m": 5,
-       "platform": "OpenRouter",
-       "provider": "Modal"
-      }
-     ],
-     "variant": "xhigh"
-    }
-   },
-   "id": "thinkingmachines/inkling",
-   "irp_aliases": [],
-   "label": "Inkling",
-   "prices": {
-    "input": 1.1,
-    "output": 4.46
    }
   },
   {
@@ -3484,64 +2709,6 @@
    }
   },
   {
-   "bench_id": "glm-5::reasoning",
-   "context_tokens": 204800,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "epoch_eci": 146.48,
-      "epoch_eci_software": 148.96802287937925
-     },
-     "designarena": {
-      "fullstack": {
-       "battles": 4762,
-       "elo": 1171,
-       "modelId": "glm-5",
-       "winRate": 51.7
-      }
-     },
-     "display_name": "GLM-5 (Reasoning)",
-     "family_key": "glm-5",
-     "id": "glm-5::reasoning",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.12,
-       "context_length": 198000,
-       "input_per_1m": 0.6,
-       "output_per_1m": 1.92,
-       "platform": "OpenRouter",
-       "provider": "StreamLake"
-      },
-      {
-       "cache_read_per_1m": 0.14,
-       "context_length": 202752,
-       "input_per_1m": 0.7,
-       "output_per_1m": 2.24,
-       "platform": "OpenRouter",
-       "provider": "Baidu"
-      },
-      {
-       "cache_read_per_1m": 0.2,
-       "context_length": 204800,
-       "input_per_1m": 0.95,
-       "output_per_1m": 2.55,
-       "platform": "OpenRouter",
-       "provider": "SiliconFlow"
-      }
-     ],
-     "variant": "reasoning"
-    }
-   },
-   "id": "z-ai/glm-5",
-   "irp_aliases": [],
-   "label": "GLM 5",
-   "prices": {
-    "input": 0.6,
-    "output": 1.92
-   }
-  },
-  {
    "bench_id": "glm-5.1::reasoning",
    "context_tokens": 204800,
    "core": false,
@@ -3658,51 +2825,6 @@
    "id": "z-ai/glm-5.4",
    "irp_aliases": [],
    "label": "GLM 5.4",
-   "prices": {
-    "input": 1.2,
-    "output": 4
-   }
-  },
-  {
-   "bench_id": "glm-5v-turbo::reasoning",
-   "context_tokens": 202752,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {},
-     "designarena": {
-      "frontend": {
-       "battles": 5497,
-       "elo": 1087,
-       "modelId": "glm-5v-turbo",
-       "winRate": 45.1
-      },
-      "fullstack": {
-       "battles": 3935,
-       "elo": 1198,
-       "modelId": "glm-5v-turbo",
-       "winRate": 52.1
-      }
-     },
-     "display_name": "GLM 5V Turbo (Reasoning)",
-     "family_key": "glm-5v-turbo",
-     "id": "glm-5v-turbo::reasoning",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.24,
-       "context_length": 202752,
-       "input_per_1m": 1.2,
-       "output_per_1m": 4,
-       "platform": "OpenRouter",
-       "provider": "Z.AI"
-      }
-     ],
-     "variant": "reasoning"
-    }
-   },
-   "id": "z-ai/glm-5v-turbo",
-   "irp_aliases": [],
-   "label": "GLM 5V Turbo",
    "prices": {
     "input": 1.2,
     "output": 4
