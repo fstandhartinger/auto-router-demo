@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:28:28Z",
+ "generated_at": "2026-12-18T18:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1676,10 +1676,10 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 519,
-       "elo": 1329,
+       "battles": 520,
+       "elo": 1328,
        "modelId": "gpt-6.2-astra",
-       "winRate": 66.7
+       "winRate": 66.5
       },
       "fullstack": {
        "battles": 370,
