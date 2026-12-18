@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:23:01Z",
+ "generated_at": "2026-12-18T15:28:28Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -17,9 +17,7 @@
    "bench_id": "deepseek-v4-flash-0731::max",
    "core": true,
    "id": "deepseek/deepseek-v4-flash-0731",
-   "irp_aliases": [
-    "deepseek-v4-flash-0731-fast"
-   ]
+   "irp_aliases": []
   },
   {
    "bench_id": "deepseek-v4.1-flash::max",
@@ -137,10 +135,10 @@
        "winRate": 62.7
       },
       "fullstack": {
-       "battles": 492,
-       "elo": 1467,
+       "battles": 493,
+       "elo": 1466,
        "modelId": "claude-fable-5-2",
-       "winRate": 71.5
+       "winRate": 71.4
       }
      },
      "display_name": "Claude Fable 5.2 (High, Default Fallback)",
@@ -183,69 +181,6 @@
    "prices": {
     "input": 8,
     "output": 40
-   }
-  },
-  {
-   "bench_id": "claude-opus-4.5::reasoning",
-   "context_tokens": 200000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "epoch_eci": 151.68,
-      "epoch_eci_software": 153.7323980189042
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 2710,
-       "elo": 1118,
-       "modelId": "claude-opus-4-5-20251101",
-       "winRate": 55.1
-      },
-      "fullstack": {
-       "battles": 1397,
-       "elo": 1204,
-       "modelId": "claude-opus-4-5-20251101",
-       "winRate": 60.1
-      }
-     },
-     "display_name": "Claude Opus 4.5 (Reasoning)",
-     "family_key": "claude-opus-4.5",
-     "id": "claude-opus-4.5::reasoning",
-     "offers": [
-      {
-       "input_per_1m": 5,
-       "output_per_1m": 25,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.5,
-       "cache_write_per_1m": 6.25,
-       "input_per_1m": 5,
-       "output_per_1m": 25,
-       "platform": "Anthropic",
-       "provider": "Anthropic"
-      },
-      {
-       "cache_read_per_1m": 0.5,
-       "cache_write_per_1m": 6.25,
-       "context_length": 200000,
-       "input_per_1m": 5,
-       "output_per_1m": 25,
-       "platform": "OpenRouter",
-       "provider": "Claude Platform on AWS"
-      }
-     ],
-     "variant": "reasoning"
-    }
-   },
-   "id": "anthropic/claude-opus-4.5",
-   "irp_aliases": [],
-   "label": "Claude Opus 4.5",
-   "prices": {
-    "input": 5,
-    "output": 25
    }
   },
   {
@@ -538,7 +473,7 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 5539,
+       "battles": 5540,
        "elo": 1200,
        "modelId": "claude-sonnet-5",
        "winRate": 51.4
@@ -602,16 +537,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1153,
-       "elo": 1286,
+       "battles": 1154,
+       "elo": 1285,
        "modelId": "claude-sonnet-5-5",
-       "winRate": 59.1
+       "winRate": 59
       },
       "fullstack": {
-       "battles": 447,
-       "elo": 1419,
+       "battles": 448,
+       "elo": 1420,
        "modelId": "claude-sonnet-5-5",
-       "winRate": 62.6
+       "winRate": 62.7
       }
      },
      "display_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
@@ -759,39 +694,6 @@
    }
   },
   {
-   "bench_id": "gemini-3.1-pro::high",
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_coding_agent_index": 32.9,
-      "epoch_eci": 156.02,
-      "epoch_eci_software": 153.8571300971229
-     },
-     "designarena": {},
-     "display_name": "Gemini 3.1 Pro (high)",
-     "family_key": "gemini-3.1-pro",
-     "id": "gemini-3.1-pro::high",
-     "offers": [
-      {
-       "input_per_1m": 2,
-       "output_per_1m": 12,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      }
-     ],
-     "variant": "high"
-    }
-   },
-   "id": "gemini-3.1-pro",
-   "irp_aliases": [],
-   "label": "Gemini 3.1 Pro",
-   "prices": {
-    "input": 2,
-    "output": 12
-   }
-  },
-  {
    "bench_id": "gemini-3.1-pro-preview::default",
    "context_tokens": 1048576,
    "core": false,
@@ -809,7 +711,7 @@
       },
       "fullstack": {
        "battles": 5002,
-       "elo": 1117,
+       "elo": 1116,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 40.2
       }
@@ -846,71 +748,6 @@
    "prices": {
     "input": 2,
     "output": 12
-   }
-  },
-  {
-   "bench_id": "gemini-3.5-flash::high",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 27.3,
-      "epoch_eci": 155.29,
-      "epoch_eci_software": 152.82063457339413
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 6027,
-       "elo": 1160,
-       "modelId": "gemini-3.5-flash",
-       "winRate": 51.5
-      },
-      "fullstack": {
-       "battles": 4196,
-       "elo": 1246,
-       "modelId": "gemini-3.5-flash",
-       "winRate": 55.7
-      }
-     },
-     "display_name": "Gemini 3.5 Flash (High)",
-     "family_key": "gemini-3.5-flash",
-     "id": "gemini-3.5-flash::high",
-     "offers": [
-      {
-       "input_per_1m": 1.5,
-       "output_per_1m": 9,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.15,
-       "cache_write_per_1m": 0.0833333333333333,
-       "context_length": 1048576,
-       "input_per_1m": 1.5,
-       "output_per_1m": 9,
-       "platform": "OpenRouter",
-       "provider": "Google"
-      },
-      {
-       "cache_read_per_1m": 0.15,
-       "cache_write_per_1m": 0.0833333333333333,
-       "context_length": 1048576,
-       "input_per_1m": 1.5,
-       "output_per_1m": 9,
-       "platform": "OpenRouter",
-       "provider": "Google AI Studio"
-      }
-     ],
-     "variant": "high"
-    }
-   },
-   "id": "google/gemini-3.5-flash",
-   "irp_aliases": [],
-   "label": "Gemini 3.5 Flash",
-   "prices": {
-    "input": 1.5,
-    "output": 9
    }
   },
   {
@@ -999,7 +836,7 @@
       },
       "fullstack": {
        "battles": 350,
-       "elo": 1317,
+       "elo": 1316,
        "modelId": "gemini-4-argon",
        "winRate": 51.1
       }
@@ -1019,7 +856,7 @@
       },
       {
        "input_per_1m": 4.24,
-       "output_per_1m": 21.19,
+       "output_per_1m": 21.21,
        "platform": "T-Systems LLM Hub",
        "provider": "T-Systems LLM Hub"
       }
@@ -1107,7 +944,7 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1185,
+       "battles": 1186,
        "elo": 1293,
        "modelId": "gemini-4-neon",
        "winRate": 61.5
@@ -1332,56 +1169,6 @@
    }
   },
   {
-   "bench_id": "kimi-k2.6::default",
-   "context_tokens": 262144,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_coding_agent_index": 33.9
-     },
-     "designarena": {},
-     "display_name": "Kimi K2.6",
-     "family_key": "kimi-k2.6",
-     "id": "kimi-k2.6::default",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.114,
-       "context_length": 262144,
-       "input_per_1m": 0.57,
-       "output_per_1m": 2.4,
-       "platform": "OpenRouter",
-       "provider": "DigitalOcean"
-      },
-      {
-       "cache_read_per_1m": 0.15,
-       "context_length": 262144,
-       "input_per_1m": 0.65,
-       "output_per_1m": 3.41,
-       "platform": "OpenRouter",
-       "provider": "CoreWeave"
-      },
-      {
-       "cache_read_per_1m": 0.35,
-       "context_length": 262144,
-       "input_per_1m": 0.7,
-       "output_per_1m": 3.5,
-       "platform": "OpenRouter",
-       "provider": "Crusoe"
-      }
-     ],
-     "variant": "default"
-    }
-   },
-   "id": "moonshotai/kimi-k2.6",
-   "irp_aliases": [],
-   "label": "Kimi K2.6",
-   "prices": {
-    "input": 0.57,
-    "output": 2.4
-   }
-  },
-  {
    "bench_id": "kimi-k2.7-code::default",
    "context_tokens": 262144,
    "core": false,
@@ -1559,116 +1346,6 @@
    "prices": {
     "input": 0.1966,
     "output": 8
-   }
-  },
-  {
-   "bench_id": "gpt-5.4::xhigh",
-   "context_tokens": 1050000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "epoch_eci": 157.71,
-      "epoch_eci_software": 155.42099769669412
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 3352,
-       "elo": 1018,
-       "modelId": "gpt-5.4",
-       "winRate": 40.2
-      },
-      "fullstack": {
-       "battles": 2152,
-       "elo": 1066,
-       "modelId": "gpt-5.4",
-       "winRate": 40.9
-      }
-     },
-     "display_name": "GPT-5.4 (Xhigh)",
-     "family_key": "gpt-5.4",
-     "id": "gpt-5.4::xhigh",
-     "offers": [
-      {
-       "input_per_1m": 2.5,
-       "output_per_1m": 15,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "cache_read_per_1m": 0.25,
-       "context_length": 1050000,
-       "input_per_1m": 2.5,
-       "output_per_1m": 15,
-       "platform": "OpenRouter",
-       "provider": "Azure"
-      },
-      {
-       "cache_read_per_1m": 0.25,
-       "context_length": 1050000,
-       "input_per_1m": 2.5,
-       "output_per_1m": 15,
-       "platform": "OpenRouter",
-       "provider": "OpenAI"
-      }
-     ],
-     "variant": "xhigh"
-    }
-   },
-   "id": "openai/gpt-5.4",
-   "irp_aliases": [],
-   "label": "GPT 5.4",
-   "prices": {
-    "input": 2.5,
-    "output": 15
-   }
-  },
-  {
-   "bench_id": "gpt-5.5::medium",
-   "context_tokens": 1050000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_coding_agent_index": 51.2
-     },
-     "designarena": {},
-     "display_name": "GPT-5.5 (Medium)",
-     "family_key": "gpt-5.5",
-     "id": "gpt-5.5::medium",
-     "offers": [
-      {
-       "input_per_1m": 5,
-       "output_per_1m": 30,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "cache_read_per_1m": 0.5,
-       "context_length": 1050000,
-       "input_per_1m": 5,
-       "output_per_1m": 30,
-       "platform": "OpenRouter",
-       "provider": "Azure"
-      },
-      {
-       "cache_read_per_1m": 0.5,
-       "context_length": 1050000,
-       "input_per_1m": 5,
-       "output_per_1m": 30,
-       "platform": "OpenRouter",
-       "provider": "OpenAI"
-      }
-     ],
-     "variant": "medium"
-    }
-   },
-   "id": "openai/gpt-5.5",
-   "irp_aliases": [],
-   "label": "GPT 5.5",
-   "prices": {
-    "input": 5,
-    "output": 30
    }
   },
   {
@@ -2170,16 +1847,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 515,
-       "elo": 1180,
+       "battles": 516,
+       "elo": 1181,
        "modelId": "qwen4-35b-a3b",
-       "winRate": 45.4
+       "winRate": 45.5
       },
       "fullstack": {
-       "battles": 327,
-       "elo": 1307,
+       "battles": 328,
+       "elo": 1306,
        "modelId": "qwen4-35b-a3b",
-       "winRate": 51.4
+       "winRate": 51.2
       }
      },
      "display_name": "Qwen4 35B A3b",
@@ -2187,19 +1864,19 @@
      "id": "qwen4-35b-a3b::default",
      "offers": [
       {
+       "context_length": 500000,
+       "input_per_1m": 0.02,
+       "output_per_1m": 0.15,
+       "platform": "OpenRouter",
+       "provider": "Venice"
+      },
+      {
        "cache_read_per_1m": 0.0012,
        "context_length": 1048576,
        "input_per_1m": 0.024,
        "output_per_1m": 0.144,
        "platform": "OpenRouter",
        "provider": "Darkbloom"
-      },
-      {
-       "context_length": 500000,
-       "input_per_1m": 0.04,
-       "output_per_1m": 0.3,
-       "platform": "OpenRouter",
-       "provider": "Venice"
       },
       {
        "cache_read_per_1m": 0.0023,
@@ -2217,8 +1894,8 @@
    "irp_aliases": [],
    "label": "Qwen4 35B A3b",
    "prices": {
-    "input": 0.024,
-    "output": 0.144
+    "input": 0.02,
+    "output": 0.15
    }
   },
   {
@@ -2320,184 +1997,6 @@
    }
   },
   {
-   "bench_id": "grok-4.3::high",
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 17.2
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 6778,
-       "elo": 1083,
-       "modelId": "grok-4.3",
-       "winRate": 42.1
-      },
-      "fullstack": {
-       "battles": 3575,
-       "elo": 1057,
-       "modelId": "grok-4.3",
-       "winRate": 27.9
-      }
-     },
-     "display_name": "Grok 4.3 (High)",
-     "family_key": "grok-4.3",
-     "id": "grok-4.3::high",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.2,
-       "input_per_1m": 1.25,
-       "output_per_1m": 2.5,
-       "platform": "AWS Bedrock",
-       "provider": "AWS Bedrock"
-      },
-      {
-       "input_per_1m": 1.25,
-       "output_per_1m": 2.5,
-       "platform": "Azure AI Foundry",
-       "provider": "Azure AI Foundry"
-      },
-      {
-       "input_per_1m": 1.25,
-       "output_per_1m": 2.5,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      }
-     ],
-     "variant": "high"
-    }
-   },
-   "id": "x-ai/grok-4.3",
-   "irp_aliases": [],
-   "label": "Grok 4.3",
-   "prices": {
-    "input": 1.25,
-    "output": 2.5
-   }
-  },
-  {
-   "bench_id": "grok-4.5::high",
-   "context_tokens": 500000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 42.1,
-      "aa_coding_agent_index": 64.1,
-      "epoch_eci": 154.86,
-      "epoch_eci_software": 155.52534260253188
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 6186,
-       "elo": 1176,
-       "modelId": "yoda",
-       "winRate": 52.8
-      },
-      "fullstack": {
-       "battles": 2980,
-       "elo": 1295,
-       "modelId": "yoda",
-       "winRate": 59.4
-      }
-     },
-     "display_name": "Grok 4.5 (High)",
-     "family_key": "grok-4.5",
-     "id": "grok-4.5::high",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.3,
-       "context_length": 500000,
-       "input_per_1m": 2,
-       "output_per_1m": 6,
-       "platform": "OpenRouter",
-       "provider": "xAI"
-      },
-      {
-       "cache_read_per_1m": 0.3,
-       "context_length": 500000,
-       "input_per_1m": 2,
-       "output_per_1m": 6,
-       "platform": "OpenRouter",
-       "provider": "xAI"
-      }
-     ],
-     "variant": "high"
-    }
-   },
-   "id": "x-ai/grok-4.5",
-   "irp_aliases": [],
-   "label": "Grok 4.5",
-   "prices": {
-    "input": 2,
-    "output": 6
-   }
-  },
-  {
-   "bench_id": "grok-4.6::high",
-   "context_tokens": 500000,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "aa_agentic_index": 53.4,
-      "epoch_eci": 157.68,
-      "epoch_eci_software": 158.1570310966027
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 6372,
-       "elo": 1210,
-       "modelId": "grogu",
-       "winRate": 55.1
-      },
-      "fullstack": {
-       "battles": 4841,
-       "elo": 1311,
-       "modelId": "grogu",
-       "winRate": 54.7
-      }
-     },
-     "display_name": "Grok 4.6 (High)",
-     "family_key": "grok-4.6",
-     "id": "grok-4.6::high",
-     "offers": [
-      {
-       "input_per_1m": 2,
-       "output_per_1m": 6,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
-      },
-      {
-       "cache_read_per_1m": 0.5,
-       "context_length": 500000,
-       "input_per_1m": 2,
-       "output_per_1m": 6,
-       "platform": "OpenRouter",
-       "provider": "xAI"
-      },
-      {
-       "cache_read_per_1m": 0.5,
-       "context_length": 500000,
-       "input_per_1m": 2,
-       "output_per_1m": 6,
-       "platform": "OpenRouter",
-       "provider": "xAI"
-      }
-     ],
-     "variant": "high"
-    }
-   },
-   "id": "x-ai/grok-4.6",
-   "irp_aliases": [],
-   "label": "Grok 4.6",
-   "prices": {
-    "input": 2,
-    "output": 6
-   }
-  },
-  {
    "bench_id": "grok-4.7::xhigh",
    "context_tokens": 500000,
    "core": false,
@@ -2594,10 +2093,10 @@
        "provider": "Xiaomi"
       },
       {
-       "cache_read_per_1m": 0.018,
+       "cache_read_per_1m": 0.0144,
        "context_length": 1048576,
-       "input_per_1m": 1.98,
-       "output_per_1m": 3.96,
+       "input_per_1m": 1.584,
+       "output_per_1m": 3.168,
        "platform": "OpenRouter",
        "provider": "PrimaLabs"
       }
@@ -2614,106 +2113,61 @@
    }
   },
   {
-   "bench_id": "glm-4.6::reasoning",
-   "context_tokens": 202752,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {},
-     "designarena": {
-      "fullstack": {
-       "battles": 1886,
-       "elo": 1078,
-       "modelId": "glm-4.6",
-       "winRate": 42.4
-      }
-     },
-     "display_name": "GLM-4.6 (Reasoning)",
-     "family_key": "glm-4.6",
-     "id": "glm-4.6::reasoning",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.1,
-       "context_length": 202752,
-       "input_per_1m": 0.5,
-       "output_per_1m": 2,
-       "platform": "OpenRouter",
-       "provider": "DeepInfra"
-      },
-      {
-       "cache_read_per_1m": 0.11,
-       "context_length": 202752,
-       "input_per_1m": 0.6,
-       "output_per_1m": 2.2,
-       "platform": "OpenRouter",
-       "provider": "Z.AI"
-      }
-     ],
-     "variant": "reasoning"
-    }
-   },
-   "id": "z-ai/glm-4.6",
-   "irp_aliases": [],
-   "label": "GLM 4.6",
-   "prices": {
-    "input": 0.5,
-    "output": 2
-   }
-  },
-  {
-   "bench_id": "glm-4.7::reasoning",
-   "context_tokens": 202752,
+   "bench_id": "glm-5::reasoning",
+   "context_tokens": 204800,
    "core": false,
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 143.42,
-      "epoch_eci_software": null
+      "epoch_eci": 146.48,
+      "epoch_eci_software": 148.96802287937925
      },
      "designarena": {
       "fullstack": {
-       "battles": 1639,
-       "elo": 1098,
-       "modelId": "glm-4.7",
-       "winRate": 45.1
+       "battles": 4762,
+       "elo": 1171,
+       "modelId": "glm-5",
+       "winRate": 51.7
       }
      },
-     "display_name": "GLM-4.7 (Reasoning)",
-     "family_key": "glm-4.7",
-     "id": "glm-4.7::reasoning",
+     "display_name": "GLM-5 (Reasoning)",
+     "family_key": "glm-5",
+     "id": "glm-5::reasoning",
      "offers": [
       {
-       "cache_read_per_1m": 0.08,
-       "context_length": 202752,
-       "input_per_1m": 0.4,
-       "output_per_1m": 1.75,
+       "cache_read_per_1m": 0.12,
+       "context_length": 198000,
+       "input_per_1m": 0.6,
+       "output_per_1m": 1.92,
        "platform": "OpenRouter",
-       "provider": "DeepInfra"
+       "provider": "StreamLake"
       },
       {
-       "input_per_1m": 0.6,
-       "output_per_1m": 2.2,
-       "platform": "Google Vertex AI",
-       "provider": "Google Vertex AI"
+       "cache_read_per_1m": 0.14,
+       "context_length": 202752,
+       "input_per_1m": 0.7,
+       "output_per_1m": 2.24,
+       "platform": "OpenRouter",
+       "provider": "Baidu"
       },
       {
-       "cache_read_per_1m": 0.11,
-       "context_length": 202752,
-       "input_per_1m": 0.6,
-       "output_per_1m": 2.2,
+       "cache_read_per_1m": 0.2,
+       "context_length": 204800,
+       "input_per_1m": 0.95,
+       "output_per_1m": 2.55,
        "platform": "OpenRouter",
-       "provider": "Z.AI"
+       "provider": "SiliconFlow"
       }
      ],
      "variant": "reasoning"
     }
    },
-   "id": "z-ai/glm-4.7",
+   "id": "z-ai/glm-5",
    "irp_aliases": [],
-   "label": "GLM 4.7",
+   "label": "GLM 5",
    "prices": {
-    "input": 0.4,
-    "output": 1.75
+    "input": 0.6,
+    "output": 1.92
    }
   },
   {
@@ -2730,7 +2184,7 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 7502,
+       "battles": 7503,
        "elo": 1136,
        "modelId": "glm-5.1",
        "winRate": 50.4
