@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:23:02Z",
+ "generated_at": "2026-12-18T12:23:01Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1251,20 +1251,20 @@
        "provider": "ModelRun"
       },
       {
+       "cache_read_per_1m": 0.00975,
+       "context_length": 1000000,
+       "input_per_1m": 0.0975,
+       "output_per_1m": 0.39,
+       "platform": "OpenRouter",
+       "provider": "Venice"
+      },
+      {
        "cache_read_per_1m": 0.011,
        "context_length": 1048576,
        "input_per_1m": 0.11,
        "output_per_1m": 0.48,
        "platform": "OpenRouter",
        "provider": "Doubleword"
-      },
-      {
-       "cache_read_per_1m": 0.01125,
-       "context_length": 1000000,
-       "input_per_1m": 0.1125,
-       "output_per_1m": 0.45,
-       "platform": "OpenRouter",
-       "provider": "Venice"
       }
      ],
      "variant": "default"
@@ -1280,7 +1280,7 @@
   },
   {
    "bench_id": "minimax-m4::default",
-   "context_tokens": 1000000,
+   "context_tokens": 1048576,
    "core": false,
    "document": {
     "model": {
@@ -1303,6 +1303,14 @@
      "family_key": "minimax-m4",
      "id": "minimax-m4::default",
      "offers": [
+      {
+       "cache_read_per_1m": 0.05,
+       "context_length": 1048576,
+       "input_per_1m": 0.8,
+       "output_per_1m": 3.1,
+       "platform": "OpenRouter",
+       "provider": "Fireworks"
+      },
       {
        "cache_read_per_1m": 0.05,
        "context_length": 1000000,
