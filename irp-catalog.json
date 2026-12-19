@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:30:14Z",
+ "generated_at": "2026-12-19T18:23:03Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1253,10 +1253,10 @@
        "winRate": 48.1
       },
       "fullstack": {
-       "battles": 352,
-       "elo": 1315,
+       "battles": 351,
+       "elo": 1316,
        "modelId": "gemini-4-argon",
-       "winRate": 50.9
+       "winRate": 51
       }
      },
      "display_name": "Gemini 4 Argon (High)",
@@ -2736,8 +2736,8 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 755,
-       "elo": 1362,
+       "battles": 754,
+       "elo": 1361,
        "modelId": "gpt-6.3-astra-max",
        "winRate": 62.5
       }
@@ -2962,7 +2962,7 @@
        "winRate": 59.2
       },
       "fullstack": {
-       "battles": 1380,
+       "battles": 1379,
        "elo": 1354,
        "modelId": "qwen3.8-max",
        "winRate": 61.9
