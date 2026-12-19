@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:28:13Z",
+ "generated_at": "2026-12-19T06:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -128,8 +128,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 58.2,
-      "epoch_eci": 172.06,
-      "epoch_eci_software": 172.43719645898432
+      "epoch_eci": 172.51,
+      "epoch_eci_software": 172.8987310009273
      },
      "designarena": {
       "frontend": {
@@ -257,8 +257,8 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 156.13,
-      "epoch_eci_software": 156.93352297896672
+      "epoch_eci": 156.21,
+      "epoch_eci_software": 157.0130947429302
      },
      "designarena": {
       "frontend": {
@@ -419,8 +419,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 58.2,
-      "epoch_eci": 167.79,
-      "epoch_eci_software": 168.98196025860514
+      "epoch_eci": 168.18,
+      "epoch_eci_software": 169.35794373103857
      },
      "designarena": {
       "frontend": {
@@ -597,8 +597,8 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 44.3,
-      "epoch_eci": 156.74,
-      "epoch_eci_software": 159.74872197850647
+      "epoch_eci": 156.82,
+      "epoch_eci_software": 159.8731199852676
      },
      "designarena": {
       "frontend": {
@@ -661,8 +661,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 56.3,
-      "epoch_eci": 165.74,
-      "epoch_eci_software": 167.59242989468564
+      "epoch_eci": 166.01,
+      "epoch_eci_software": 167.94360127612302
      },
      "designarena": {
       "frontend": {
@@ -737,16 +737,16 @@
       {
        "cache_read_per_1m": 0.2,
        "context_length": 1048576,
-       "input_per_1m": 0.888188,
+       "input_per_1m": 0.881228,
        "output_per_1m": 1.5082,
        "platform": "OpenRouter",
        "provider": "Relace"
       },
       {
-       "cache_read_per_1m": 0.074849,
+       "cache_read_per_1m": 0.074269,
        "context_length": 1024000,
-       "input_per_1m": 0.898188,
-       "output_per_1m": 1.796376,
+       "input_per_1m": 0.891228,
+       "output_per_1m": 1.782456,
        "platform": "OpenRouter",
        "provider": "StreamLake"
       },
@@ -766,7 +766,7 @@
    "irp_aliases": [],
    "label": "DeepSeek V4 Pro",
    "prices": {
-    "input": 0.888188,
+    "input": 0.881228,
     "output": 1.5082
    }
   },
@@ -778,8 +778,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index": 42.8,
-      "epoch_eci": 155.84,
-      "epoch_eci_software": 154.90221047146144
+      "epoch_eci": 155.89,
+      "epoch_eci_software": 154.94728081635427
      },
      "designarena": {},
      "display_name": "DeepSeek V4 Pro 0813 (Max)",
@@ -895,7 +895,7 @@
       },
       "fullstack": {
        "battles": 5002,
-       "elo": 1116,
+       "elo": 1117,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 40.2
       }
@@ -1009,8 +1009,8 @@
      "benchmarks": {
       "aa_agentic_index": 41.1,
       "aa_coding_agent_index": 60.2,
-      "epoch_eci": 158.55,
-      "epoch_eci_software": 157.9407277112396
+      "epoch_eci": 158.95,
+      "epoch_eci_software": 158.08554181295105
      },
      "designarena": {
       "frontend": {
@@ -1074,8 +1074,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 45.5,
-      "epoch_eci": 166.1,
-      "epoch_eci_software": 164.8337167155535
+      "epoch_eci": 166.47,
+      "epoch_eci_software": 165.12615752416272
      },
      "designarena": {
       "frontend": {
@@ -1085,10 +1085,10 @@
        "winRate": 48.1
       },
       "fullstack": {
-       "battles": 350,
-       "elo": 1316,
+       "battles": 352,
+       "elo": 1315,
        "modelId": "gemini-4-argon",
-       "winRate": 51.1
+       "winRate": 50.9
       }
      },
      "display_name": "Gemini 4 Argon (High)",
@@ -1097,7 +1097,6 @@
      "offers": [
       {
        "cache_read_per_1m": 0.2,
-       "cache_write_per_1m": 0.375,
        "context_length": 1048576,
        "input_per_1m": 4,
        "output_per_1m": 20,
@@ -1106,7 +1105,7 @@
       },
       {
        "input_per_1m": 4.24,
-       "output_per_1m": 21.21,
+       "output_per_1m": 21.19,
        "platform": "T-Systems LLM Hub",
        "provider": "T-Systems LLM Hub"
       }
@@ -1130,8 +1129,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 55.5,
-      "epoch_eci": 168.64,
-      "epoch_eci_software": 167.98424478584826
+      "epoch_eci": 169.05,
+      "epoch_eci_software": 168.3201878630026
      },
      "designarena": {
       "frontend": {
@@ -1153,7 +1152,6 @@
      "offers": [
       {
        "cache_read_per_1m": 0.2,
-       "cache_write_per_1m": 0.375,
        "context_length": 1048576,
        "input_per_1m": 4,
        "output_per_1m": 20,
@@ -1162,7 +1160,6 @@
       },
       {
        "cache_read_per_1m": 0.2,
-       "cache_write_per_1m": 0.375,
        "context_length": 1048576,
        "input_per_1m": 4,
        "output_per_1m": 20,
@@ -2437,15 +2434,15 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 48.6,
-      "epoch_eci": 166.77,
-      "epoch_eci_software": 166.31017274563777
+      "epoch_eci": 167.06,
+      "epoch_eci_software": 166.64597686532986
      },
      "designarena": {
       "fullstack": {
-       "battles": 412,
-       "elo": 1240,
+       "battles": 413,
+       "elo": 1241,
        "modelId": "gpt-6.1-terra",
-       "winRate": 39.6
+       "winRate": 39.7
       }
      },
      "display_name": "GPT-6.1 Terra (Max)",
@@ -2570,7 +2567,7 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 754,
+       "battles": 755,
        "elo": 1362,
        "modelId": "gpt-6.3-astra-max",
        "winRate": 62.5
@@ -2720,15 +2717,15 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 151.21,
+      "epoch_eci": 151.28,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 516,
+       "battles": 517,
        "elo": 1181,
        "modelId": "qwen4-35b-a3b",
-       "winRate": 45.5
+       "winRate": 45.6
       },
       "fullstack": {
        "battles": 328,
@@ -2757,12 +2754,12 @@
        "provider": "Darkbloom"
       },
       {
-       "cache_read_per_1m": 0.0023,
+       "cache_read_per_1m": 0.00145,
        "context_length": 262144,
-       "input_per_1m": 0.045,
-       "output_per_1m": 0.268,
+       "input_per_1m": 0.029,
+       "output_per_1m": 0.175,
        "platform": "OpenRouter",
-       "provider": "Io Net"
+       "provider": "Cohere"
       }
      ],
      "variant": "default"
@@ -2785,8 +2782,8 @@
       "aa_agentic_index": 49.9,
       "aa_coding_agent_index": 61.3,
       "aa_coding_agent_index_v2_1": 32.7,
-      "epoch_eci": 157.42,
-      "epoch_eci_software": 158.40573616123402
+      "epoch_eci": 157.56,
+      "epoch_eci_software": 158.54638668791281
      },
      "designarena": {
       "frontend": {
@@ -2873,7 +2870,7 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 158.87,
+      "epoch_eci": 159.02,
       "epoch_eci_software": null
      },
      "designarena": {
@@ -3327,8 +3324,8 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 146.48,
-      "epoch_eci_software": 148.96802287937925
+      "epoch_eci": 146.5,
+      "epoch_eci_software": 148.99172683693658
      },
      "designarena": {
       "fullstack": {
@@ -3387,8 +3384,8 @@
      "benchmarks": {
       "aa_agentic_index": 25.2,
       "aa_coding_agent_index": 36.9,
-      "epoch_eci": 150.67,
-      "epoch_eci_software": 150.13774934763114
+      "epoch_eci": 150.7,
+      "epoch_eci_software": 150.14898112019048
      },
      "designarena": {
       "frontend": {
