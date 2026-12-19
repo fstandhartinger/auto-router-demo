@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:23:02Z",
+ "generated_at": "2026-12-19T12:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1549,10 +1549,10 @@
        "winRate": 48
       },
       "fullstack": {
-       "battles": 311,
-       "elo": 1347,
+       "battles": 312,
+       "elo": 1348,
        "modelId": "snowhare",
-       "winRate": 54.3
+       "winRate": 54.5
       }
      },
      "display_name": "MiniMax-M3.1-Flash",
@@ -1610,10 +1610,10 @@
        "winRate": 62.3
       },
       "fullstack": {
-       "battles": 306,
-       "elo": 1398,
+       "battles": 308,
+       "elo": 1396,
        "modelId": "arbela",
-       "winRate": 62.4
+       "winRate": 62.3
       }
      },
      "display_name": "MiniMax M4",
