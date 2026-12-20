@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:23:04Z",
+ "generated_at": "2026-12-20T09:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -135,14 +135,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 622,
+       "battles": 623,
        "elo": 1322,
        "modelId": "claude-fable-5-2",
-       "winRate": 62.7
+       "winRate": 62.8
       },
       "fullstack": {
        "battles": 493,
-       "elo": 1466,
+       "elo": 1465,
        "modelId": "claude-fable-5-2",
        "winRate": 71.4
       }
@@ -1247,16 +1247,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 801,
+       "battles": 802,
        "elo": 1264,
        "modelId": "gemini-4-argon",
-       "winRate": 48.1
+       "winRate": 48
       },
       "fullstack": {
-       "battles": 351,
-       "elo": 1316,
+       "battles": 354,
+       "elo": 1315,
        "modelId": "gemini-4-argon",
-       "winRate": 51
+       "winRate": 50.9
       }
      },
      "display_name": "Gemini 4 Argon (High)",
@@ -2659,10 +2659,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 413,
-       "elo": 1241,
+       "battles": 414,
+       "elo": 1242,
        "modelId": "gpt-6.1-terra",
-       "winRate": 39.7
+       "winRate": 39.9
       }
      },
      "display_name": "GPT-6.1 Terra (Max)",
@@ -2787,8 +2787,8 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 754,
-       "elo": 1361,
+       "battles": 755,
+       "elo": 1362,
        "modelId": "gpt-6.3-astra-max",
        "winRate": 62.5
       }
