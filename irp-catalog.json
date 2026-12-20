@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:23:02Z",
+ "generated_at": "2026-12-20T15:29:26Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -69,9 +69,7 @@
    "bench_id": "glm-5.3-flash::default",
    "core": true,
    "id": "z-ai/glm-5.3-flash",
-   "irp_aliases": [
-    "e2ee-glm-5-3-flash"
-   ]
+   "irp_aliases": []
   },
   {
    "bench_id": "claude-fable-5::medium",
@@ -473,9 +471,7 @@
     }
    },
    "id": "anthropic/claude-opus-5.5",
-   "irp_aliases": [
-    "claude-opus-5-5-fast"
-   ],
+   "irp_aliases": [],
    "label": "Claude Opus 5.5",
    "prices": {
     "input": 4,
@@ -1506,10 +1502,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 300,
+       "battles": 301,
        "elo": 1333,
        "modelId": "muse-ember-1.1",
-       "winRate": 53.7
+       "winRate": 53.5
       }
      },
      "display_name": "Muse Ember 1.1 (Max)",
@@ -1762,10 +1758,10 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 619,
+       "battles": 620,
        "elo": 1221,
        "modelId": "snowhare",
-       "winRate": 48
+       "winRate": 47.9
       },
       "fullstack": {
        "battles": 312,
@@ -1823,10 +1819,10 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 565,
-       "elo": 1303,
+       "battles": 566,
+       "elo": 1302,
        "modelId": "arbela",
-       "winRate": 62.3
+       "winRate": 62.2
       },
       "fullstack": {
        "battles": 308,
@@ -1839,6 +1835,14 @@
      "family_key": "minimax-m4",
      "id": "minimax-m4::default",
      "offers": [
+      {
+       "cache_read_per_1m": 0.05,
+       "context_length": 1048576,
+       "input_per_1m": 0.8,
+       "output_per_1m": 3.1,
+       "platform": "OpenRouter",
+       "provider": "Modal"
+      },
       {
        "cache_read_per_1m": 0.05,
        "context_length": 1048576,
@@ -1998,7 +2002,7 @@
        "winRate": 46.9
       },
       "fullstack": {
-       "battles": 2787,
+       "battles": 2786,
        "elo": 1225,
        "modelId": "kimi-k2.7-code",
        "winRate": 50.9
@@ -2088,8 +2092,8 @@
    },
    "id": "moonshotai/kimi-k3",
    "irp_aliases": [
-    "kimi-k3-fast-api",
-    "kimi-k3:fast"
+    "kimi-k3-fast",
+    "kimi-k3-fast-api"
    ],
    "label": "Kimi K3",
    "prices": {
@@ -2462,7 +2466,7 @@
        "winRate": 38.5
       },
       "fullstack": {
-       "battles": 1294,
+       "battles": 1293,
        "elo": 1212,
        "modelId": "gpt-6-luna",
        "winRate": 39.8
@@ -2591,16 +2595,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1125,
+       "battles": 1126,
        "elo": 1255,
        "modelId": "gpt-6.1-sol",
        "winRate": 54.8
       },
       "fullstack": {
-       "battles": 413,
+       "battles": 415,
        "elo": 1299,
        "modelId": "gpt-6.1-sol",
-       "winRate": 46.7
+       "winRate": 46.8
       }
      },
      "display_name": "GPT-6.1 Sol (Max)",
@@ -3084,6 +3088,63 @@
    }
   },
   {
+   "bench_id": "inkling-2-small::default",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "epoch_eci": 159.02,
+      "epoch_eci_software": null
+     },
+     "designarena": {
+      "frontend": {
+       "battles": 2840,
+       "elo": 1273,
+       "modelId": "california",
+       "winRate": 55.4
+      }
+     },
+     "display_name": "Inkling 2 Small",
+     "family_key": "inkling-2-small",
+     "id": "inkling-2-small::default",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.03,
+       "context_length": 1048576,
+       "input_per_1m": 0.15,
+       "output_per_1m": 0.5,
+       "platform": "OpenRouter",
+       "provider": "PrimeIntellect"
+      },
+      {
+       "cache_read_per_1m": 0.03,
+       "context_length": 1048576,
+       "input_per_1m": 0.15,
+       "output_per_1m": 0.5,
+       "platform": "OpenRouter",
+       "provider": "Cloudflare"
+      },
+      {
+       "context_length": 262144,
+       "input_per_1m": 0.19,
+       "output_per_1m": 1.5,
+       "platform": "OpenRouter",
+       "provider": "Cerebras"
+      }
+     ],
+     "variant": "default"
+    }
+   },
+   "id": "thinkingmachines/inkling-2-small",
+   "irp_aliases": [],
+   "label": "Inkling 2 Small",
+   "prices": {
+    "input": 0.15,
+    "output": 0.5
+   }
+  },
+  {
    "bench_id": "grok-4.3::high",
    "core": false,
    "document": {
@@ -3274,10 +3335,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 374,
+       "battles": 375,
        "elo": 1323,
        "modelId": "grok-4.7",
-       "winRate": 50.3
+       "winRate": 50.4
       }
      },
      "display_name": "Grok 4.7 (Xhigh)",
@@ -3606,10 +3667,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 318,
-       "elo": 1378,
+       "battles": 317,
+       "elo": 1377,
        "modelId": "glm-5.4",
-       "winRate": 60.7
+       "winRate": 60.6
       }
      },
      "display_name": "GLM 5.4",
@@ -3632,7 +3693,7 @@
        "provider": "Nebius"
       },
       {
-       "cache_read_per_1m": 0.14,
+       "cache_read_per_1m": 0.18,
        "input_per_1m": 1.4,
        "output_per_1m": 4.4,
        "platform": "Mistral",
