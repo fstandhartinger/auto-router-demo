@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:29:13Z",
+ "generated_at": "2026-12-20T06:23:04Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1123,7 +1123,7 @@
       },
       "fullstack": {
        "battles": 851,
-       "elo": 1252,
+       "elo": 1253,
        "modelId": "gemini-3.7-flash",
        "winRate": 43
       }
@@ -1359,10 +1359,10 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1188,
+       "battles": 1190,
        "elo": 1292,
        "modelId": "gemini-4-neon",
-       "winRate": 61.4
+       "winRate": 61.3
       },
       "fullstack": {
        "battles": 585,
@@ -1564,10 +1564,10 @@
        "winRate": 48.3
       },
       "fullstack": {
-       "battles": 1666,
+       "battles": 1667,
        "elo": 1246,
        "modelId": "evergreen",
-       "winRate": 44.7
+       "winRate": 44.6
       }
      },
      "display_name": "Muse Spark 1.1 (Xhigh)",
@@ -2110,10 +2110,10 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1339,
+       "battles": 1340,
        "elo": 1284,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 59.4
+       "winRate": 59.3
       },
       "fullstack": {
        "battles": 700,
@@ -2175,7 +2175,7 @@
      "designarena": {
       "frontend": {
        "battles": 3582,
-       "elo": 1046,
+       "elo": 1045,
        "modelId": "gpt-5.2",
        "winRate": 45.6
       },
@@ -2855,7 +2855,7 @@
        "winRate": 48.2
       },
       "fullstack": {
-       "battles": 1605,
+       "battles": 1604,
        "elo": 1241,
        "modelId": "qwen3.7-max",
        "winRate": 46.9
@@ -3013,7 +3013,7 @@
        "winRate": 59.2
       },
       "fullstack": {
-       "battles": 1379,
+       "battles": 1380,
        "elo": 1354,
        "modelId": "qwen3.8-max",
        "winRate": 61.9
@@ -3093,7 +3093,7 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6778,
+       "battles": 6779,
        "elo": 1083,
        "modelId": "grok-4.3",
        "winRate": 42.1
@@ -3160,7 +3160,7 @@
        "winRate": 52.8
       },
       "fullstack": {
-       "battles": 2980,
+       "battles": 2981,
        "elo": 1295,
        "modelId": "yoda",
        "winRate": 59.4
