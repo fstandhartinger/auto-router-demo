@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:29:26Z",
+ "generated_at": "2026-12-20T18:23:04Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1052,10 +1052,10 @@
        "winRate": 44.7
       },
       "fullstack": {
-       "battles": 3361,
+       "battles": 3362,
        "elo": 1224,
        "modelId": "gemini-3.6-flash",
-       "winRate": 42.8
+       "winRate": 42.7
       }
      },
      "display_name": "Gemini 3.6 Flash (High)",
@@ -1119,7 +1119,7 @@
       },
       "fullstack": {
        "battles": 851,
-       "elo": 1253,
+       "elo": 1252,
        "modelId": "gemini-3.7-flash",
        "winRate": 43
       }
