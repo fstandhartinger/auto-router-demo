@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:30:12Z",
+ "generated_at": "2026-12-21T09:23:04Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -875,7 +875,7 @@
       },
       "fullstack": {
        "battles": 2360,
-       "elo": 1112,
+       "elo": 1111,
        "modelId": "gemini-3-flash-preview",
        "winRate": 47.4
       }
@@ -991,7 +991,7 @@
       },
       "fullstack": {
        "battles": 4196,
-       "elo": 1247,
+       "elo": 1246,
        "modelId": "gemini-3.5-flash",
        "winRate": 55.7
       }
@@ -1051,7 +1051,7 @@
      "designarena": {
       "frontend": {
        "battles": 3475,
-       "elo": 1156,
+       "elo": 1157,
        "modelId": "gemini-3.6-flash",
        "winRate": 44.7
       },
@@ -1117,7 +1117,7 @@
      "designarena": {
       "frontend": {
        "battles": 1631,
-       "elo": 1188,
+       "elo": 1189,
        "modelId": "gemini-3.7-flash",
        "winRate": 47.3
       },
@@ -1365,10 +1365,10 @@
        "winRate": 61.3
       },
       "fullstack": {
-       "battles": 585,
+       "battles": 587,
        "elo": 1387,
        "modelId": "gemini-4-neon",
-       "winRate": 61.9
+       "winRate": 61.8
       }
      },
      "display_name": "Gemini 4 Neon (High)",
@@ -2183,7 +2183,7 @@
      "designarena": {
       "frontend": {
        "battles": 3582,
-       "elo": 1045,
+       "elo": 1046,
        "modelId": "gpt-5.2",
        "winRate": 45.6
       },
@@ -2242,7 +2242,7 @@
      "designarena": {
       "frontend": {
        "battles": 2263,
-       "elo": 991,
+       "elo": 992,
        "modelId": "gpt-5.3-codex",
        "winRate": 36.9
       },
@@ -2667,10 +2667,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 414,
+       "battles": 415,
        "elo": 1242,
        "modelId": "gpt-6.1-terra",
-       "winRate": 39.9
+       "winRate": 39.8
       }
      },
      "display_name": "GPT-6.1 Terra (Max)",
@@ -2795,8 +2795,8 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 755,
-       "elo": 1362,
+       "battles": 754,
+       "elo": 1361,
        "modelId": "gpt-6.3-astra-max",
        "winRate": 62.5
       }
@@ -2857,7 +2857,7 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 3291,
+       "battles": 3290,
        "elo": 1168,
        "modelId": "qwen3.7-max",
        "winRate": 48.2
@@ -2950,10 +2950,10 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 517,
-       "elo": 1181,
+       "battles": 518,
+       "elo": 1182,
        "modelId": "qwen4-35b-a3b",
-       "winRate": 45.6
+       "winRate": 45.8
       },
       "fullstack": {
        "battles": 328,
@@ -3218,7 +3218,7 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6186,
+       "battles": 6185,
        "elo": 1176,
        "modelId": "yoda",
        "winRate": 52.8
@@ -3723,7 +3723,7 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 5497,
+       "battles": 5496,
        "elo": 1087,
        "modelId": "glm-5v-turbo",
        "winRate": 45.1
