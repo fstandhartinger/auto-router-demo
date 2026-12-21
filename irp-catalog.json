@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:23:04Z",
+ "generated_at": "2026-12-21T12:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -141,10 +141,10 @@
        "winRate": 62.8
       },
       "fullstack": {
-       "battles": 493,
-       "elo": 1465,
+       "battles": 494,
+       "elo": 1466,
        "modelId": "claude-fable-5-2",
-       "winRate": 71.4
+       "winRate": 71.5
       }
      },
      "display_name": "Claude Fable 5.2 (High, Default Fallback)",
@@ -264,7 +264,7 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4473,
+       "battles": 4474,
        "elo": 1164,
        "modelId": "claude-opus-4-6",
        "winRate": 55.1
@@ -741,16 +741,16 @@
       {
        "cache_read_per_1m": 0.2,
        "context_length": 1048576,
-       "input_per_1m": 0.881228,
+       "input_per_1m": 0.888188,
        "output_per_1m": 1.5082,
        "platform": "OpenRouter",
        "provider": "Relace"
       },
       {
-       "cache_read_per_1m": 0.074269,
+       "cache_read_per_1m": 0.074849,
        "context_length": 1024000,
-       "input_per_1m": 0.891228,
-       "output_per_1m": 1.782456,
+       "input_per_1m": 0.898188,
+       "output_per_1m": 1.796376,
        "platform": "OpenRouter",
        "provider": "StreamLake"
       },
@@ -770,7 +770,7 @@
    "irp_aliases": [],
    "label": "DeepSeek V4 Pro",
    "prices": {
-    "input": 0.881228,
+    "input": 0.888188,
     "output": 1.5082
    }
   },
@@ -931,7 +931,7 @@
        "winRate": 44
       },
       "fullstack": {
-       "battles": 5002,
+       "battles": 5003,
        "elo": 1117,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 40.2
@@ -1302,10 +1302,10 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 587,
+       "battles": 588,
        "elo": 1299,
        "modelId": "gemini-4-carbon",
-       "winRate": 59.6
+       "winRate": 59.5
       },
       "fullstack": {
        "battles": 322,
@@ -3607,7 +3607,7 @@
      "designarena": {
       "frontend": {
        "battles": 7503,
-       "elo": 1136,
+       "elo": 1137,
        "modelId": "glm-5.1",
        "winRate": 50.4
       },
