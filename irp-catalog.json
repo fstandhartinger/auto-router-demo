@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:28:12Z",
+ "generated_at": "2026-12-22T21:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1566,21 +1566,21 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 30.8,
-      "epoch_eci": 148.87,
-      "epoch_eci_software": 151.06882177918078
+      "epoch_eci": 148.79,
+      "epoch_eci_software": 150.80049179068735
      },
      "designarena": {
       "frontend": {
-       "battles": 4369,
-       "elo": 1174,
+       "battles": 4392,
+       "elo": 1167,
        "modelId": "minimax-m3",
-       "winRate": 48.1
+       "winRate": 48
       },
       "fullstack": {
-       "battles": 4021,
-       "elo": 1250,
+       "battles": 4062,
+       "elo": 1251,
        "modelId": "minimax-m3",
-       "winRate": 47.4
+       "winRate": 47.5
       }
      },
      "display_name": "MiniMax-M3",
@@ -1631,16 +1631,16 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 566,
-       "elo": 1302,
-       "modelId": "arbela",
-       "winRate": 62.2
-      },
-      "fullstack": {
-       "battles": 308,
-       "elo": 1396,
+       "battles": 584,
+       "elo": 1299,
        "modelId": "arbela",
        "winRate": 62.3
+      },
+      "fullstack": {
+       "battles": 312,
+       "elo": 1396,
+       "modelId": "arbela",
+       "winRate": 62.2
       }
      },
      "display_name": "MiniMax M4",
@@ -1803,13 +1803,13 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 22.5,
-      "epoch_eci": 151.2,
-      "epoch_eci_software": 150.5205041752389
+      "epoch_eci": 151,
+      "epoch_eci_software": 150.23570183965074
      },
      "designarena": {
       "frontend": {
        "battles": 4434,
-       "elo": 1136,
+       "elo": 1129,
        "modelId": "kimi-k2.7-code",
        "winRate": 46.9
       },
@@ -1891,10 +1891,10 @@
        "provider": "Wafer"
       },
       {
-       "cache_read_per_1m": 0.13,
+       "cache_read_per_1m": 0.1443,
        "context_length": 1048576,
-       "input_per_1m": 0.276,
-       "output_per_1m": 9.6,
+       "input_per_1m": 0.30636,
+       "output_per_1m": 10.656,
        "platform": "OpenRouter",
        "provider": "Wafer"
       }
@@ -2265,22 +2265,22 @@
    "document": {
     "model": {
      "benchmarks": {
-      "aa_coding_agent_index_v2_1": 21.7,
-      "epoch_eci": 156.74,
-      "epoch_eci_software": 155.480729677396
+      "aa_coding_agent_index_v2_1": 21.4,
+      "epoch_eci": 156.81,
+      "epoch_eci_software": 155.33284071257705
      },
      "designarena": {
       "frontend": {
-       "battles": 1056,
-       "elo": 1127,
+       "battles": 1095,
+       "elo": 1116,
        "modelId": "gpt-6-luna",
-       "winRate": 38.5
+       "winRate": 37.6
       },
       "fullstack": {
-       "battles": 1293,
-       "elo": 1212,
+       "battles": 1345,
+       "elo": 1211,
        "modelId": "gpt-6-luna",
-       "winRate": 39.8
+       "winRate": 39.4
       }
      },
      "display_name": "GPT-6 Luna (Max)",
@@ -2333,21 +2333,21 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 163.55,
-      "epoch_eci_software": 161.1911082544762
+      "epoch_eci": 163.79,
+      "epoch_eci_software": 161.2465473491047
      },
      "designarena": {
       "frontend": {
-       "battles": 1282,
-       "elo": 1192,
+       "battles": 1322,
+       "elo": 1185,
        "modelId": "gpt-6-sol",
-       "winRate": 47
+       "winRate": 46.8
       },
       "fullstack": {
-       "battles": 1407,
-       "elo": 1282,
+       "battles": 1456,
+       "elo": 1277,
        "modelId": "gpt-6-sol",
-       "winRate": 50.4
+       "winRate": 49.4
       }
      },
      "display_name": "GPT-6 Sol (High)",
@@ -2401,21 +2401,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 52.2,
-      "epoch_eci": 168.29,
-      "epoch_eci_software": 166.15957715664652
+      "epoch_eci": 168.02,
+      "epoch_eci_software": 166.28138198664584
      },
      "designarena": {
       "frontend": {
-       "battles": 1126,
-       "elo": 1255,
+       "battles": 1177,
+       "elo": 1249,
        "modelId": "gpt-6.1-sol",
-       "winRate": 54.8
+       "winRate": 54.5
       },
       "fullstack": {
-       "battles": 416,
-       "elo": 1299,
+       "battles": 495,
+       "elo": 1300,
        "modelId": "gpt-6.1-sol",
-       "winRate": 46.9
+       "winRate": 46.7
       }
      },
      "display_name": "GPT-6.1 Sol (Max)",
@@ -2537,21 +2537,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 52.3,
-      "epoch_eci": 170.9,
-      "epoch_eci_software": 165.1471963434199
+      "epoch_eci": 171.07,
+      "epoch_eci_software": 165.43647159238662
      },
      "designarena": {
       "frontend": {
-       "battles": 522,
-       "elo": 1328,
+       "battles": 563,
+       "elo": 1319,
        "modelId": "gpt-6.2-astra",
-       "winRate": 66.5
+       "winRate": 65.4
       },
       "fullstack": {
-       "battles": 371,
-       "elo": 1375,
+       "battles": 447,
+       "elo": 1380,
        "modelId": "gpt-6.2-astra",
-       "winRate": 60.6
+       "winRate": 60.4
       }
      },
      "display_name": "GPT-6.2 Astra (High)",
@@ -3109,15 +3109,15 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 41.6,
-      "epoch_eci": 156.57,
-      "epoch_eci_software": 160.50060561275163
+      "epoch_eci": 156.23,
+      "epoch_eci_software": 160.44603867437897
      },
      "designarena": {
       "fullstack": {
-       "battles": 375,
-       "elo": 1323,
+       "battles": 424,
+       "elo": 1322,
        "modelId": "grok-4.7",
-       "winRate": 50.4
+       "winRate": 49.8
       }
      },
      "display_name": "Grok 4.7 (Xhigh)",
@@ -3441,15 +3441,21 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 157.17,
+      "epoch_eci": 157.54,
       "epoch_eci_software": null
      },
      "designarena": {
-      "fullstack": {
-       "battles": 317,
-       "elo": 1377,
+      "frontend": {
+       "battles": 839,
+       "elo": 1288,
        "modelId": "glm-5.4",
-       "winRate": 60.6
+       "winRate": 58.8
+      },
+      "fullstack": {
+       "battles": 380,
+       "elo": 1384,
+       "modelId": "glm-5.4",
+       "winRate": 60.5
       }
      },
      "display_name": "GLM 5.4",
