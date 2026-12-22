@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:27:56Z",
+ "generated_at": "2026-12-22T12:23:01Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -185,6 +185,67 @@
    "prices": {
     "input": 8,
     "output": 40
+   }
+  },
+  {
+   "bench_id": "claude-haiku-5.5::max",
+   "context_tokens": 1000000,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "aa_coding_agent_index_v2_1": 29.6,
+      "epoch_eci": 160.05,
+      "epoch_eci_software": 163.96436296640036
+     },
+     "designarena": {
+      "fullstack": {
+       "battles": 304,
+       "elo": 1258,
+       "modelId": "claude-haiku-5-5",
+       "winRate": 40.8
+      }
+     },
+     "display_name": "Claude Haiku 5.5 (Max)",
+     "family_key": "claude-haiku-5.5",
+     "id": "claude-haiku-5.5::max",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.01,
+       "cache_write_per_1m": 0.125,
+       "input_per_1m": 0.1,
+       "output_per_1m": 0.5,
+       "platform": "Anthropic",
+       "provider": "Anthropic"
+      },
+      {
+       "cache_read_per_1m": 0.01,
+       "cache_write_per_1m": 0.125,
+       "context_length": 1000000,
+       "input_per_1m": 0.1,
+       "output_per_1m": 0.5,
+       "platform": "OpenRouter",
+       "provider": "Google"
+      },
+      {
+       "cache_read_per_1m": 0.01,
+       "cache_write_per_1m": 0.125,
+       "context_length": 1000000,
+       "input_per_1m": 0.1,
+       "output_per_1m": 0.5,
+       "platform": "OpenRouter",
+       "provider": "Claude Platform on AWS"
+      }
+     ],
+     "variant": "max"
+    }
+   },
+   "id": "anthropic/claude-haiku-5.5",
+   "irp_aliases": [],
+   "label": "Claude Haiku 5.5",
+   "prices": {
+    "input": 0.1,
+    "output": 0.5
    }
   },
   {
@@ -1310,6 +1371,57 @@
    }
   },
   {
+   "bench_id": "gemini-4-hydrogen::high",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "aa_coding_agent_index_v2_1": 50.4,
+      "epoch_eci": 165.64,
+      "epoch_eci_software": 164.2213070689469
+     },
+     "designarena": {
+      "fullstack": {
+       "battles": 337,
+       "elo": 1337,
+       "modelId": "gemini-4-hydrogen",
+       "winRate": 52.5
+      }
+     },
+     "display_name": "Gemini 4 Hydrogen (High)",
+     "family_key": "gemini-4-hydrogen",
+     "id": "gemini-4-hydrogen::high",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.075,
+       "context_length": 1048576,
+       "input_per_1m": 1.5,
+       "output_per_1m": 7.5,
+       "platform": "OpenRouter",
+       "provider": "Google"
+      },
+      {
+       "cache_read_per_1m": 0.075,
+       "context_length": 1048576,
+       "input_per_1m": 1.5,
+       "output_per_1m": 7.5,
+       "platform": "OpenRouter",
+       "provider": "Google AI Studio"
+      }
+     ],
+     "variant": "high"
+    }
+   },
+   "id": "google/gemini-4-hydrogen",
+   "irp_aliases": [],
+   "label": "Gemini 4 Hydrogen",
+   "prices": {
+    "input": 1.5,
+    "output": 7.5
+   }
+  },
+  {
    "bench_id": "gemini-4-neon::high",
    "context_tokens": 1048576,
    "core": false,
@@ -1650,6 +1762,114 @@
    "prices": {
     "input": 1.25,
     "output": 4.25
+   }
+  },
+  {
+   "bench_id": "muse-spark-open::xhigh",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "epoch_eci": 155.22,
+      "epoch_eci_software": null
+     },
+     "designarena": {
+      "fullstack": {
+       "battles": 321,
+       "elo": 1204,
+       "modelId": "muse-spark-open",
+       "winRate": 35.8
+      }
+     },
+     "display_name": "Muse Spark Open (Xhigh)",
+     "family_key": "muse-spark-open",
+     "id": "muse-spark-open::xhigh",
+     "offers": [
+      {
+       "context_length": 1048576,
+       "input_per_1m": 1.25,
+       "output_per_1m": 4.25,
+       "platform": "Nebius",
+       "provider": "Nebius"
+      },
+      {
+       "cache_read_per_1m": 0.15,
+       "context_length": 1000000,
+       "input_per_1m": 1.25,
+       "output_per_1m": 4.25,
+       "platform": "OpenRouter",
+       "provider": "Modal"
+      },
+      {
+       "cache_read_per_1m": 0.15,
+       "context_length": 1048576,
+       "input_per_1m": 1.25,
+       "output_per_1m": 4.25,
+       "platform": "OpenRouter",
+       "provider": "Together"
+      }
+     ],
+     "variant": "xhigh"
+    }
+   },
+   "id": "meta/muse-spark-open",
+   "irp_aliases": [],
+   "label": "Muse Spark Open",
+   "prices": {
+    "input": 1.25,
+    "output": 4.25
+   }
+  },
+  {
+   "bench_id": "muse-wonder::max",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "aa_coding_agent_index_v2_1": 44.5,
+      "epoch_eci": 161.67,
+      "epoch_eci_software": 160.56897425154418
+     },
+     "designarena": {
+      "fullstack": {
+       "battles": 376,
+       "elo": 1305,
+       "modelId": "muse-wonder-1.0",
+       "winRate": 48.1
+      }
+     },
+     "display_name": "Muse Wonder (Max)",
+     "family_key": "muse-wonder",
+     "id": "muse-wonder::max",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.2,
+       "context_length": 1048576,
+       "input_per_1m": 4,
+       "output_per_1m": 20,
+       "platform": "OpenRouter",
+       "provider": "Google"
+      },
+      {
+       "cache_read_per_1m": 0.2,
+       "context_length": 1048576,
+       "input_per_1m": 4,
+       "output_per_1m": 20,
+       "platform": "OpenRouter",
+       "provider": "Meta"
+      }
+     ],
+     "variant": "max"
+    }
+   },
+   "id": "meta/muse-wonder",
+   "irp_aliases": [],
+   "label": "Muse Wonder",
+   "prices": {
+    "input": 4,
+    "output": 20
    }
   },
   {
@@ -2068,39 +2288,39 @@
    }
   },
   {
-   "bench_id": "kimi-k3.1-pro::high",
+   "bench_id": "kimi-k3.1-pro::max",
    "context_tokens": 1048576,
    "core": false,
    "document": {
     "model": {
      "benchmarks": {
-      "aa_coding_agent_index_v2_1": 39.1,
-      "epoch_eci": 161.1,
-      "epoch_eci_software": 158.6432968796988
+      "aa_coding_agent_index_v2_1": 48.6,
+      "epoch_eci": 161.07,
+      "epoch_eci_software": 158.62197828005844
      },
      "designarena": {
       "frontend": {
-       "battles": 1340,
-       "elo": 1284,
+       "battles": 1385,
+       "elo": 1276,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 59.3
+       "winRate": 58.8
       },
       "fullstack": {
-       "battles": 700,
-       "elo": 1393,
+       "battles": 768,
+       "elo": 1395,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 61.7
+       "winRate": 61.3
       }
      },
-     "display_name": "Kimi K3.1 Pro (High)",
+     "display_name": "Kimi K3.1 Pro (Max)",
      "family_key": "kimi-k3.1-pro",
-     "id": "kimi-k3.1-pro::high",
+     "id": "kimi-k3.1-pro::max",
      "offers": [
       {
-       "cache_read_per_1m": 0.155,
-       "context_length": 770000,
-       "input_per_1m": 0.207,
-       "output_per_1m": 8.1,
+       "cache_read_per_1m": 0.17205,
+       "context_length": 1048576,
+       "input_per_1m": 0.2298,
+       "output_per_1m": 8.991,
        "platform": "OpenRouter",
        "provider": "Wafer"
       },
@@ -2121,15 +2341,98 @@
        "provider": "Relace"
       }
      ],
-     "variant": "high"
+     "variant": "max"
     }
    },
    "id": "moonshotai/kimi-k3.1-pro",
    "irp_aliases": [],
    "label": "Kimi K3.1 Pro",
    "prices": {
-    "input": 0.207,
-    "output": 8.1
+    "input": 0.2298,
+    "output": 8.991
+   }
+  },
+  {
+   "bench_id": "muse-glimmer-30b::default",
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "fullstack": {
+       "battles": 329,
+       "elo": 1081,
+       "modelId": "muse-glimmer-30b",
+       "winRate": 20.4
+      }
+     },
+     "display_name": "Muse Glimmer 30B",
+     "family_key": "muse-glimmer-30b",
+     "id": "muse-glimmer-30b::default",
+     "offers": [],
+     "variant": "default"
+    }
+   },
+   "id": "muse-glimmer-30b",
+   "irp_aliases": [],
+   "label": "Muse Glimmer 30B",
+   "prices": {
+    "input": 0.0,
+    "output": 0.0
+   }
+  },
+  {
+   "bench_id": "nemotron-3.5-super-vl::default",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "fullstack": {
+       "battles": 320,
+       "elo": 1111,
+       "modelId": "nemotron-3.5-super-vl",
+       "winRate": 23.8
+      }
+     },
+     "display_name": "Nemotron 3.5 Super VL",
+     "family_key": "nemotron-3.5-super-vl",
+     "id": "nemotron-3.5-super-vl::default",
+     "offers": [
+      {
+       "context_length": 1000000,
+       "input_per_1m": 0,
+       "output_per_1m": 0,
+       "platform": "OpenRouter",
+       "provider": "Nvidia"
+      },
+      {
+       "cache_read_per_1m": 0.01,
+       "context_length": 262144,
+       "input_per_1m": 0.06,
+       "output_per_1m": 0.35,
+       "platform": "OpenRouter",
+       "provider": "Darkbloom"
+      },
+      {
+       "cache_read_per_1m": 0.08,
+       "context_length": 1048576,
+       "input_per_1m": 0.1,
+       "output_per_1m": 0.4,
+       "platform": "OpenRouter",
+       "provider": "Crusoe"
+      }
+     ],
+     "variant": "default"
+    }
+   },
+   "id": "nvidia/nemotron-3.5-super-vl",
+   "irp_aliases": [],
+   "label": "Nemotron 3.5 Super Vl",
+   "prices": {
+    "input": 0,
+    "output": 0.0
    }
   },
   {
@@ -2744,6 +3047,68 @@
    "prices": {
     "input": 8,
     "output": 40
+   }
+  },
+  {
+   "bench_id": "gpt-6.2-sol::high",
+   "context_tokens": 1050000,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "aa_coding_agent_index_v2_1": 47.5,
+      "epoch_eci": 169.37,
+      "epoch_eci_software": null
+     },
+     "designarena": {
+      "fullstack": {
+       "battles": 314,
+       "elo": 1376,
+       "modelId": "gpt-6.2-sol",
+       "winRate": 57.3
+      }
+     },
+     "display_name": "GPT-6.2 Sol (High)",
+     "family_key": "gpt-6.2-sol",
+     "id": "gpt-6.2-sol::high",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.1,
+       "cache_write_per_1m": 2.5,
+       "context_length": 1050000,
+       "input_per_1m": 2,
+       "output_per_1m": 10,
+       "platform": "OpenRouter",
+       "provider": "Google"
+      },
+      {
+       "cache_read_per_1m": 0.1,
+       "cache_write_per_1m": 2.5,
+       "context_length": 1050000,
+       "input_per_1m": 2,
+       "output_per_1m": 10,
+       "platform": "OpenRouter",
+       "provider": "OpenAI"
+      },
+      {
+       "cache_read_per_1m": 0.1,
+       "cache_write_per_1m": 2.5,
+       "context_length": 1050000,
+       "input_per_1m": 2,
+       "output_per_1m": 10,
+       "platform": "OpenRouter",
+       "provider": "Azure"
+      }
+     ],
+     "variant": "high"
+    }
+   },
+   "id": "openai/gpt-6.2-sol",
+   "irp_aliases": [],
+   "label": "GPT 6.2 Sol",
+   "prices": {
+    "input": 2,
+    "output": 10
    }
   },
   {
