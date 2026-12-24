@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:23:01Z",
+ "generated_at": "2026-12-24T15:28:32Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -894,10 +894,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 312,
-       "elo": 1400,
+       "battles": 320,
+       "elo": 1396,
        "modelId": "deepseek-v4-1-flash-1214",
-       "winRate": 60.6
+       "winRate": 59.7
       }
      },
      "display_name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -905,12 +905,12 @@
      "id": "deepseek-v4.1-flash-1214::max",
      "offers": [
       {
-       "cache_read_per_1m": 0.0006,
+       "cache_read_per_1m": 0.018,
        "context_length": 1048576,
-       "input_per_1m": 0.019,
-       "output_per_1m": 0.13,
+       "input_per_1m": 0.02,
+       "output_per_1m": 0.1,
        "platform": "OpenRouter",
-       "provider": "Ornn"
+       "provider": "PrimaLabs"
       },
       {
        "cache_read_per_1m": 0.014,
@@ -936,8 +936,8 @@
    "irp_aliases": [],
    "label": "DeepSeek V4.1 Flash 1214",
    "prices": {
-    "input": 0.019,
-    "output": 0.13
+    "input": 0.02,
+    "output": 0.1
    }
   },
   {
@@ -1581,10 +1581,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 309,
-       "elo": 1416,
+       "battles": 311,
+       "elo": 1417,
        "modelId": "gemini-helium",
-       "winRate": 64.4
+       "winRate": 64.3
       }
      },
      "display_name": "Gemini Helium (High)",
@@ -1629,10 +1629,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 314,
-       "elo": 1278,
+       "battles": 315,
+       "elo": 1277,
        "modelId": "hy3-direct",
-       "winRate": 44
+       "winRate": 43.8
       }
      },
      "display_name": "Hy3",
@@ -1839,21 +1839,21 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 30.8,
-      "epoch_eci": 148.79,
-      "epoch_eci_software": 150.80049179068735
+      "epoch_eci": 148.75,
+      "epoch_eci_software": 150.76727591649737
      },
      "designarena": {
       "frontend": {
-       "battles": 4405,
-       "elo": 1170,
+       "battles": 4422,
+       "elo": 1171,
        "modelId": "minimax-m3",
        "winRate": 48
       },
       "fullstack": {
-       "battles": 4087,
-       "elo": 1252,
+       "battles": 4101,
+       "elo": 1254,
        "modelId": "minimax-m3",
-       "winRate": 47.7
+       "winRate": 47.8
       }
      },
      "display_name": "MiniMax-M3",
@@ -1882,7 +1882,7 @@
        "input_per_1m": 0.3,
        "output_per_1m": 1.2,
        "platform": "OpenRouter",
-       "provider": "PrimaLabs"
+       "provider": "Parasail"
       }
      ],
      "variant": "default"
@@ -1966,14 +1966,14 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 586,
-       "elo": 1301,
+       "battles": 588,
+       "elo": 1303,
        "modelId": "arbela",
-       "winRate": 62.3
+       "winRate": 62.4
       },
       "fullstack": {
        "battles": 312,
-       "elo": 1396,
+       "elo": 1397,
        "modelId": "arbela",
        "winRate": 62.2
       }
@@ -2138,8 +2138,8 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 22.5,
-      "epoch_eci": 151,
-      "epoch_eci_software": 150.23570183965074
+      "epoch_eci": 151.02,
+      "epoch_eci_software": 150.20504855787235
      },
      "designarena": {
       "frontend": {
@@ -2150,7 +2150,7 @@
       },
       "fullstack": {
        "battles": 2785,
-       "elo": 1223,
+       "elo": 1224,
        "modelId": "kimi-k2.7-code",
        "winRate": 50.9
       }
@@ -2658,19 +2658,19 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 21.4,
-      "epoch_eci": 156.81,
-      "epoch_eci_software": 155.33284071257705
+      "epoch_eci": 156.86,
+      "epoch_eci_software": 155.33996027996523
      },
      "designarena": {
       "frontend": {
-       "battles": 1118,
-       "elo": 1116,
+       "battles": 1138,
+       "elo": 1118,
        "modelId": "gpt-6-luna",
-       "winRate": 37.2
+       "winRate": 37.4
       },
       "fullstack": {
-       "battles": 1367,
-       "elo": 1211,
+       "battles": 1379,
+       "elo": 1212,
        "modelId": "gpt-6-luna",
        "winRate": 39.3
       }
@@ -2725,21 +2725,21 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 163.79,
-      "epoch_eci_software": 161.2465473491047
+      "epoch_eci": 163.85,
+      "epoch_eci_software": 161.24108502963813
      },
      "designarena": {
       "frontend": {
-       "battles": 1327,
-       "elo": 1189,
+       "battles": 1337,
+       "elo": 1188,
        "modelId": "gpt-6-sol",
-       "winRate": 46.8
+       "winRate": 46.7
       },
       "fullstack": {
-       "battles": 1459,
+       "battles": 1465,
        "elo": 1276,
        "modelId": "gpt-6-sol",
-       "winRate": 49.1
+       "winRate": 49
       }
      },
      "display_name": "GPT-6 Sol (High)",
@@ -2793,21 +2793,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 52.2,
-      "epoch_eci": 168.02,
-      "epoch_eci_software": 166.28138198664584
+      "epoch_eci": 168,
+      "epoch_eci_software": 166.27458214933046
      },
      "designarena": {
       "frontend": {
-       "battles": 1180,
+       "battles": 1189,
        "elo": 1253,
        "modelId": "gpt-6.1-sol",
        "winRate": 54.6
       },
       "fullstack": {
-       "battles": 474,
-       "elo": 1296,
+       "battles": 481,
+       "elo": 1295,
        "modelId": "gpt-6.1-sol",
-       "winRate": 46.2
+       "winRate": 46
       }
      },
      "display_name": "GPT-6.1 Sol (Max)",
@@ -2929,21 +2929,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 52.3,
-      "epoch_eci": 171.07,
-      "epoch_eci_software": 165.43647159238662
+      "epoch_eci": 171.04,
+      "epoch_eci_software": 165.42083555001798
      },
      "designarena": {
       "frontend": {
-       "battles": 568,
-       "elo": 1319,
+       "battles": 581,
+       "elo": 1322,
        "modelId": "gpt-6.2-astra",
-       "winRate": 65
+       "winRate": 65.4
       },
       "fullstack": {
-       "battles": 461,
-       "elo": 1382,
+       "battles": 477,
+       "elo": 1387,
        "modelId": "gpt-6.2-astra",
-       "winRate": 60.7
+       "winRate": 61.2
       }
      },
      "display_name": "GPT-6.2 Astra (High)",
@@ -3316,6 +3316,45 @@
    }
   },
   {
+   "bench_id": "step-3.7-flash::default",
+   "context_tokens": 256000,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "fullstack": {
+       "battles": 306,
+       "elo": 1122,
+       "modelId": "step-3.7-flash",
+       "winRate": 25.5
+      }
+     },
+     "display_name": "Step 3.7 Flash",
+     "family_key": "step-3.7-flash",
+     "id": "step-3.7-flash::default",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.04,
+       "context_length": 256000,
+       "input_per_1m": 0.2,
+       "output_per_1m": 1.15,
+       "platform": "OpenRouter",
+       "provider": "StepFun"
+      }
+     ],
+     "variant": "default"
+    }
+   },
+   "id": "stepfun/step-3.7-flash",
+   "irp_aliases": [],
+   "label": "Step 3.7 Flash",
+   "prices": {
+    "input": 0.2,
+    "output": 1.15
+   }
+  },
+  {
    "bench_id": "inkling-2-small::default",
    "context_tokens": 1048576,
    "core": false,
@@ -3557,15 +3596,15 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 41.6,
-      "epoch_eci": 156.23,
-      "epoch_eci_software": 160.44603867437897
+      "epoch_eci": 156.2,
+      "epoch_eci_software": 160.44450371104327
      },
      "designarena": {
       "fullstack": {
-       "battles": 435,
-       "elo": 1317,
+       "battles": 444,
+       "elo": 1315,
        "modelId": "grok-4.7",
-       "winRate": 49
+       "winRate": 48.6
       }
      },
      "display_name": "Grok 4.7 (Xhigh)",
@@ -3889,21 +3928,21 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 157.54,
+      "epoch_eci": 157.52,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 840,
-       "elo": 1290,
+       "battles": 843,
+       "elo": 1289,
        "modelId": "glm-5.4",
-       "winRate": 58.7
+       "winRate": 58.6
       },
       "fullstack": {
-       "battles": 383,
-       "elo": 1384,
+       "battles": 393,
+       "elo": 1387,
        "modelId": "glm-5.4",
-       "winRate": 60.6
+       "winRate": 60.8
       }
      },
      "display_name": "GLM 5.4",
@@ -3919,19 +3958,20 @@
        "provider": "PrimeIntellect"
       },
       {
+       "cache_read_per_1m": 0.21,
+       "context_length": 1048576,
+       "input_per_1m": 1.35,
+       "output_per_1m": 4.2,
+       "platform": "OpenRouter",
+       "provider": "InferenceNet"
+      },
+      {
        "cache_read_per_1m": 0.5,
        "context_length": 1048576,
        "input_per_1m": 1.39,
        "output_per_1m": 6.5,
        "platform": "OpenRouter",
        "provider": "Inferact vLLM"
-      },
-      {
-       "context_length": 1048576,
-       "input_per_1m": 1.4,
-       "output_per_1m": 4.4,
-       "platform": "Nebius",
-       "provider": "Nebius"
       }
      ],
      "variant": "default"
