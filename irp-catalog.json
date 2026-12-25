@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:23:03Z",
+ "generated_at": "2026-12-25T09:23:01Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -2507,7 +2507,7 @@
      "designarena": {
       "frontend": {
        "battles": 3352,
-       "elo": 1014,
+       "elo": 1013,
        "modelId": "gpt-5.4",
        "winRate": 40.2
       },
@@ -3476,13 +3476,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6810,
+       "battles": 6811,
        "elo": 1079,
        "modelId": "grok-4.3",
        "winRate": 42
       },
       "fullstack": {
-       "battles": 3615,
+       "battles": 3618,
        "elo": 1057,
        "modelId": "grok-4.3",
        "winRate": 27.8
