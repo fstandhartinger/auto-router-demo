@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:23:02Z",
+ "generated_at": "2026-12-25T03:28:36Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -11,13 +11,17 @@
    "bench_id": "claude-opus-5::medium",
    "core": true,
    "id": "anthropic/claude-opus-5",
-   "irp_aliases": []
+   "irp_aliases": [
+    "claude-opus-5-fast"
+   ]
   },
   {
    "bench_id": "deepseek-v4-flash-0731::max",
    "core": true,
    "id": "deepseek/deepseek-v4-flash-0731",
-   "irp_aliases": []
+   "irp_aliases": [
+    "deepseek-v4-flash-0731-fast"
+   ]
   },
   {
    "bench_id": "deepseek-v4.1-flash::max",
