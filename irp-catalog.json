@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:23:02Z",
+ "generated_at": "2026-12-26T03:28:16Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -241,9 +241,7 @@
     }
    },
    "id": "anthropic/claude-haiku-5.5",
-   "irp_aliases": [
-    "claude-haiku-5-5-1m"
-   ],
+   "irp_aliases": [],
    "label": "Claude Haiku 5.5",
    "prices": {
     "input": 0.1,
@@ -2517,9 +2515,7 @@
     }
    },
    "id": "nvidia/nemotron-3.5-super-vl",
-   "irp_aliases": [
-    "nvidia-nemotron-3-5-super-vl-120b-a12b"
-   ],
+   "irp_aliases": [],
    "label": "Nemotron 3.5 Super Vl",
    "prices": {
     "input": 0,
