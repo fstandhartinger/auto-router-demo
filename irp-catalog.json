@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:23:04Z",
+ "generated_at": "2026-12-26T09:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -261,13 +261,13 @@
      "designarena": {
       "frontend": {
        "battles": 2710,
-       "elo": 1114,
+       "elo": 1113,
        "modelId": "claude-opus-4-5-20251101",
        "winRate": 55.1
       },
       "fullstack": {
        "battles": 1397,
-       "elo": 1205,
+       "elo": 1204,
        "modelId": "claude-opus-4-5-20251101",
        "winRate": 60.1
       }
@@ -555,7 +555,7 @@
      "designarena": {
       "frontend": {
        "battles": 1515,
-       "elo": 1016,
+       "elo": 1015,
        "modelId": "claude-sonnet-4-5-20250929",
        "winRate": 43.4
       },
@@ -2060,16 +2060,16 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 678,
+       "battles": 688,
        "elo": 1217,
        "modelId": "snowhare",
        "winRate": 47.5
       },
       "fullstack": {
-       "battles": 400,
-       "elo": 1350,
+       "battles": 411,
+       "elo": 1348,
        "modelId": "snowhare",
-       "winRate": 53.5
+       "winRate": 53
       }
      },
      "display_name": "MiniMax-M3.1-Flash",
