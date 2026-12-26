@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:23:02Z",
+ "generated_at": "2026-12-26T15:29:14Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -241,7 +241,9 @@
     }
    },
    "id": "anthropic/claude-haiku-5.5",
-   "irp_aliases": [],
+   "irp_aliases": [
+    "claude-haiku-5-5-1m"
+   ],
    "label": "Claude Haiku 5.5",
    "prices": {
     "input": 0.1,
@@ -3606,62 +3608,6 @@
    "prices": {
     "input": 1.1,
     "output": 4.46
-   }
-  },
-  {
-   "bench_id": "inkling-2-small::default",
-   "context_tokens": 1048576,
-   "core": false,
-   "document": {
-    "model": {
-     "benchmarks": {
-      "epoch_eci": 158.46,
-      "epoch_eci_software": null
-     },
-     "designarena": {
-      "frontend": {
-       "battles": 2840,
-       "elo": 1269,
-       "modelId": "california",
-       "winRate": 55.4
-      }
-     },
-     "display_name": "Inkling 2 Small",
-     "family_key": "inkling-2-small",
-     "id": "inkling-2-small::default",
-     "offers": [
-      {
-       "cache_read_per_1m": 0.03,
-       "context_length": 1048576,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.5,
-       "platform": "OpenRouter",
-       "provider": "PrimeIntellect"
-      },
-      {
-       "context_length": 262144,
-       "input_per_1m": 0.19,
-       "output_per_1m": 1.5,
-       "platform": "OpenRouter",
-       "provider": "Cerebras"
-      },
-      {
-       "context_length": 1048576,
-       "input_per_1m": 0.3,
-       "output_per_1m": 1,
-       "platform": "Nebius",
-       "provider": "Nebius"
-      }
-     ],
-     "variant": "default"
-    }
-   },
-   "id": "thinkingmachines/inkling-2-small",
-   "irp_aliases": [],
-   "label": "Inkling 2 Small",
-   "prices": {
-    "input": 0.15,
-    "output": 0.5
    }
   },
   {
