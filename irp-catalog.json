@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:23:04Z",
+ "generated_at": "2026-12-27T03:28:12Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1624,6 +1624,96 @@
    }
   },
   {
+   "bench_id": "gpt-5.2-codex::xhigh",
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "frontend": {
+       "battles": 3460,
+       "elo": 1004,
+       "modelId": "gpt-5.2-codex",
+       "winRate": 39.5
+      },
+      "fullstack": {
+       "battles": 2161,
+       "elo": 1042,
+       "modelId": "gpt-5.2-codex",
+       "winRate": 37.3
+      }
+     },
+     "display_name": "GPT-5.2 Codex (Xhigh)",
+     "family_key": "gpt-5.2-codex",
+     "id": "gpt-5.2-codex::xhigh",
+     "offers": [
+      {
+       "input_per_1m": 1.75,
+       "output_per_1m": 14,
+       "platform": "Azure AI Foundry",
+       "provider": "Azure AI Foundry"
+      }
+     ],
+     "variant": "xhigh"
+    }
+   },
+   "id": "gpt-5.2-codex",
+   "irp_aliases": [],
+   "label": "GPT 5.2 Codex",
+   "prices": {
+    "input": 1.75,
+    "output": 14
+   }
+  },
+  {
+   "bench_id": "grok-4.20-reasoning::default",
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "frontend": {
+       "battles": 3473,
+       "elo": 1097,
+       "modelId": "grok-4.20-0309-reasoning",
+       "winRate": 49.4
+      },
+      "fullstack": {
+       "battles": 2427,
+       "elo": 1103,
+       "modelId": "grok-4.20-0309-reasoning",
+       "winRate": 41.1
+      }
+     },
+     "display_name": "Grok 4.20 Reasoning",
+     "family_key": "grok-4.20-reasoning",
+     "id": "grok-4.20-reasoning::default",
+     "offers": [
+      {
+       "input_per_1m": 1.25,
+       "output_per_1m": 2.5,
+       "platform": "Azure AI Foundry",
+       "provider": "Azure AI Foundry"
+      },
+      {
+       "input_per_1m": 1.25,
+       "output_per_1m": 2.5,
+       "platform": "Google Vertex AI",
+       "provider": "Google Vertex AI"
+      }
+     ],
+     "variant": "default"
+    }
+   },
+   "id": "grok-4.20-reasoning",
+   "irp_aliases": [],
+   "label": "Grok 4.20 Reasoning",
+   "prices": {
+    "input": 1.25,
+    "output": 2.5
+   }
+  },
+  {
    "bench_id": "hy3::default",
    "core": false,
    "document": {
@@ -2468,6 +2558,35 @@
    "prices": {
     "input": 0.3,
     "output": 8
+   }
+  },
+  {
+   "bench_id": "muse-glimmer-30b::default",
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "fullstack": {
+       "battles": 379,
+       "elo": 1106,
+       "modelId": "muse-glimmer-30b",
+       "winRate": 22.4
+      }
+     },
+     "display_name": "Muse Glimmer 30B",
+     "family_key": "muse-glimmer-30b",
+     "id": "muse-glimmer-30b::default",
+     "offers": [],
+     "variant": "default"
+    }
+   },
+   "id": "muse-glimmer-30b",
+   "irp_aliases": [],
+   "label": "Muse Glimmer 30B",
+   "prices": {
+    "input": 0.0,
+    "output": 0.0
    }
   },
   {
