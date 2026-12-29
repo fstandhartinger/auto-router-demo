@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:23:02Z",
+ "generated_at": "2026-12-29T03:28:57Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -3452,18 +3452,27 @@
    }
   },
   {
-   "bench_id": "qwen3.7-plus::thinking",
+   "bench_id": "qwen3.7-plus::default",
    "context_tokens": 1000000,
    "core": false,
    "document": {
     "model": {
      "benchmarks": {
-      "aa_coding_agent_index": 38.1
+      "aa_agentic_index": 19.7,
+      "epoch_eci": 147.61,
+      "epoch_eci_software": null
      },
-     "designarena": {},
-     "display_name": "Qwen3.7 Plus (thinking)",
+     "designarena": {
+      "fullstack": {
+       "battles": 302,
+       "elo": 1205,
+       "modelId": "qwen3.7-plus",
+       "winRate": 33.1
+      }
+     },
+     "display_name": "Qwen3.7 Plus",
      "family_key": "qwen3.7-plus",
-     "id": "qwen3.7-plus::thinking",
+     "id": "qwen3.7-plus::default",
      "offers": [
       {
        "cache_read_per_1m": 0.064,
@@ -3484,7 +3493,7 @@
        "provider": "Alibaba"
       }
      ],
-     "variant": "thinking"
+     "variant": "default"
     }
    },
    "id": "qwen/qwen3.7-plus",
@@ -3688,6 +3697,61 @@
    "prices": {
     "input": 0.2,
     "output": 1.15
+   }
+  },
+  {
+   "bench_id": "hy4::default",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "fullstack": {
+       "battles": 306,
+       "elo": 1367,
+       "modelId": "hy4",
+       "winRate": 53.9
+      }
+     },
+     "display_name": "Hy4",
+     "family_key": "hy4",
+     "id": "hy4::default",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.021,
+       "context_length": 1048576,
+       "input_per_1m": 0.417,
+       "output_per_1m": 1.2505,
+       "platform": "OpenRouter",
+       "provider": "Tencent"
+      },
+      {
+       "cache_read_per_1m": 0.042,
+       "context_length": 1048576,
+       "input_per_1m": 0.834,
+       "output_per_1m": 2.501,
+       "platform": "OpenRouter",
+       "provider": "Venice"
+      },
+      {
+       "cache_read_per_1m": 0.042,
+       "context_length": 1048576,
+       "input_per_1m": 0.834,
+       "output_per_1m": 2.501,
+       "platform": "OpenRouter",
+       "provider": "DeepInfra"
+      }
+     ],
+     "variant": "default"
+    }
+   },
+   "id": "tencent/hy4",
+   "irp_aliases": [],
+   "label": "Hy4",
+   "prices": {
+    "input": 0.417,
+    "output": 1.2505
    }
   },
   {
