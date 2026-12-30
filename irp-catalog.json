@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:23:05Z",
+ "generated_at": "2026-12-30T18:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -3516,15 +3516,15 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 19.7,
-      "epoch_eci": 147.61,
+      "epoch_eci": 147.62,
       "epoch_eci_software": null
      },
      "designarena": {
       "fullstack": {
-       "battles": 305,
-       "elo": 1204,
+       "battles": 310,
+       "elo": 1206,
        "modelId": "qwen3.7-plus",
-       "winRate": 32.8
+       "winRate": 33.2
       }
      },
      "display_name": "Qwen3.7 Plus",
@@ -3765,10 +3765,10 @@
      "benchmarks": {},
      "designarena": {
       "fullstack": {
-       "battles": 306,
-       "elo": 1367,
+       "battles": 319,
+       "elo": 1359,
        "modelId": "hy4",
-       "winRate": 53.9
+       "winRate": 53
       }
      },
      "display_name": "Hy4",
@@ -3781,15 +3781,15 @@
        "input_per_1m": 0.417,
        "output_per_1m": 1.2505,
        "platform": "OpenRouter",
-       "provider": "Tencent"
+       "provider": "Venice"
       },
       {
-       "cache_read_per_1m": 0.042,
+       "cache_read_per_1m": 0.021,
        "context_length": 1048576,
-       "input_per_1m": 0.834,
-       "output_per_1m": 2.501,
+       "input_per_1m": 0.417,
+       "output_per_1m": 1.2505,
        "platform": "OpenRouter",
-       "provider": "Venice"
+       "provider": "Tencent"
       },
       {
        "cache_read_per_1m": 0.042,
