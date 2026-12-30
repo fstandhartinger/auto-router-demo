@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:30:13Z",
+ "generated_at": "2026-12-30T09:23:01Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1588,21 +1588,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 46.9,
-      "epoch_eci": 166.72,
+      "epoch_eci": 167,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 521,
-       "elo": 1338,
+       "battles": 532,
+       "elo": 1333,
        "modelId": "gemini-helium",
-       "winRate": 66.2
+       "winRate": 65.8
       },
       "fullstack": {
-       "battles": 386,
-       "elo": 1397,
+       "battles": 396,
+       "elo": 1392,
        "modelId": "gemini-helium",
-       "winRate": 59.8
+       "winRate": 59.1
       }
      },
      "display_name": "Gemini Helium (High)",
@@ -2106,21 +2106,21 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 30.8,
-      "epoch_eci": 148.76,
-      "epoch_eci_software": 150.7495376856729
+      "epoch_eci": 149.27,
+      "epoch_eci_software": 150.86169297404544
      },
      "designarena": {
       "frontend": {
-       "battles": 4493,
-       "elo": 1166,
+       "battles": 4529,
+       "elo": 1163,
        "modelId": "minimax-m3",
-       "winRate": 48.1
+       "winRate": 48
       },
       "fullstack": {
-       "battles": 4191,
-       "elo": 1256,
+       "battles": 4220,
+       "elo": 1255,
        "modelId": "minimax-m3",
-       "winRate": 47.8
+       "winRate": 47.7
       }
      },
      "display_name": "MiniMax-M3",
@@ -2172,16 +2172,16 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 699,
-       "elo": 1211,
+       "battles": 704,
+       "elo": 1208,
        "modelId": "snowhare",
-       "winRate": 47.4
+       "winRate": 47.3
       },
       "fullstack": {
-       "battles": 433,
-       "elo": 1346,
+       "battles": 441,
+       "elo": 1347,
        "modelId": "snowhare",
-       "winRate": 52.2
+       "winRate": 52.1
       }
      },
      "display_name": "MiniMax-M3.1-Flash",
@@ -2233,14 +2233,14 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 589,
-       "elo": 1299,
+       "battles": 591,
+       "elo": 1295,
        "modelId": "arbela",
-       "winRate": 62.5
+       "winRate": 62.3
       },
       "fullstack": {
        "battles": 313,
-       "elo": 1400,
+       "elo": 1399,
        "modelId": "arbela",
        "winRate": 62.3
       }
@@ -3411,6 +3411,49 @@
    "prices": {
     "input": 8,
     "output": 40
+   }
+  },
+  {
+   "bench_id": "qwen3.6-plus::default",
+   "context_tokens": 1000000,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "epoch_eci": 148.58,
+      "epoch_eci_software": null
+     },
+     "designarena": {
+      "fullstack": {
+       "battles": 302,
+       "elo": 1212,
+       "modelId": "qwen3.6-plus",
+       "winRate": 34.8
+      }
+     },
+     "display_name": "Qwen3.6 Plus",
+     "family_key": "qwen3.6-plus",
+     "id": "qwen3.6-plus::default",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.0325,
+       "cache_write_per_1m": 0.40625,
+       "context_length": 1000000,
+       "input_per_1m": 0.325,
+       "output_per_1m": 1.95,
+       "platform": "OpenRouter",
+       "provider": "Alibaba"
+      }
+     ],
+     "variant": "default"
+    }
+   },
+   "id": "qwen/qwen3.6-plus",
+   "irp_aliases": [],
+   "label": "Qwen3.6 Plus",
+   "prices": {
+    "input": 0.325,
+    "output": 1.95
    }
   },
   {
