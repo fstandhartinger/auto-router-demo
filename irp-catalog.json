@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:23:01Z",
+ "generated_at": "2026-12-30T12:23:05Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -130,21 +130,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 58.2,
-      "epoch_eci": 172.07,
-      "epoch_eci_software": 172.99089266742445
+      "epoch_eci": 172.61,
+      "epoch_eci_software": 173.35719272280326
      },
      "designarena": {
       "frontend": {
-       "battles": 715,
+       "battles": 721,
        "elo": 1325,
        "modelId": "claude-fable-5-2",
-       "winRate": 63.4
+       "winRate": 63.5
       },
       "fullstack": {
-       "battles": 655,
-       "elo": 1468,
+       "battles": 661,
+       "elo": 1467,
        "modelId": "claude-fable-5-2",
-       "winRate": 69.3
+       "winRate": 69.1
       }
      },
      "display_name": "Claude Fable 5.2 (High, Default Fallback)",
@@ -197,15 +197,15 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 29.6,
-      "epoch_eci": 160.04,
-      "epoch_eci_software": 163.95096568338025
+      "epoch_eci": 160.03,
+      "epoch_eci_software": 164.13624345910432
      },
      "designarena": {
       "fullstack": {
-       "battles": 385,
-       "elo": 1257,
+       "battles": 391,
+       "elo": 1256,
        "modelId": "claude-haiku-5-5",
-       "winRate": 40
+       "winRate": 39.9
       }
      },
      "display_name": "Claude Haiku 5.5 (Max)",
@@ -259,19 +259,19 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 151.11,
-      "epoch_eci_software": 152.80803562822183
+      "epoch_eci": 151.15,
+      "epoch_eci_software": 152.86069810144141
      },
      "designarena": {
       "frontend": {
        "battles": 2710,
-       "elo": 1108,
+       "elo": 1105,
        "modelId": "claude-opus-4-5-20251101",
        "winRate": 55.1
       },
       "fullstack": {
        "battles": 1397,
-       "elo": 1205,
+       "elo": 1204,
        "modelId": "claude-opus-4-5-20251101",
        "winRate": 60.1
       }
@@ -322,18 +322,18 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 155.99,
-      "epoch_eci_software": 156.79055913200685
+      "epoch_eci": 156.05,
+      "epoch_eci_software": 156.88884179000195
      },
      "designarena": {
       "frontend": {
-       "battles": 4523,
-       "elo": 1153,
+       "battles": 4527,
+       "elo": 1150,
        "modelId": "claude-opus-4-6",
        "winRate": 54.8
       },
       "fullstack": {
-       "battles": 2770,
+       "battles": 2772,
        "elo": 1265,
        "modelId": "claude-opus-4-6",
        "winRate": 57.8
@@ -484,21 +484,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 58.2,
-      "epoch_eci": 168.27,
-      "epoch_eci_software": 169.40931393964635
+      "epoch_eci": 168.58,
+      "epoch_eci_software": 169.69357468299373
      },
      "designarena": {
       "frontend": {
-       "battles": 1144,
-       "elo": 1297,
+       "battles": 1153,
+       "elo": 1293,
        "modelId": "claude-opus-5-5",
-       "winRate": 62.2
+       "winRate": 62
       },
       "fullstack": {
-       "battles": 766,
-       "elo": 1434,
+       "battles": 776,
+       "elo": 1436,
        "modelId": "claude-opus-5-5",
-       "winRate": 65.5
+       "winRate": 65.7
       }
      },
      "display_name": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -553,13 +553,13 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 17.5,
-      "epoch_eci": 147.11,
-      "epoch_eci_software": 147.8956937665055
+      "epoch_eci": 147.14,
+      "epoch_eci_software": 147.90028053690804
      },
      "designarena": {
       "frontend": {
        "battles": 1515,
-       "elo": 1010,
+       "elo": 1008,
        "modelId": "claude-sonnet-4-5-20250929",
        "winRate": 43.4
       },
@@ -664,13 +664,13 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 44.3,
-      "epoch_eci": 156.7,
-      "epoch_eci_software": 159.65752978061414
+      "epoch_eci": 156.78,
+      "epoch_eci_software": 159.72053008752516
      },
      "designarena": {
       "frontend": {
        "battles": 5540,
-       "elo": 1190,
+       "elo": 1187,
        "modelId": "claude-sonnet-5",
        "winRate": 51.4
       },
@@ -728,19 +728,19 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 56.3,
-      "epoch_eci": 165.91,
-      "epoch_eci_software": 167.96978624229632
+      "epoch_eci": 166.08,
+      "epoch_eci_software": 168.22608894850626
      },
      "designarena": {
       "frontend": {
-       "battles": 1239,
-       "elo": 1281,
+       "battles": 1246,
+       "elo": 1280,
        "modelId": "claude-sonnet-5-5",
        "winRate": 59.2
       },
       "fullstack": {
-       "battles": 594,
-       "elo": 1417,
+       "battles": 600,
+       "elo": 1418,
        "modelId": "claude-sonnet-5-5",
        "winRate": 61.3
       }
@@ -810,20 +810,20 @@
        "provider": "Relace"
       },
       {
+       "cache_read_per_1m": 0.2,
+       "context_length": 1048576,
+       "input_per_1m": 0.89,
+       "output_per_1m": 1.5069,
+       "platform": "OpenRouter",
+       "provider": "Relace"
+      },
+      {
        "cache_read_per_1m": 0.08,
        "context_length": 1048576,
        "input_per_1m": 0.9,
        "output_per_1m": 1.7,
        "platform": "OpenRouter",
        "provider": "SiliconFlow"
-      },
-      {
-       "cache_read_per_1m": 0.1,
-       "context_length": 1048576,
-       "input_per_1m": 1.3,
-       "output_per_1m": 2.6,
-       "platform": "OpenRouter",
-       "provider": "Inworld"
       }
      ],
      "variant": "high"
@@ -845,8 +845,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index": 42.8,
-      "epoch_eci": 155.7,
-      "epoch_eci_software": 154.6306269243896
+      "epoch_eci": 155.87,
+      "epoch_eci_software": 154.69281681295
      },
      "designarena": {},
      "display_name": "DeepSeek V4 Pro 0813 (Max)",
@@ -896,20 +896,22 @@
    "document": {
     "model": {
      "benchmarks": {
-      "aa_coding_agent_index_v2_1": 49
+      "aa_coding_agent_index_v2_1": 49,
+      "epoch_eci": 160.33,
+      "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 502,
-       "elo": 1299,
+       "battles": 513,
+       "elo": 1298,
        "modelId": "deepseek-v4-1-flash-1214",
-       "winRate": 60.4
+       "winRate": 60.2
       },
       "fullstack": {
-       "battles": 395,
-       "elo": 1406,
+       "battles": 402,
+       "elo": 1404,
        "modelId": "deepseek-v4-1-flash-1214",
-       "winRate": 60
+       "winRate": 59.7
       }
      },
      "display_name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -917,28 +919,28 @@
      "id": "deepseek-v4.1-flash-1214::max",
      "offers": [
       {
+       "cache_read_per_1m": 0.0003,
+       "context_length": 1048576,
+       "input_per_1m": 0.015,
+       "output_per_1m": 0.06,
+       "platform": "OpenRouter",
+       "provider": "Baidu"
+      },
+      {
        "cache_read_per_1m": 0.018,
        "context_length": 1048576,
-       "input_per_1m": 0.02,
-       "output_per_1m": 0.1,
+       "input_per_1m": 0.03,
+       "output_per_1m": 0.15,
        "platform": "OpenRouter",
        "provider": "PrimaLabs"
       },
       {
-       "cache_read_per_1m": 0.006,
+       "cache_read_per_1m": 0.001,
        "context_length": 1048576,
-       "input_per_1m": 0.02,
+       "input_per_1m": 0.035,
        "output_per_1m": 0.22,
        "platform": "OpenRouter",
-       "provider": "Ornn"
-      },
-      {
-       "cache_read_per_1m": 0.0006,
-       "context_length": 1048576,
-       "input_per_1m": 0.03,
-       "output_per_1m": 0.12,
-       "platform": "OpenRouter",
-       "provider": "Baidu"
+       "provider": "ModelRun"
       }
      ],
      "variant": "max"
@@ -948,8 +950,8 @@
    "irp_aliases": [],
    "label": "DeepSeek V4.1 Flash 1214",
    "prices": {
-    "input": 0.02,
-    "output": 0.1
+    "input": 0.015,
+    "output": 0.06
    }
   },
   {
@@ -959,8 +961,8 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index": 32.9,
-      "epoch_eci": 155.76,
-      "epoch_eci_software": 153.67168467946703
+      "epoch_eci": 155.85,
+      "epoch_eci_software": 153.71080796561486
      },
      "designarena": {},
      "display_name": "Gemini 3.1 Pro (high)",
@@ -995,13 +997,13 @@
      "designarena": {
       "frontend": {
        "battles": 4015,
-       "elo": 1060,
+       "elo": 1057,
        "modelId": "gemini-3-flash-preview",
        "winRate": 48.6
       },
       "fullstack": {
        "battles": 2361,
-       "elo": 1112,
+       "elo": 1111,
        "modelId": "gemini-3-flash-preview",
        "winRate": 47.4
       }
@@ -1051,13 +1053,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 7042,
-       "elo": 1075,
+       "battles": 7045,
+       "elo": 1072,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 43.7
       },
       "fullstack": {
-       "battles": 5076,
+       "battles": 5081,
        "elo": 1118,
        "modelId": "gemini-3.1-pro-preview",
        "winRate": 40
@@ -1105,19 +1107,19 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 27.3,
-      "epoch_eci": 154.98,
-      "epoch_eci_software": 152.5506565490642
+      "epoch_eci": 155.05,
+      "epoch_eci_software": 152.64025514951226
      },
      "designarena": {
       "frontend": {
        "battles": 6027,
-       "elo": 1150,
+       "elo": 1148,
        "modelId": "gemini-3.5-flash",
        "winRate": 51.5
       },
       "fullstack": {
        "battles": 4197,
-       "elo": 1247,
+       "elo": 1246,
        "modelId": "gemini-3.5-flash",
        "winRate": 55.7
       }
@@ -1171,21 +1173,21 @@
      "benchmarks": {
       "aa_agentic_index": 30.2,
       "aa_coding_agent_index": 47.2,
-      "epoch_eci": 154.87,
-      "epoch_eci_software": 152.09015789037244
+      "epoch_eci": 154.92,
+      "epoch_eci_software": 152.12285378659683
      },
      "designarena": {
       "frontend": {
-       "battles": 3639,
-       "elo": 1145,
+       "battles": 3682,
+       "elo": 1142,
        "modelId": "gemini-3.6-flash",
-       "winRate": 44
+       "winRate": 43.9
       },
       "fullstack": {
-       "battles": 3523,
-       "elo": 1224,
+       "battles": 3555,
+       "elo": 1223,
        "modelId": "gemini-3.6-flash",
-       "winRate": 42.4
+       "winRate": 42.2
       }
      },
      "display_name": "Gemini 3.6 Flash (High)",
@@ -1237,13 +1239,13 @@
      "benchmarks": {
       "aa_agentic_index": 36.4,
       "aa_coding_agent_index": 58.1,
-      "epoch_eci": 158.36,
-      "epoch_eci_software": 157.66328882903585
+      "epoch_eci": 158.43,
+      "epoch_eci_software": 157.74811805314593
      },
      "designarena": {
       "frontend": {
        "battles": 1631,
-       "elo": 1179,
+       "elo": 1176,
        "modelId": "gemini-3.7-flash",
        "winRate": 47.3
       },
@@ -1303,18 +1305,18 @@
      "benchmarks": {
       "aa_agentic_index": 41.1,
       "aa_coding_agent_index": 60.2,
-      "epoch_eci": 158.15,
-      "epoch_eci_software": 157.92552396993315
+      "epoch_eci": 158.35,
+      "epoch_eci_software": 158.01046268736283
      },
      "designarena": {
       "frontend": {
-       "battles": 2071,
-       "elo": 1191,
+       "battles": 2077,
+       "elo": 1188,
        "modelId": "gemini-3.8-flash",
        "winRate": 45.8
       },
       "fullstack": {
-       "battles": 1422,
+       "battles": 1425,
        "elo": 1282,
        "modelId": "gemini-3.8-flash",
        "winRate": 46.3
@@ -1368,18 +1370,18 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 45.5,
-      "epoch_eci": 166.44,
-      "epoch_eci_software": 165.172447496349
+      "epoch_eci": 166.6,
+      "epoch_eci_software": 165.36690304165654
      },
      "designarena": {
       "frontend": {
-       "battles": 741,
-       "elo": 1263,
+       "battles": 747,
+       "elo": 1261,
        "modelId": "gemini-4-argon",
        "winRate": 49.8
       },
       "fullstack": {
-       "battles": 436,
+       "battles": 440,
        "elo": 1312,
        "modelId": "gemini-4-argon",
        "winRate": 49.3
@@ -1398,8 +1400,8 @@
        "provider": "Google"
       },
       {
-       "input_per_1m": 4.23,
-       "output_per_1m": 21.14,
+       "input_per_1m": 4.22,
+       "output_per_1m": 21.11,
        "platform": "T-Systems LLM Hub",
        "provider": "T-Systems LLM Hub"
       }
@@ -1423,21 +1425,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 55.5,
-      "epoch_eci": 169.59,
-      "epoch_eci_software": 168.27959874979828
+      "epoch_eci": 169.82,
+      "epoch_eci_software": 168.5677541163456
      },
      "designarena": {
       "frontend": {
-       "battles": 687,
-       "elo": 1300,
+       "battles": 695,
+       "elo": 1298,
        "modelId": "gemini-4-carbon",
-       "winRate": 59.8
+       "winRate": 59.9
       },
       "fullstack": {
-       "battles": 412,
-       "elo": 1367,
+       "battles": 419,
+       "elo": 1364,
        "modelId": "gemini-4-carbon",
-       "winRate": 56.5
+       "winRate": 55.9
       }
      },
      "display_name": "Gemini 4 Carbon (High)",
@@ -1480,15 +1482,15 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 50.4,
-      "epoch_eci": 165.59,
-      "epoch_eci_software": 164.22252777152855
+      "epoch_eci": 165.76,
+      "epoch_eci_software": 164.39401724687897
      },
      "designarena": {
       "fullstack": {
-       "battles": 422,
+       "battles": 435,
        "elo": 1347,
        "modelId": "gemini-4-hydrogen",
-       "winRate": 52.4
+       "winRate": 52.2
       }
      },
      "display_name": "Gemini 4 Hydrogen (High)",
@@ -1531,21 +1533,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 55.2,
-      "epoch_eci": 170.86,
-      "epoch_eci_software": 166.21704431817244
+      "epoch_eci": 171.15,
+      "epoch_eci_software": 166.42662081216397
      },
      "designarena": {
       "frontend": {
-       "battles": 1259,
-       "elo": 1284,
+       "battles": 1271,
+       "elo": 1282,
        "modelId": "gemini-4-neon",
-       "winRate": 60.8
+       "winRate": 60.9
       },
       "fullstack": {
-       "battles": 706,
+       "battles": 714,
        "elo": 1377,
        "modelId": "gemini-4-neon",
-       "winRate": 58.6
+       "winRate": 58.7
       }
      },
      "display_name": "Gemini 4 Neon (High)",
@@ -1646,7 +1648,7 @@
      "designarena": {
       "frontend": {
        "battles": 3460,
-       "elo": 999,
+       "elo": 996,
        "modelId": "gpt-5.2-codex",
        "winRate": 39.5
       },
@@ -1688,7 +1690,7 @@
      "designarena": {
       "frontend": {
        "battles": 3473,
-       "elo": 1092,
+       "elo": 1089,
        "modelId": "grok-4.20-0309-reasoning",
        "winRate": 49.4
       },
@@ -1737,10 +1739,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 367,
-       "elo": 1271,
+       "battles": 373,
+       "elo": 1268,
        "modelId": "hy3-direct",
-       "winRate": 42
+       "winRate": 41.5
       }
      },
      "display_name": "Hy3",
@@ -1766,21 +1768,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 45.9,
-      "epoch_eci": 160.29,
+      "epoch_eci": 159.89,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 857,
+       "battles": 868,
        "elo": 1242,
        "modelId": "muse-ember-1.1",
-       "winRate": 53.4
+       "winRate": 53.7
       },
       "fullstack": {
-       "battles": 733,
+       "battles": 740,
        "elo": 1339,
        "modelId": "muse-ember-1.1",
-       "winRate": 52.9
+       "winRate": 52.8
       }
      },
      "display_name": "Muse Ember 1.1 (Max)",
@@ -1832,18 +1834,18 @@
      "benchmarks": {
       "aa_agentic_index": 27.5,
       "aa_coding_agent_index": 54.9,
-      "epoch_eci": 154.54,
+      "epoch_eci": 154.58,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 4173,
-       "elo": 1155,
+       "battles": 4178,
+       "elo": 1152,
        "modelId": "evergreen",
-       "winRate": 48.2
+       "winRate": 48.1
       },
       "fullstack": {
-       "battles": 1756,
+       "battles": 1762,
        "elo": 1243,
        "modelId": "evergreen",
        "winRate": 44
@@ -1882,13 +1884,13 @@
      "benchmarks": {
       "aa_agentic_index": 44,
       "aa_coding_agent_index": 60.3,
-      "epoch_eci": 154.69,
-      "epoch_eci_software": 151.00958151236716
+      "epoch_eci": 154.76,
+      "epoch_eci_software": 151.01677063134977
      },
      "designarena": {
       "frontend": {
-       "battles": 2419,
-       "elo": 1169,
+       "battles": 2420,
+       "elo": 1166,
        "modelId": "muse-spark-1.2",
        "winRate": 48.9
       },
@@ -1932,8 +1934,8 @@
      "benchmarks": {
       "aa_coding_agent_index": 68,
       "aa_coding_agent_index_v2_1": 36.8,
-      "epoch_eci": 158.14,
-      "epoch_eci_software": 159.2378381468836
+      "epoch_eci": 158.18,
+      "epoch_eci_software": 159.34074423368955
      },
      "designarena": {},
      "display_name": "Muse Spark 1.3 (Max)",
@@ -1983,15 +1985,15 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 155.25,
+      "epoch_eci": 155.39,
       "epoch_eci_software": null
      },
      "designarena": {
       "fullstack": {
-       "battles": 388,
-       "elo": 1208,
+       "battles": 394,
+       "elo": 1206,
        "modelId": "muse-spark-open",
-       "winRate": 35.3
+       "winRate": 35
       }
      },
      "display_name": "Muse Spark Open (Xhigh)",
@@ -2041,19 +2043,19 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 44.5,
-      "epoch_eci": 161.66,
-      "epoch_eci_software": 160.56182495859656
+      "epoch_eci": 161.68,
+      "epoch_eci_software": 160.6744087189708
      },
      "designarena": {
       "frontend": {
-       "battles": 509,
+       "battles": 517,
        "elo": 1230,
        "modelId": "muse-wonder-1.0",
-       "winRate": 49.1
+       "winRate": 49.5
       },
       "fullstack": {
-       "battles": 446,
-       "elo": 1302,
+       "battles": 454,
+       "elo": 1303,
        "modelId": "muse-wonder-1.0",
        "winRate": 47.1
       }
@@ -2292,13 +2294,13 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 148.49,
-      "epoch_eci_software": 146.52767349080173
+      "epoch_eci": 148.5,
+      "epoch_eci_software": 146.46975092702206
      },
      "designarena": {
       "frontend": {
        "battles": 3462,
-       "elo": 1085,
+       "elo": 1082,
        "modelId": "kimi-k2.5",
        "winRate": 51.6
       },
@@ -2405,19 +2407,19 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 22.5,
-      "epoch_eci": 151.01,
-      "epoch_eci_software": 150.16269630003654
+      "epoch_eci": 151.02,
+      "epoch_eci_software": 150.25498406751785
      },
      "designarena": {
       "frontend": {
        "battles": 4435,
-       "elo": 1126,
+       "elo": 1123,
        "modelId": "kimi-k2.7-code",
        "winRate": 46.9
       },
       "fullstack": {
        "battles": 2785,
-       "elo": 1225,
+       "elo": 1224,
        "modelId": "kimi-k2.7-code",
        "winRate": 50.9
       }
@@ -2523,21 +2525,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 48.6,
-      "epoch_eci": 161.04,
-      "epoch_eci_software": 158.60045277765246
+      "epoch_eci": 161.21,
+      "epoch_eci_software": 158.69288483698102
      },
      "designarena": {
       "frontend": {
-       "battles": 1387,
-       "elo": 1273,
+       "battles": 1389,
+       "elo": 1271,
        "modelId": "kimi-k3.1-pro",
        "winRate": 58.8
       },
       "fullstack": {
-       "battles": 771,
-       "elo": 1397,
+       "battles": 775,
+       "elo": 1396,
        "modelId": "kimi-k3.1-pro",
-       "winRate": 61.4
+       "winRate": 61.2
       }
      },
      "display_name": "Kimi K3.1 Pro (Max)",
@@ -2553,20 +2555,20 @@
        "provider": "KT"
       },
       {
-       "cache_read_per_1m": 0.15,
+       "cache_read_per_1m": 0.11,
        "context_length": 1048576,
        "input_per_1m": 0.54,
-       "output_per_1m": 8.1,
+       "output_per_1m": 6.5,
        "platform": "OpenRouter",
-       "provider": "Wafer"
+       "provider": "Sail Research"
       },
       {
-       "cache_read_per_1m": 0.08,
+       "cache_read_per_1m": 0.117,
        "context_length": 1048576,
-       "input_per_1m": 0.65,
-       "output_per_1m": 8,
+       "input_per_1m": 0.54,
+       "output_per_1m": 6.5,
        "platform": "OpenRouter",
-       "provider": "Thinking Machines"
+       "provider": "Wafer"
       }
      ],
      "variant": "max"
@@ -2588,10 +2590,10 @@
      "benchmarks": {},
      "designarena": {
       "fullstack": {
-       "battles": 404,
+       "battles": 412,
        "elo": 1104,
        "modelId": "muse-glimmer-30b",
-       "winRate": 22.3
+       "winRate": 22.1
       }
      },
      "display_name": "Muse Glimmer 30B",
@@ -2618,10 +2620,10 @@
      "benchmarks": {},
      "designarena": {
       "fullstack": {
-       "battles": 389,
-       "elo": 1106,
+       "battles": 400,
+       "elo": 1103,
        "modelId": "nemotron-3.5-super-vl",
-       "winRate": 22.6
+       "winRate": 22.3
       }
      },
      "display_name": "Nemotron 3.5 Super VL",
@@ -2672,13 +2674,13 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 154.38,
-      "epoch_eci_software": 154.32641655939406
+      "epoch_eci": 154.4,
+      "epoch_eci_software": 154.38069606485948
      },
      "designarena": {
       "frontend": {
        "battles": 3582,
-       "elo": 1035,
+       "elo": 1033,
        "modelId": "gpt-5.2",
        "winRate": 45.6
       },
@@ -2737,7 +2739,7 @@
      "designarena": {
       "frontend": {
        "battles": 2263,
-       "elo": 981,
+       "elo": 979,
        "modelId": "gpt-5.3-codex",
        "winRate": 36.9
       },
@@ -2793,13 +2795,13 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 157.73,
-      "epoch_eci_software": 155.26608315958183
+      "epoch_eci": 157.78,
+      "epoch_eci_software": 155.3303352743362
      },
      "designarena": {
       "frontend": {
        "battles": 3352,
-       "elo": 1008,
+       "elo": 1005,
        "modelId": "gpt-5.4",
        "winRate": 40.2
       },
@@ -2954,19 +2956,19 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 21.4,
-      "epoch_eci": 156.85,
-      "epoch_eci_software": 155.31208113225847
+      "epoch_eci": 156.89,
+      "epoch_eci_software": 155.37228003433142
      },
      "designarena": {
       "frontend": {
-       "battles": 1229,
-       "elo": 1110,
+       "battles": 1267,
+       "elo": 1106,
        "modelId": "gpt-6-luna",
-       "winRate": 36.9
+       "winRate": 36.6
       },
       "fullstack": {
-       "battles": 1470,
-       "elo": 1213,
+       "battles": 1494,
+       "elo": 1214,
        "modelId": "gpt-6-luna",
        "winRate": 39
       }
@@ -3021,21 +3023,21 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 163.84,
-      "epoch_eci_software": 161.23946593272373
+      "epoch_eci": 163.99,
+      "epoch_eci_software": 161.37203507737104
      },
      "designarena": {
       "frontend": {
-       "battles": 1379,
-       "elo": 1179,
+       "battles": 1389,
+       "elo": 1176,
        "modelId": "gpt-6-sol",
        "winRate": 46
       },
       "fullstack": {
-       "battles": 1506,
+       "battles": 1512,
        "elo": 1274,
        "modelId": "gpt-6-sol",
-       "winRate": 48.5
+       "winRate": 48.4
       }
      },
      "display_name": "GPT-6 Sol (High)",
@@ -3089,21 +3091,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 52.2,
-      "epoch_eci": 168.02,
-      "epoch_eci_software": 166.27985217867624
+      "epoch_eci": 168.3,
+      "epoch_eci_software": 166.4874047989605
      },
      "designarena": {
       "frontend": {
-       "battles": 1225,
-       "elo": 1246,
+       "battles": 1235,
+       "elo": 1245,
        "modelId": "gpt-6.1-sol",
        "winRate": 54.3
       },
       "fullstack": {
-       "battles": 529,
+       "battles": 534,
        "elo": 1308,
        "modelId": "gpt-6.1-sol",
-       "winRate": 47.3
+       "winRate": 47.2
       }
      },
      "display_name": "GPT-6.1 Sol (Max)",
@@ -3157,21 +3159,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 48.6,
-      "epoch_eci": 167.52,
-      "epoch_eci_software": 166.7397699064225
+      "epoch_eci": 167.61,
+      "epoch_eci_software": 166.96656095121648
      },
      "designarena": {
       "frontend": {
-       "battles": 582,
-       "elo": 1139,
+       "battles": 584,
+       "elo": 1137,
        "modelId": "gpt-6.1-terra",
        "winRate": 38.5
       },
       "fullstack": {
-       "battles": 590,
-       "elo": 1237,
+       "battles": 600,
+       "elo": 1239,
        "modelId": "gpt-6.1-terra",
-       "winRate": 37.6
+       "winRate": 37.8
       }
      },
      "display_name": "GPT-6.1 Terra (Max)",
@@ -3225,19 +3227,19 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 52.3,
-      "epoch_eci": 171.05,
-      "epoch_eci_software": 165.45278352074203
+      "epoch_eci": 171.47,
+      "epoch_eci_software": 165.6346361301426
      },
      "designarena": {
       "frontend": {
-       "battles": 617,
-       "elo": 1317,
+       "battles": 621,
+       "elo": 1314,
        "modelId": "gpt-6.2-astra",
        "winRate": 65.2
       },
       "fullstack": {
-       "battles": 525,
-       "elo": 1394,
+       "battles": 542,
+       "elo": 1396,
        "modelId": "gpt-6.2-astra",
        "winRate": 61.3
       }
@@ -3293,15 +3295,15 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 47.5,
-      "epoch_eci": 169.38,
+      "epoch_eci": 169.64,
       "epoch_eci_software": null
      },
      "designarena": {
       "fullstack": {
-       "battles": 389,
-       "elo": 1365,
+       "battles": 397,
+       "elo": 1368,
        "modelId": "gpt-6.2-sol",
-       "winRate": 54.5
+       "winRate": 54.9
       }
      },
      "display_name": "GPT-6.2 Sol (High)",
@@ -3358,16 +3360,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1036,
-       "elo": 1382,
+       "battles": 1047,
+       "elo": 1381,
        "modelId": "gpt-6.3-astra-max",
-       "winRate": 67.2
+       "winRate": 67.3
       },
       "fullstack": {
-       "battles": 912,
-       "elo": 1583,
+       "battles": 947,
+       "elo": 1585,
        "modelId": "gpt-6.3-astra-max",
-       "winRate": 81.1
+       "winRate": 81.3
       }
      },
      "display_name": "GPT-6.3 Astra (Max)",
@@ -3464,21 +3466,21 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 23.9,
-      "epoch_eci": 154.39,
+      "epoch_eci": 154.42,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 3323,
-       "elo": 1158,
+       "battles": 3326,
+       "elo": 1156,
        "modelId": "qwen3.7-max",
        "winRate": 48.1
       },
       "fullstack": {
-       "battles": 1684,
-       "elo": 1242,
+       "battles": 1691,
+       "elo": 1241,
        "modelId": "qwen3.7-max",
-       "winRate": 46.5
+       "winRate": 46.4
       }
      },
      "display_name": "Qwen3.7 Max",
@@ -3566,21 +3568,21 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 150.87,
+      "epoch_eci": 150.69,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 692,
-       "elo": 1170,
+       "battles": 700,
+       "elo": 1165,
        "modelId": "qwen4-35b-a3b",
-       "winRate": 43.9
+       "winRate": 43.6
       },
       "fullstack": {
-       "battles": 435,
-       "elo": 1303,
+       "battles": 438,
+       "elo": 1301,
        "modelId": "qwen4-35b-a3b",
-       "winRate": 49
+       "winRate": 48.6
       }
      },
      "display_name": "Qwen4 35B A3b",
@@ -3629,12 +3631,12 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 159.53,
-      "epoch_eci_software": 159.8353413998449
+      "epoch_eci": 159.61,
+      "epoch_eci_software": 159.9427115206133
      },
      "designarena": {
       "fullstack": {
-       "battles": 337,
+       "battles": 344,
        "elo": 1380,
        "modelId": "washington",
        "winRate": 55.8
@@ -3683,21 +3685,21 @@
       "aa_agentic_index": 49.9,
       "aa_coding_agent_index": 61.3,
       "aa_coding_agent_index_v2_1": 32.7,
-      "epoch_eci": 157.38,
-      "epoch_eci_software": 158.38119327315832
+      "epoch_eci": 157.45,
+      "epoch_eci_software": 158.47645103450174
      },
      "designarena": {
       "frontend": {
-       "battles": 2051,
-       "elo": 1251,
+       "battles": 2057,
+       "elo": 1248,
        "modelId": "qwen3.8-max",
-       "winRate": 59
+       "winRate": 58.9
       },
       "fullstack": {
-       "battles": 1472,
-       "elo": 1354,
+       "battles": 1480,
+       "elo": 1353,
        "modelId": "qwen3.8-max",
-       "winRate": 61
+       "winRate": 60.9
       }
      },
      "display_name": "Qwen3.8 Max",
@@ -3724,10 +3726,10 @@
      "benchmarks": {},
      "designarena": {
       "fullstack": {
-       "battles": 358,
-       "elo": 1116,
+       "battles": 365,
+       "elo": 1112,
        "modelId": "step-3.7-flash",
-       "winRate": 24.3
+       "winRate": 23.8
       }
      },
      "display_name": "Step 3.7 Flash",
@@ -3817,13 +3819,13 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 24.3,
-      "epoch_eci": 147.91,
-      "epoch_eci_software": 137.39929694669675
+      "epoch_eci": 148.11,
+      "epoch_eci_software": 137.4159118397225
      },
      "designarena": {
       "frontend": {
        "battles": 1207,
-       "elo": 1145,
+       "elo": 1142,
        "modelId": "inkling",
        "winRate": 48.6
       }
@@ -3865,13 +3867,13 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 158.45,
+      "epoch_eci": 158.35,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
        "battles": 2840,
-       "elo": 1264,
+       "elo": 1262,
        "modelId": "california",
        "winRate": 55.4
       }
@@ -3880,14 +3882,6 @@
      "family_key": "inkling-2-small",
      "id": "inkling-2-small::default",
      "offers": [
-      {
-       "cache_read_per_1m": 0.03,
-       "context_length": 1048576,
-       "input_per_1m": 0.15,
-       "output_per_1m": 0.5,
-       "platform": "OpenRouter",
-       "provider": "PrimeIntellect"
-      },
       {
        "context_length": 262144,
        "input_per_1m": 0.19,
@@ -3901,6 +3895,14 @@
        "output_per_1m": 1,
        "platform": "Nebius",
        "provider": "Nebius"
+      },
+      {
+       "cache_read_per_1m": 0.029,
+       "context_length": 1048576,
+       "input_per_1m": 0.3,
+       "output_per_1m": 1,
+       "platform": "OpenRouter",
+       "provider": "CoreWeave"
       }
      ],
      "variant": "default"
@@ -3910,8 +3912,8 @@
    "irp_aliases": [],
    "label": "Inkling 2 Small",
    "prices": {
-    "input": 0.15,
-    "output": 0.5
+    "input": 0.19,
+    "output": 1.5
    }
   },
   {
@@ -3924,13 +3926,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 6826,
-       "elo": 1073,
+       "battles": 6835,
+       "elo": 1070,
        "modelId": "grok-4.3",
        "winRate": 42
       },
       "fullstack": {
-       "battles": 3632,
+       "battles": 3638,
        "elo": 1057,
        "modelId": "grok-4.3",
        "winRate": 27.7
@@ -3980,21 +3982,21 @@
      "benchmarks": {
       "aa_agentic_index": 42.1,
       "aa_coding_agent_index": 64.1,
-      "epoch_eci": 154.75,
-      "epoch_eci_software": 155.28471897384898
+      "epoch_eci": 154.81,
+      "epoch_eci_software": 155.3568435388242
      },
      "designarena": {
       "frontend": {
-       "battles": 6242,
-       "elo": 1166,
+       "battles": 6247,
+       "elo": 1163,
        "modelId": "yoda",
        "winRate": 52.6
       },
       "fullstack": {
-       "battles": 3057,
+       "battles": 3059,
        "elo": 1294,
        "modelId": "yoda",
-       "winRate": 58.8
+       "winRate": 58.7
       }
      },
      "display_name": "Grok 4.5 (High)",
@@ -4037,18 +4039,18 @@
     "model": {
      "benchmarks": {
       "aa_agentic_index": 53.4,
-      "epoch_eci": 157.62,
-      "epoch_eci_software": 158.1466935114149
+      "epoch_eci": 157.78,
+      "epoch_eci_software": 158.23262029370449
      },
      "designarena": {
       "frontend": {
-       "battles": 6430,
-       "elo": 1200,
+       "battles": 6433,
+       "elo": 1198,
        "modelId": "grogu",
-       "winRate": 55
+       "winRate": 55.1
       },
       "fullstack": {
-       "battles": 4922,
+       "battles": 4929,
        "elo": 1310,
        "modelId": "grogu",
        "winRate": 54.5
@@ -4100,21 +4102,21 @@
     "model": {
      "benchmarks": {
       "aa_coding_agent_index_v2_1": 41.6,
-      "epoch_eci": 156.21,
-      "epoch_eci_software": 160.4325482742865
+      "epoch_eci": 156.37,
+      "epoch_eci_software": 160.5568377299031
      },
      "designarena": {
       "frontend": {
-       "battles": 520,
-       "elo": 1200,
+       "battles": 524,
+       "elo": 1197,
        "modelId": "grok-4.7",
-       "winRate": 46.7
+       "winRate": 46.6
       },
       "fullstack": {
-       "battles": 503,
-       "elo": 1326,
+       "battles": 506,
+       "elo": 1327,
        "modelId": "grok-4.7",
-       "winRate": 49.9
+       "winRate": 50
       }
      },
      "display_name": "Grok 4.7 (Xhigh)",
@@ -4165,11 +4167,14 @@
    "core": false,
    "document": {
     "model": {
-     "benchmarks": {},
+     "benchmarks": {
+      "epoch_eci": 158.24,
+      "epoch_eci_software": null
+     },
      "designarena": {
       "frontend": {
        "battles": 3262,
-       "elo": 1241,
+       "elo": 1238,
        "modelId": "hampshire",
        "winRate": 58.2
       }
@@ -4260,7 +4265,7 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 143.78,
+      "epoch_eci": 143.8,
       "epoch_eci_software": null
      },
      "designarena": {
@@ -4314,8 +4319,8 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 146.31,
-      "epoch_eci_software": 148.6601922963811
+      "epoch_eci": 146.28,
+      "epoch_eci_software": 148.6264443248765
      },
      "designarena": {
       "fullstack": {
@@ -4374,13 +4379,13 @@
      "benchmarks": {
       "aa_agentic_index": 25.2,
       "aa_coding_agent_index": 36.9,
-      "epoch_eci": 150.39,
-      "epoch_eci_software": 149.80683849036248
+      "epoch_eci": 150.43,
+      "epoch_eci_software": 149.82286778362607
      },
      "designarena": {
       "frontend": {
-       "battles": 7515,
-       "elo": 1126,
+       "battles": 7514,
+       "elo": 1124,
        "modelId": "glm-5.1",
        "winRate": 50.4
       },
@@ -4441,14 +4446,14 @@
       "aa_agentic_index": 53.4,
       "aa_coding_agent_index_v2_1": 40.1,
       "epoch_eci": 156.76,
-      "epoch_eci_software": 159.7427730272723
+      "epoch_eci_software": 159.84426088384959
      },
      "designarena": {
       "fullstack": {
-       "battles": 321,
-       "elo": 1410,
+       "battles": 325,
+       "elo": 1407,
        "modelId": "cortado",
-       "winRate": 59.2
+       "winRate": 58.8
       }
      },
      "display_name": "GLM-5.3 (Max)",
@@ -4497,21 +4502,21 @@
    "document": {
     "model": {
      "benchmarks": {
-      "epoch_eci": 157.5,
+      "epoch_eci": 157.48,
       "epoch_eci_software": null
      },
      "designarena": {
       "frontend": {
-       "battles": 893,
-       "elo": 1284,
+       "battles": 903,
+       "elo": 1281,
        "modelId": "glm-5.4",
-       "winRate": 58.5
+       "winRate": 58.4
       },
       "fullstack": {
-       "battles": 441,
-       "elo": 1380,
+       "battles": 451,
+       "elo": 1379,
        "modelId": "glm-5.4",
-       "winRate": 59.2
+       "winRate": 59
       }
      },
      "display_name": "GLM 5.4",
@@ -4564,7 +4569,7 @@
      "designarena": {
       "frontend": {
        "battles": 5496,
-       "elo": 1077,
+       "elo": 1074,
        "modelId": "glm-5v-turbo",
        "winRate": 45.1
       },
