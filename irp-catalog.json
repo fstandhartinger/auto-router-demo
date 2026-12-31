@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:23:02Z",
+ "generated_at": "2026-12-31T12:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -1595,16 +1595,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 532,
-       "elo": 1333,
+       "battles": 540,
+       "elo": 1331,
        "modelId": "gemini-helium",
-       "winRate": 65.8
+       "winRate": 65.6
       },
       "fullstack": {
-       "battles": 396,
-       "elo": 1392,
+       "battles": 405,
+       "elo": 1390,
        "modelId": "gemini-helium",
-       "winRate": 59.1
+       "winRate": 59
       }
      },
      "display_name": "Gemini Helium (High)",
@@ -2113,16 +2113,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4529,
-       "elo": 1163,
+       "battles": 4558,
+       "elo": 1164,
        "modelId": "minimax-m3",
        "winRate": 48
       },
       "fullstack": {
-       "battles": 4220,
+       "battles": 4254,
        "elo": 1255,
        "modelId": "minimax-m3",
-       "winRate": 47.7
+       "winRate": 47.6
       }
      },
      "display_name": "MiniMax-M3",
@@ -2174,14 +2174,14 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 704,
+       "battles": 708,
        "elo": 1208,
        "modelId": "snowhare",
-       "winRate": 47.3
+       "winRate": 47.5
       },
       "fullstack": {
-       "battles": 441,
-       "elo": 1347,
+       "battles": 451,
+       "elo": 1348,
        "modelId": "snowhare",
        "winRate": 52.1
       }
@@ -2235,10 +2235,10 @@
      "benchmarks": {},
      "designarena": {
       "frontend": {
-       "battles": 591,
-       "elo": 1295,
+       "battles": 594,
+       "elo": 1292,
        "modelId": "arbela",
-       "winRate": 62.3
+       "winRate": 62
       },
       "fullstack": {
        "battles": 313,
@@ -3427,10 +3427,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 302,
-       "elo": 1212,
+       "battles": 310,
+       "elo": 1211,
        "modelId": "qwen3.6-plus",
-       "winRate": 34.8
+       "winRate": 34.5
       }
      },
      "display_name": "Qwen3.6 Plus",
