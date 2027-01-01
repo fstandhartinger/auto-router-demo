@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:23:02Z",
+ "generated_at": "2027-01-01T15:28:41Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -2098,6 +2098,41 @@
    "prices": {
     "input": 4,
     "output": 20
+   }
+  },
+  {
+   "bench_id": "minimax-m4-highspeed::default",
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "frontend": {
+       "battles": 571,
+       "elo": 1349,
+       "modelId": "minimax-m4-highspeed",
+       "winRate": 67.4
+      },
+      "fullstack": {
+       "battles": 474,
+       "elo": 1407,
+       "modelId": "minimax-m4-highspeed",
+       "winRate": 59.7
+      }
+     },
+     "display_name": "MiniMax M4 Highspeed",
+     "family_key": "minimax-m4-highspeed",
+     "id": "minimax-m4-highspeed::default",
+     "offers": [],
+     "variant": "default"
+    }
+   },
+   "id": "minimax-m4-highspeed",
+   "irp_aliases": [],
+   "label": "MiniMax M4 Highspeed",
+   "prices": {
+    "input": 0.0,
+    "output": 0.0
    }
   },
   {
