@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:28:41Z",
+ "generated_at": "2027-01-01T18:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -135,16 +135,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 727,
-       "elo": 1325,
+       "battles": 735,
+       "elo": 1326,
        "modelId": "claude-fable-5-2",
        "winRate": 63.5
       },
       "fullstack": {
-       "battles": 668,
-       "elo": 1467,
+       "battles": 681,
+       "elo": 1466,
        "modelId": "claude-fable-5-2",
-       "winRate": 69.2
+       "winRate": 69
       }
      },
      "display_name": "Claude Fable 5.2 (High, Default Fallback)",
@@ -202,7 +202,7 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 399,
+       "battles": 414,
        "elo": 1257,
        "modelId": "claude-haiku-5-5",
        "winRate": 39.9
@@ -327,13 +327,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 4529,
-       "elo": 1151,
+       "battles": 4532,
+       "elo": 1150,
        "modelId": "claude-opus-4-6",
-       "winRate": 54.8
+       "winRate": 54.7
       },
       "fullstack": {
-       "battles": 2780,
+       "battles": 2786,
        "elo": 1265,
        "modelId": "claude-opus-4-6",
        "winRate": 57.8
@@ -489,14 +489,14 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1158,
-       "elo": 1294,
+       "battles": 1163,
+       "elo": 1295,
        "modelId": "claude-opus-5-5",
-       "winRate": 62.1
+       "winRate": 62.2
       },
       "fullstack": {
-       "battles": 786,
-       "elo": 1434,
+       "battles": 796,
+       "elo": 1435,
        "modelId": "claude-opus-5-5",
        "winRate": 65.3
       }
@@ -540,6 +540,67 @@
     "claude-opus-5-5-fast"
    ],
    "label": "Claude Opus 5.5",
+   "prices": {
+    "input": 4,
+    "output": 20
+   }
+  },
+  {
+   "bench_id": "claude-opus-5.6::high",
+   "context_tokens": 1000000,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "aa_coding_agent_index_v2_1": 58.7,
+      "epoch_eci": 176.46,
+      "epoch_eci_software": null
+     },
+     "designarena": {
+      "fullstack": {
+       "battles": 322,
+       "elo": 1467,
+       "modelId": "claude-opus-5-6",
+       "winRate": 68.6
+      }
+     },
+     "display_name": "Claude Opus 5.6 (High, Default Fallback)",
+     "family_key": "claude-opus-5.6",
+     "id": "claude-opus-5.6::high",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.2,
+       "cache_write_per_1m": 5,
+       "input_per_1m": 4,
+       "output_per_1m": 20,
+       "platform": "Anthropic",
+       "provider": "Anthropic"
+      },
+      {
+       "cache_read_per_1m": 0.2,
+       "cache_write_per_1m": 5,
+       "context_length": 1000000,
+       "input_per_1m": 4,
+       "output_per_1m": 20,
+       "platform": "OpenRouter",
+       "provider": "Google"
+      },
+      {
+       "cache_read_per_1m": 0.2,
+       "cache_write_per_1m": 5,
+       "context_length": 1000000,
+       "input_per_1m": 4,
+       "output_per_1m": 20,
+       "platform": "OpenRouter",
+       "provider": "Claude Platform on AWS"
+      }
+     ],
+     "variant": "high"
+    }
+   },
+   "id": "anthropic/claude-opus-5.6",
+   "irp_aliases": [],
+   "label": "Claude Opus 5.6",
    "prices": {
     "input": 4,
     "output": 20
@@ -733,13 +794,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1248,
-       "elo": 1279,
+       "battles": 1256,
+       "elo": 1278,
        "modelId": "claude-sonnet-5-5",
-       "winRate": 59.2
+       "winRate": 59.1
       },
       "fullstack": {
-       "battles": 608,
+       "battles": 614,
        "elo": 1418,
        "modelId": "claude-sonnet-5-5",
        "winRate": 61.4
@@ -782,6 +843,67 @@
    "id": "anthropic/claude-sonnet-5.5",
    "irp_aliases": [],
    "label": "Claude Sonnet 5.5",
+   "prices": {
+    "input": 2,
+    "output": 10
+   }
+  },
+  {
+   "bench_id": "claude-sonnet-5.6::high",
+   "context_tokens": 1000000,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {
+      "aa_coding_agent_index_v2_1": 53.6,
+      "epoch_eci": 169.65,
+      "epoch_eci_software": null
+     },
+     "designarena": {
+      "fullstack": {
+       "battles": 306,
+       "elo": 1418,
+       "modelId": "claude-sonnet-5-6",
+       "winRate": 63.4
+      }
+     },
+     "display_name": "Claude Sonnet 5.6 (High, Default Fallback)",
+     "family_key": "claude-sonnet-5.6",
+     "id": "claude-sonnet-5.6::high",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.1,
+       "cache_write_per_1m": 2.5,
+       "input_per_1m": 2,
+       "output_per_1m": 10,
+       "platform": "Anthropic",
+       "provider": "Anthropic"
+      },
+      {
+       "cache_read_per_1m": 0.1,
+       "cache_write_per_1m": 2.5,
+       "context_length": 1000000,
+       "input_per_1m": 2,
+       "output_per_1m": 10,
+       "platform": "OpenRouter",
+       "provider": "Google"
+      },
+      {
+       "cache_read_per_1m": 0.1,
+       "cache_write_per_1m": 2.5,
+       "context_length": 1000000,
+       "input_per_1m": 2,
+       "output_per_1m": 10,
+       "platform": "OpenRouter",
+       "provider": "Claude Platform on AWS"
+      }
+     ],
+     "variant": "high"
+    }
+   },
+   "id": "anthropic/claude-sonnet-5.6",
+   "irp_aliases": [],
+   "label": "Claude Sonnet 5.6",
    "prices": {
     "input": 2,
     "output": 10
@@ -3792,6 +3914,53 @@
    }
   },
   {
+   "bench_id": "step-5::default",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "fullstack": {
+       "battles": 304,
+       "elo": 1332,
+       "modelId": "step-5",
+       "winRate": 50
+      }
+     },
+     "display_name": "Step 5",
+     "family_key": "step-5",
+     "id": "step-5::default",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.1,
+       "context_length": 1048576,
+       "input_per_1m": 1,
+       "output_per_1m": 2.7,
+       "platform": "OpenRouter",
+       "provider": "Together"
+      },
+      {
+       "cache_read_per_1m": 0.1,
+       "context_length": 1000000,
+       "input_per_1m": 1,
+       "output_per_1m": 2.7,
+       "platform": "OpenRouter",
+       "provider": "StepFun"
+      }
+     ],
+     "variant": "default"
+    }
+   },
+   "id": "stepfun/step-5",
+   "irp_aliases": [],
+   "label": "Step 5",
+   "prices": {
+    "input": 1,
+    "output": 2.7
+   }
+  },
+  {
    "bench_id": "hy4::default",
    "context_tokens": 1048576,
    "core": false,
@@ -3844,6 +4013,61 @@
    "prices": {
     "input": 0.417,
     "output": 1.2505
+   }
+  },
+  {
+   "bench_id": "hy4.1-flash::default",
+   "context_tokens": 1048576,
+   "core": false,
+   "document": {
+    "model": {
+     "benchmarks": {},
+     "designarena": {
+      "fullstack": {
+       "battles": 319,
+       "elo": 1326,
+       "modelId": "hy4.1-flash",
+       "winRate": 49.8
+      }
+     },
+     "display_name": "HY4.1 Flash",
+     "family_key": "hy4.1-flash",
+     "id": "hy4.1-flash::default",
+     "offers": [
+      {
+       "cache_read_per_1m": 0.0015,
+       "context_length": 1048576,
+       "input_per_1m": 0.035,
+       "output_per_1m": 0.1405,
+       "platform": "OpenRouter",
+       "provider": "Tencent"
+      },
+      {
+       "cache_read_per_1m": 0.00165,
+       "context_length": 262144,
+       "input_per_1m": 0.055,
+       "output_per_1m": 0.165,
+       "platform": "OpenRouter",
+       "provider": "Featherless"
+      },
+      {
+       "cache_read_per_1m": 0.0024,
+       "context_length": 1048576,
+       "input_per_1m": 0.056,
+       "output_per_1m": 0.2248,
+       "platform": "OpenRouter",
+       "provider": "DeepInfra"
+      }
+     ],
+     "variant": "default"
+    }
+   },
+   "id": "tencent/hy4.1-flash",
+   "irp_aliases": [],
+   "label": "HY4.1 Flash",
+   "prices": {
+    "input": 0.035,
+    "output": 0.1405
    }
   },
   {
