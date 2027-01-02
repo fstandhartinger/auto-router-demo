@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:30:13Z",
+ "generated_at": "2027-01-02T06:23:02Z",
  "models": [
   {
    "bench_id": "claude-fable-5.1::medium",
@@ -135,13 +135,13 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 735,
-       "elo": 1326,
+       "battles": 738,
+       "elo": 1324,
        "modelId": "claude-fable-5-2",
-       "winRate": 63.5
+       "winRate": 63.3
       },
       "fullstack": {
-       "battles": 681,
+       "battles": 684,
        "elo": 1466,
        "modelId": "claude-fable-5-2",
        "winRate": 69
@@ -202,10 +202,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 414,
-       "elo": 1257,
+       "battles": 420,
+       "elo": 1259,
        "modelId": "claude-haiku-5-5",
-       "winRate": 39.9
+       "winRate": 40
       }
      },
      "display_name": "Claude Haiku 5.5 (Max)",
@@ -333,10 +333,10 @@
        "winRate": 54.7
       },
       "fullstack": {
-       "battles": 2786,
+       "battles": 2788,
        "elo": 1265,
        "modelId": "claude-opus-4-6",
-       "winRate": 57.8
+       "winRate": 57.7
       }
      },
      "display_name": "Claude Opus 4.6 (Max)",
@@ -489,16 +489,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1163,
-       "elo": 1295,
+       "battles": 1168,
+       "elo": 1294,
        "modelId": "claude-opus-5-5",
-       "winRate": 62.2
+       "winRate": 62
       },
       "fullstack": {
-       "battles": 796,
+       "battles": 803,
        "elo": 1435,
        "modelId": "claude-opus-5-5",
-       "winRate": 65.3
+       "winRate": 65.4
       }
      },
      "display_name": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -558,7 +558,7 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 322,
+       "battles": 331,
        "elo": 1467,
        "modelId": "claude-opus-5-6",
        "winRate": 68.6
@@ -794,16 +794,16 @@
      },
      "designarena": {
       "frontend": {
-       "battles": 1256,
+       "battles": 1257,
        "elo": 1278,
        "modelId": "claude-sonnet-5-5",
-       "winRate": 59.1
+       "winRate": 59
       },
       "fullstack": {
-       "battles": 614,
-       "elo": 1418,
+       "battles": 619,
+       "elo": 1416,
        "modelId": "claude-sonnet-5-5",
-       "winRate": 61.4
+       "winRate": 61.2
       }
      },
      "display_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
@@ -861,10 +861,10 @@
      },
      "designarena": {
       "fullstack": {
-       "battles": 306,
-       "elo": 1418,
+       "battles": 315,
+       "elo": 1417,
        "modelId": "claude-sonnet-5-6",
-       "winRate": 63.4
+       "winRate": 63.2
       }
      },
      "display_name": "Claude Sonnet 5.6 (High, Default Fallback)",
@@ -3877,10 +3877,10 @@
      "benchmarks": {},
      "designarena": {
       "fullstack": {
-       "battles": 304,
-       "elo": 1332,
+       "battles": 311,
+       "elo": 1338,
        "modelId": "step-5",
-       "winRate": 50
+       "winRate": 50.8
       }
      },
      "display_name": "Step 5",
@@ -3979,10 +3979,10 @@
      "benchmarks": {},
      "designarena": {
       "fullstack": {
-       "battles": 319,
-       "elo": 1326,
+       "battles": 327,
+       "elo": 1324,
        "modelId": "hy4.1-flash",
-       "winRate": 49.8
+       "winRate": 49.5
       }
      },
      "display_name": "HY4.1 Flash",
